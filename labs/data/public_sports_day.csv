@@ -1,0 +1,321 @@
+name,campus,grade,gender,date_of_birth,event,place
+Child-06 Family-03,Dammam,1,M,2019-03-24,60 m,3
+Child-07 Family-12,Dammam,1,F,2020-08-03,60 m,-
+Child-09 Family-04,Dammam,1,M,2019-06-01,60 m,1
+Child-31 Family-22,Dammam,1,F,2019-12-23,60 m,2
+Child-03 Family-19,Dammam,2,M,2018-06-20,60 m,3
+Child-26 Family-02,Dammam,2,M,2019-03-24,200 m,-
+Child-29 Family-09,Dammam,2,F,2018-03-17,relay,-
+Child-36 Family-15,Dammam,2,F,2019-04-01,200 m,-
+Child-39 Family-09,Dammam,2,M,2018-10-26,200 m,-
+Child-40 Family-07,Dammam,2,M,2018-10-14,200 m,1
+Child-05 Family-01,Dammam,3,F,2017-06-13,relay,-
+Child-10 Family-19,Dammam,3,F,2017-03-12,60 m,1
+Child-16 Family-20,Dammam,3,F,2017-09-09,long jump,-
+Child-31 Family-14,Dammam,3,F,2018-08-01,long jump,-
+Child-35 Family-04,Dammam,3,F,2017-08-03,60 m,-
+Child-05 Family-09,Dammam,4,F,2016-08-14,60 m,2
+Child-06 Family-18,Dammam,4,M,2017-05-29,long jump,2
+Child-09 Family-16,Dammam,4,M,2017-02-25,200 m,3
+Child-16 Family-20,Dammam,4,F,2016-10-07,relay,1
+Child-26 Family-11,Dammam,4,M,2017-05-13,60 m,2
+Child-29 Family-20,Dammam,4,F,2016-06-08,relay,1
+Child-31 Family-14,Dammam,4,F,2016-01-04,60 m,3
+Child-33 Family-05,Dammam,4,F,2016-05-13,long jump,-
+Child-37 Family-24,Dammam,4,M,2017-03-15,200 m,1
+Child-09 Family-05,Dammam,5,M,2016-11-20,relay,-
+Child-11 Family-17,Dammam,5,F,2015-10-26,long jump,1
+Child-20 Family-06,Dammam,5,F,2015-03-28,relay,3
+Child-09 Family-14,Dammam,6,M,2015-08-19,long jump,-
+Child-09 Family-20,Dammam,6,M,2014-05-09,200 m,1
+Child-16 Family-16,Dammam,6,F,2014-08-27,long jump,3
+Child-17 Family-13,Dammam,6,F,2014-12-18,relay,3
+Child-19 Family-12,Dammam,6,F,2015-05-08,long jump,3
+Child-23 Family-11,Dammam,6,M,2014-07-11,long jump,2
+Child-25 Family-03,Dammam,6,M,2014-05-01,long jump,3
+Child-28 Family-24,Dammam,6,M,2014-08-19,relay,-
+Child-38 Family-19,Dammam,6,M,2014-12-28,60 m,1
+Child-40 Family-06,Dammam,6,M,2014-07-03,60 m,-
+Child-04 Family-23,Dammam,7,F,2013-12-08,60 m,-
+Child-13 Family-04,Dammam,8,M,2012-12-08,long jump,-
+Child-13 Family-07,Dammam,8,M,2013-10-18,relay,-
+Child-39 Family-23,Dammam,8,M,2012-12-12,relay,2
+Child-12 Family-09,Dammam,9,M,2011-06-08,relay,-
+Child-19 Family-01,Dammam,9,F,2011-11-03,200 m,-
+Child-32 Family-11,Dammam,10,F,2010-06-28,relay,1
+Child-07 Family-18,Dammam,11,F,2009-07-10,relay,-
+Child-10 Family-14,Dammam,11,F,2009-03-11,60 m,-
+Child-04 Family-12,Jeddah,1,F,2019-04-06,200 m,-
+Child-07 Family-17,Jeddah,1,F,2019-03-27,200 m,3
+Child-08 Family-16,Jeddah,1,M,2019-06-05,long jump,-
+Child-17 Family-02,Jeddah,1,F,2019-07-28,200 m,1
+Child-29 Family-04,Jeddah,1,F,2020-02-19,200 m,2
+Child-29 Family-07,Jeddah,1,F,2019-10-23,relay,-
+Child-29 Family-23,Jeddah,1,F,2019-12-26,200 m,3
+Child-30 Family-07,Jeddah,1,M,2019-08-16,long jump,-
+Child-31 Family-19,Jeddah,1,F,2019-10-13,relay,1
+Child-35 Family-18,Jeddah,1,F,2020-12-05,200 m,1
+Child-36 Family-03,Jeddah,1,F,2019-09-08,relay,-
+Child-37 Family-09,Jeddah,1,M,2019-07-26,200 m,1
+Child-11 Family-17,Jeddah,2,F,2019-07-11,60 m,2
+Child-11 Family-21,Jeddah,2,F,2018-11-28,relay,1
+Child-17 Family-14,Jeddah,2,F,2018-09-04,long jump,1
+Child-20 Family-11,Jeddah,2,F,2018-03-11,relay,-
+Child-23 Family-04,Jeddah,2,M,2019-05-01,long jump,1
+Child-25 Family-06,Jeddah,2,M,2018-04-21,long jump,-
+Child-28 Family-05,Jeddah,2,M,2019-01-11,relay,-
+Child-28 Family-23,Jeddah,2,M,2018-12-03,relay,2
+Child-31 Family-08,Jeddah,2,F,2018-02-12,relay,3
+Child-33 Family-05,Jeddah,2,F,2018-08-17,relay,2
+Child-34 Family-21,Jeddah,2,M,2018-02-24,60 m,3
+Child-37 Family-02,Jeddah,2,M,2018-01-26,200 m,3
+Child-38 Family-16,Jeddah,2,M,2019-08-15,200 m,3
+Child-40 Family-06,Jeddah,2,M,2018-01-01,60 m,2
+Child-40 Family-16,Jeddah,2,M,2018-09-02,60 m,-
+Child-02 Family-21,Jeddah,3,M,2017-06-21,relay,3
+Child-03 Family-15,Jeddah,3,M,2017-11-08,60 m,-
+Child-07 Family-10,Jeddah,3,F,2018-04-07,60 m,1
+Child-09 Family-01,Jeddah,3,M,2017-08-28,60 m,1
+Child-10 Family-24,Jeddah,3,F,2017-09-01,relay,-
+Child-11 Family-02,Jeddah,3,F,2017-10-31,long jump,1
+Child-20 Family-04,Jeddah,3,F,2017-12-25,relay,-
+Child-24 Family-14,Jeddah,3,F,2017-06-01,relay,3
+Child-29 Family-21,Jeddah,3,F,2017-11-12,long jump,3
+Child-30 Family-05,Jeddah,3,M,2017-03-07,200 m,1
+Child-31 Family-22,Jeddah,3,F,2017-07-17,60 m,3
+Child-38 Family-21,Jeddah,3,M,2018-06-03,60 m,3
+Child-02 Family-17,Jeddah,4,M,2016-04-13,long jump,1
+Child-17 Family-04,Jeddah,4,F,2016-09-03,200 m,-
+Child-18 Family-13,Jeddah,4,M,2017-12-17,200 m,3
+Child-27 Family-16,Jeddah,4,F,2016-01-01,long jump,1
+Child-31 Family-20,Jeddah,4,F,2016-06-09,relay,-
+Child-05 Family-01,Jeddah,5,F,2015-02-06,long jump,1
+Child-10 Family-11,Jeddah,5,F,2015-09-28,long jump,2
+Child-13 Family-16,Jeddah,5,M,2015-09-04,long jump,1
+Child-17 Family-16,Jeddah,5,F,2015-10-07,60 m,2
+Child-22 Family-02,Jeddah,5,M,2015-05-22,long jump,3
+Child-30 Family-06,Jeddah,5,M,2015-03-24,200 m,-
+Child-32 Family-06,Jeddah,5,F,2016-05-08,200 m,1
+Child-34 Family-22,Jeddah,5,M,2015-03-30,long jump,3
+Child-37 Family-18,Jeddah,5,M,2015-10-02,60 m,2
+Child-06 Family-19,Jeddah,6,M,2014-05-25,200 m,3
+Child-14 Family-03,Jeddah,6,F,2014-09-12,relay,2
+Child-21 Family-16,Jeddah,6,F,2014-04-05,relay,3
+Child-30 Family-09,Jeddah,6,M,2014-05-07,long jump,2
+Child-40 Family-12,Jeddah,6,M,2014-07-23,60 m,3
+Child-05 Family-02,Jeddah,7,F,2013-04-28,60 m,-
+Child-09 Family-15,Jeddah,7,M,2013-01-27,relay,3
+Child-24 Family-17,Jeddah,7,F,2013-09-08,long jump,-
+Child-24 Family-22,Jeddah,7,F,2014-12-19,relay,3
+Child-30 Family-11,Jeddah,7,M,2014-05-14,relay,-
+Child-35 Family-04,Jeddah,7,F,2013-05-30,200 m,2
+Child-37 Family-09,Jeddah,7,M,2013-06-09,200 m,1
+Child-39 Family-19,Jeddah,7,M,2013-07-10,200 m,-
+Child-03 Family-16,Jeddah,8,M,2013-02-07,60 m,3
+Child-09 Family-12,Jeddah,8,M,2012-10-27,relay,2
+Child-23 Family-03,Jeddah,8,M,2012-12-06,relay,3
+Child-25 Family-02,Jeddah,8,M,2012-07-18,long jump,1
+Child-25 Family-07,Jeddah,8,M,2012-08-22,long jump,-
+Child-38 Family-10,Jeddah,8,M,2012-05-02,long jump,-
+Child-39 Family-15,Jeddah,8,M,2012-03-03,60 m,2
+Child-07 Family-19,Jeddah,9,F,2011-07-21,relay,2
+Child-10 Family-14,Jeddah,9,F,2012-05-08,relay,2
+Child-18 Family-24,Jeddah,9,M,2011-02-23,60 m,-
+Child-26 Family-17,Jeddah,9,M,2012-12-06,long jump,2
+Child-27 Family-05,Jeddah,9,F,2011-01-14,60 m,2
+Child-38 Family-16,Jeddah,9,M,2011-09-16,60 m,2
+Child-39 Family-17,Jeddah,9,M,2012-09-02,long jump,-
+Child-05 Family-08,Jeddah,10,F,2010-05-23,60 m,-
+Child-07 Family-11,Jeddah,11,F,2009-05-20,200 m,-
+Child-20 Family-14,Jeddah,11,F,2009-07-12,relay,3
+Child-21 Family-08,Jeddah,11,F,2009-04-30,relay,2
+Child-15 Family-21,Jeddah,12,F,2008-07-06,relay,1
+Child-19 Family-15,Jeddah,12,F,2008-10-20,200 m,1
+Child-01 Family-18,Riyadh East,1,M,2019-06-27,long jump,2
+Child-11 Family-11,Riyadh East,1,F,2019-10-29,60 m,1
+Child-11 Family-16,Riyadh East,1,F,2019-01-29,200 m,2
+Child-12 Family-05,Riyadh East,1,M,2020-05-31,200 m,-
+Child-14 Family-21,Riyadh East,1,F,2020-12-07,relay,-
+Child-21 Family-06,Riyadh East,1,F,2019-08-16,long jump,-
+Child-23 Family-01,Riyadh East,1,M,2019-11-27,200 m,2
+Child-31 Family-16,Riyadh East,1,F,2019-12-29,relay,3
+Child-33 Family-10,Riyadh East,1,F,2019-01-02,60 m,-
+Child-35 Family-01,Riyadh East,1,F,2020-06-29,long jump,-
+Child-39 Family-17,Riyadh East,1,M,2019-01-23,relay,2
+Child-15 Family-13,Riyadh East,2,F,2018-11-27,long jump,-
+Child-16 Family-23,Riyadh East,2,F,2018-02-16,long jump,-
+Child-27 Family-06,Riyadh East,2,F,2019-02-25,long jump,2
+Child-29 Family-01,Riyadh East,2,F,2018-01-11,relay,1
+Child-31 Family-02,Riyadh East,2,F,2018-12-03,relay,1
+Child-32 Family-12,Riyadh East,2,F,2018-01-02,relay,-
+Child-04 Family-06,Riyadh East,3,F,2018-12-01,long jump,2
+Child-06 Family-06,Riyadh East,3,M,2017-05-22,60 m,2
+Child-14 Family-06,Riyadh East,3,F,2017-05-31,60 m,2
+Child-24 Family-03,Riyadh East,3,F,2017-03-09,60 m,-
+Child-26 Family-04,Riyadh East,3,M,2018-12-15,relay,2
+Child-28 Family-14,Riyadh East,3,M,2018-03-09,200 m,1
+Child-29 Family-11,Riyadh East,3,F,2017-01-08,200 m,1
+Child-31 Family-03,Riyadh East,3,F,2018-10-11,60 m,-
+Child-32 Family-14,Riyadh East,3,F,2017-07-02,long jump,-
+Child-38 Family-22,Riyadh East,3,M,2018-10-17,200 m,-
+Child-39 Family-15,Riyadh East,3,M,2017-03-13,200 m,3
+Child-01 Family-04,Riyadh East,4,M,2016-11-19,relay,3
+Child-03 Family-01,Riyadh East,4,M,2017-12-26,relay,-
+Child-04 Family-21,Riyadh East,4,F,2016-05-31,200 m,-
+Child-09 Family-14,Riyadh East,4,M,2017-06-29,60 m,3
+Child-16 Family-03,Riyadh East,4,F,2016-06-10,60 m,1
+Child-16 Family-09,Riyadh East,4,F,2017-06-09,long jump,-
+Child-17 Family-11,Riyadh East,4,F,2016-12-30,long jump,2
+Child-30 Family-07,Riyadh East,4,M,2016-10-20,200 m,-
+Child-01 Family-18,Riyadh East,5,M,2016-10-30,long jump,1
+Child-02 Family-01,Riyadh East,5,M,2016-08-28,200 m,1
+Child-02 Family-12,Riyadh East,5,M,2015-09-14,long jump,-
+Child-03 Family-05,Riyadh East,5,M,2015-12-04,relay,-
+Child-06 Family-11,Riyadh East,5,M,2016-06-12,60 m,1
+Child-10 Family-22,Riyadh East,5,F,2015-03-08,200 m,-
+Child-14 Family-14,Riyadh East,5,F,2015-03-15,relay,-
+Child-29 Family-17,Riyadh East,5,F,2015-07-24,60 m,1
+Child-34 Family-06,Riyadh East,5,M,2016-10-02,200 m,-
+Child-02 Family-07,Riyadh East,6,M,2014-04-21,60 m,-
+Child-10 Family-12,Riyadh East,6,F,2015-01-21,long jump,-
+Child-13 Family-01,Riyadh East,6,M,2014-12-25,60 m,3
+Child-13 Family-11,Riyadh East,6,M,2014-09-17,200 m,1
+Child-17 Family-04,Riyadh East,6,F,2015-10-29,60 m,2
+Child-18 Family-08,Riyadh East,6,M,2014-07-28,60 m,-
+Child-25 Family-19,Riyadh East,6,M,2015-01-13,200 m,3
+Child-37 Family-01,Riyadh East,6,M,2015-03-10,200 m,3
+Child-38 Family-21,Riyadh East,6,M,2015-08-11,relay,2
+Child-39 Family-04,Riyadh East,6,M,2015-04-19,long jump,2
+Child-15 Family-05,Riyadh East,7,F,2013-03-10,relay,3
+Child-23 Family-05,Riyadh East,7,M,2013-08-03,relay,3
+Child-25 Family-02,Riyadh East,7,M,2013-09-18,relay,1
+Child-28 Family-13,Riyadh East,7,M,2013-10-21,relay,-
+Child-35 Family-15,Riyadh East,7,F,2013-11-03,long jump,2
+Child-01 Family-16,Riyadh East,8,M,2012-02-24,relay,1
+Child-01 Family-20,Riyadh East,8,M,2012-11-17,relay,2
+Child-04 Family-13,Riyadh East,8,F,2012-12-26,relay,3
+Child-06 Family-19,Riyadh East,8,M,2012-08-08,200 m,-
+Child-07 Family-06,Riyadh East,8,F,2012-01-24,60 m,-
+Child-32 Family-03,Riyadh East,8,F,2012-05-24,60 m,-
+Child-39 Family-12,Riyadh East,8,M,2013-05-06,relay,2
+Child-05 Family-08,Riyadh East,9,F,2011-01-01,long jump,1
+Child-09 Family-04,Riyadh East,9,M,2011-05-20,200 m,3
+Child-19 Family-05,Riyadh East,9,F,2011-07-15,long jump,2
+Child-33 Family-06,Riyadh East,9,F,2012-01-26,200 m,2
+Child-35 Family-19,Riyadh East,9,F,2011-11-14,60 m,3
+Child-02 Family-08,Riyadh East,10,M,2011-08-09,60 m,-
+Child-14 Family-14,Riyadh East,10,F,2010-12-28,relay,1
+Child-16 Family-16,Riyadh East,10,F,2011-07-22,long jump,3
+Child-31 Family-05,Riyadh East,10,F,2010-10-08,200 m,-
+Child-37 Family-15,Riyadh East,10,M,2010-07-28,60 m,3
+Child-38 Family-05,Riyadh East,10,M,2010-09-21,60 m,-
+Child-38 Family-13,Riyadh East,10,M,2010-01-13,long jump,-
+Child-39 Family-13,Riyadh East,11,M,2010-01-06,long jump,3
+Child-01 Family-06,Riyadh East,12,M,2008-02-15,relay,1
+Child-07 Family-11,Riyadh East,12,F,2008-10-04,200 m,-
+Child-23 Family-01,Riyadh East,12,M,2008-06-12,200 m,2
+Child-27 Family-24,Riyadh East,12,F,2008-04-26,relay,2
+Child-36 Family-18,Riyadh East,12,F,2009-08-30,60 m,2
+Child-02 Family-10,Riyadh North,1,M,2019-09-13,long jump,-
+Child-05 Family-18,Riyadh North,1,F,2020-08-26,long jump,2
+Child-10 Family-01,Riyadh North,1,F,2020-02-19,200 m,-
+Child-19 Family-08,Riyadh North,1,F,2019-09-30,200 m,1
+Child-20 Family-17,Riyadh North,1,F,2019-08-23,60 m,-
+Child-24 Family-18,Riyadh North,1,F,2020-01-10,long jump,3
+Child-29 Family-06,Riyadh North,1,F,2019-03-17,200 m,1
+Child-37 Family-06,Riyadh North,1,M,2019-04-02,relay,-
+Child-39 Family-05,Riyadh North,1,M,2020-04-11,200 m,3
+Child-01 Family-20,Riyadh North,2,M,2018-10-03,long jump,-
+Child-13 Family-15,Riyadh North,2,M,2018-09-14,relay,2
+Child-15 Family-10,Riyadh North,2,F,2019-07-31,60 m,3
+Child-17 Family-01,Riyadh North,2,F,2018-10-27,relay,2
+Child-19 Family-10,Riyadh North,2,F,2018-03-31,long jump,3
+Child-23 Family-20,Riyadh North,2,M,2019-07-29,200 m,1
+Child-25 Family-06,Riyadh North,2,M,2018-03-13,60 m,2
+Child-26 Family-24,Riyadh North,2,M,2018-08-03,long jump,-
+Child-27 Family-12,Riyadh North,2,F,2018-08-13,long jump,2
+Child-32 Family-06,Riyadh North,2,F,2018-02-21,long jump,1
+Child-33 Family-03,Riyadh North,2,F,2018-12-25,long jump,2
+Child-33 Family-08,Riyadh North,2,F,2018-06-20,60 m,1
+Child-36 Family-18,Riyadh North,2,F,2019-03-28,long jump,3
+Child-37 Family-05,Riyadh North,2,M,2019-08-28,200 m,-
+Child-37 Family-07,Riyadh North,2,M,2018-04-06,long jump,1
+Child-38 Family-13,Riyadh North,2,M,2019-01-10,200 m,-
+Child-40 Family-24,Riyadh North,2,M,2018-09-02,long jump,2
+Child-08 Family-15,Riyadh North,3,M,2017-07-04,relay,3
+Child-12 Family-17,Riyadh North,3,M,2017-12-11,long jump,2
+Child-13 Family-11,Riyadh North,3,M,2017-03-21,200 m,3
+Child-21 Family-12,Riyadh North,3,F,2017-10-11,60 m,2
+Child-22 Family-04,Riyadh North,3,M,2017-05-11,relay,-
+Child-24 Family-04,Riyadh North,3,F,2017-04-21,long jump,1
+Child-31 Family-08,Riyadh North,3,F,2017-11-06,relay,2
+Child-03 Family-07,Riyadh North,4,M,2017-12-19,long jump,2
+Child-07 Family-08,Riyadh North,4,F,2016-11-15,relay,-
+Child-12 Family-23,Riyadh North,4,M,2016-06-03,60 m,-
+Child-24 Family-01,Riyadh North,4,F,2016-04-26,60 m,-
+Child-24 Family-12,Riyadh North,4,F,2017-12-19,60 m,2
+Child-26 Family-15,Riyadh North,4,M,2017-07-07,60 m,1
+Child-33 Family-21,Riyadh North,4,F,2016-06-21,relay,2
+Child-35 Family-15,Riyadh North,4,F,2016-08-07,long jump,1
+Child-37 Family-09,Riyadh North,4,M,2016-03-09,long jump,1
+Child-01 Family-17,Riyadh North,5,M,2016-12-05,60 m,3
+Child-03 Family-17,Riyadh North,5,M,2016-04-04,long jump,-
+Child-04 Family-14,Riyadh North,5,F,2015-01-27,long jump,3
+Child-09 Family-09,Riyadh North,5,M,2015-01-20,long jump,-
+Child-10 Family-19,Riyadh North,5,F,2015-02-12,relay,1
+Child-16 Family-12,Riyadh North,5,F,2015-05-11,relay,-
+Child-20 Family-04,Riyadh North,5,F,2016-03-15,60 m,1
+Child-23 Family-22,Riyadh North,5,M,2015-09-27,relay,-
+Child-33 Family-22,Riyadh North,5,F,2015-01-22,60 m,-
+Child-34 Family-23,Riyadh North,5,M,2015-11-27,200 m,-
+Child-02 Family-24,Riyadh North,6,M,2014-12-30,long jump,3
+Child-14 Family-15,Riyadh North,6,F,2014-06-14,60 m,3
+Child-16 Family-02,Riyadh North,6,F,2014-10-15,long jump,-
+Child-16 Family-14,Riyadh North,6,F,2014-01-19,relay,1
+Child-17 Family-04,Riyadh North,6,F,2014-11-18,long jump,2
+Child-17 Family-23,Riyadh North,6,F,2014-07-22,long jump,3
+Child-23 Family-03,Riyadh North,6,M,2014-09-08,relay,3
+Child-25 Family-09,Riyadh North,6,M,2014-05-31,60 m,-
+Child-27 Family-01,Riyadh North,6,F,2014-03-27,long jump,-
+Child-30 Family-13,Riyadh North,6,M,2014-10-07,200 m,-
+Child-03 Family-14,Riyadh North,7,M,2013-10-05,long jump,1
+Child-06 Family-10,Riyadh North,7,M,2013-08-05,long jump,-
+Child-08 Family-03,Riyadh North,7,M,2013-08-20,long jump,-
+Child-17 Family-02,Riyadh North,7,F,2013-03-02,relay,2
+Child-35 Family-15,Riyadh North,7,F,2013-10-24,60 m,-
+Child-08 Family-04,Riyadh North,8,M,2012-04-20,200 m,-
+Child-08 Family-19,Riyadh North,8,M,2012-04-30,long jump,2
+Child-09 Family-14,Riyadh North,8,M,2012-12-06,200 m,3
+Child-16 Family-19,Riyadh North,8,F,2012-11-22,relay,-
+Child-22 Family-01,Riyadh North,8,M,2012-12-20,60 m,-
+Child-29 Family-10,Riyadh North,8,F,2012-06-30,60 m,1
+Child-32 Family-14,Riyadh North,8,F,2012-01-07,relay,-
+Child-36 Family-07,Riyadh North,8,F,2012-10-07,200 m,2
+Child-01 Family-08,Riyadh North,9,M,2011-09-30,relay,2
+Child-04 Family-12,Riyadh North,9,F,2011-07-23,200 m,2
+Child-06 Family-14,Riyadh North,9,M,2011-11-11,long jump,3
+Child-08 Family-12,Riyadh North,9,M,2011-10-01,long jump,2
+Child-08 Family-23,Riyadh North,9,M,2011-06-01,long jump,-
+Child-14 Family-20,Riyadh North,9,F,2011-05-15,200 m,3
+Child-15 Family-22,Riyadh North,9,F,2011-02-25,long jump,2
+Child-20 Family-14,Riyadh North,9,F,2011-08-23,60 m,3
+Child-23 Family-05,Riyadh North,9,M,2012-12-28,long jump,2
+Child-24 Family-10,Riyadh North,9,F,2011-10-13,60 m,1
+Child-31 Family-14,Riyadh North,9,F,2011-12-21,200 m,2
+Child-40 Family-10,Riyadh North,9,M,2011-01-10,relay,-
+Child-40 Family-15,Riyadh North,9,M,2011-08-06,200 m,3
+Child-01 Family-15,Riyadh North,10,M,2010-06-22,long jump,-
+Child-13 Family-11,Riyadh North,10,M,2010-04-28,200 m,-
+Child-14 Family-04,Riyadh North,10,F,2011-11-19,60 m,3
+Child-27 Family-04,Riyadh North,10,F,2010-09-03,200 m,2
+Child-39 Family-23,Riyadh North,10,M,2010-05-02,200 m,-
+Child-05 Family-07,Riyadh North,11,F,2009-01-23,long jump,3
+Child-07 Family-01,Riyadh North,11,F,2009-06-18,200 m,3
+Child-07 Family-01,Riyadh North,11,F,2009-02-23,relay,3
+Child-19 Family-04,Riyadh North,11,F,2010-12-16,60 m,3
+Child-32 Family-11,Riyadh North,11,F,2010-08-10,60 m,1
+Child-34 Family-10,Riyadh North,11,M,2010-12-17,relay,-
+Child-35 Family-04,Riyadh North,11,F,2009-09-22,60 m,2
+Child-36 Family-20,Riyadh North,11,F,2009-04-25,long jump,-
+Child-21 Family-19,Riyadh North,12,F,2008-10-21,200 m,2
+Child-37 Family-04,Riyadh North,12,M,2008-11-04,60 m,3

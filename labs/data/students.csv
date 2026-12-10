@@ -1,0 +1,1201 @@
+student_id,full_name,full_name_ar,national_id,date_of_birth,gender,grade,section,campus,nationality,health_notes,guardian_id,bus_route
+S10001,Child-22 Family-03,طالب-22 أسرة-03,2983254295,2019-06-14,M,2,C,Riyadh North,Indian,,G0001,
+S10002,Child-40 Family-11,طالب-40 أسرة-11,1209508285,2008-05-26,M,12,C,Riyadh North,Saudi,,G0002,
+S10003,Child-20 Family-04,طالبة-20 أسرة-04,2710919989,2016-03-15,F,5,B,Riyadh North,Yemeni,,G0003,RIY-6
+S10004,Child-25 Family-18,طالب-25 أسرة-18,1055691919,2019-11-08,M,1,C,Riyadh North,Saudi,,G0004,
+S10005,Child-13 Family-05,طالب-13 أسرة-05,2927510332,2015-03-04,M,5,B,Riyadh North,Indian,,G0005,
+S10006,Child-14 Family-24,طالبة-14 أسرة-24,2618268309,2011-04-26,F,9,A,Jeddah,Jordanian,"asthma, inhaler in bag",G0006,JED-8
+S10007,Child-15 Family-23,طالبة-15 أسرة-23,1263822201,2017-03-26,F,3,B,Riyadh East,Saudi,,G0007,
+S10008,Child-32 Family-20,طالبة-32 أسرة-20,1796631374,2017-10-30,F,4,C,Jeddah,Saudi,,G0008,JED-9
+S10009,Child-02 Family-13,طالب-02 أسرة-13,1769386710,2008-02-07,M,12,B,Riyadh North,Saudi,,G0009,RIY-2
+S10010,Child-19 Family-15,طالبة-19 أسرة-15,1738412819,2017-11-12,F,3,C,Jeddah,Saudi,,G0010,
+S10011,Child-31 Family-15,طالبة-31 أسرة-15,1941547217,2011-07-11,F,10,C,Jeddah,Saudi,,G0010,JED-7
+S10012,Child-09 Family-15,طالب-09 أسرة-15,1035592547,2013-01-27,M,7,C,Jeddah,Saudi,,G0010,
+S10013,Child-06 Family-10,طالب-06 أسرة-10,2151812014,2013-08-05,M,7,C,Riyadh North,Jordanian,,G0011,
+S10014,Child-29 Family-10,طالبة-29 أسرة-10,2714111344,2012-06-30,F,8,B,Riyadh North,Jordanian,,G0011,RIY-6
+S10015,Child-13 Family-11,طالب-13 أسرة-11,2664451220,2013-06-04,M,7,B,Riyadh North,Sudanese,,G0012,
+S10016,Child-23 Family-11,طالب-23 أسرة-11,1503541580,2018-06-29,M,3,A,Dammam,Saudi,,G0013,DAM-4
+S10017,Child-20 Family-08,طالبة-20 أسرة-08,2232466468,2017-02-26,F,3,C,Riyadh East,Egyptian,,G0014,
+S10018,Child-13 Family-08,طالب-13 أسرة-08,2953231327,2017-08-08,M,3,A,Riyadh East,Egyptian,,G0014,RIY-6
+S10019,Child-34 Family-10,طالب-34 أسرة-10,1901300747,2010-12-17,M,11,B,Riyadh North,Saudi,,G0015,RIY-1
+S10020,Child-19 Family-10,طالبة-19 أسرة-10,1139577221,2018-03-31,F,2,B,Riyadh North,Saudi,,G0015,
+S10021,Child-39 Family-03,طالب-39 أسرة-03,2360246080,2014-09-22,M,6,B,Riyadh North,Jordanian,,G0016,
+S10022,Child-04 Family-23,طالبة-04 أسرة-23,1914881753,2013-12-08,F,7,A,Dammam,Saudi,,G0017,DAM-3
+S10023,Child-10 Family-14,طالبة-10 أسرة-14,2314936850,2013-10-19,F,8,B,Riyadh North,Indian,,G0018,RIY-8
+S10024,Child-02 Family-24,طالب-02 أسرة-24,1105085635,2014-12-30,M,6,B,Riyadh North,Saudi,,G0019,RIY-7
+S10025,Child-34 Family-19,طالب-34 أسرة-19,2177437742,2011-01-31,M,9,C,Jeddah,Pakistani,,G0020,JED-7
+S10026,Child-22 Family-19,طالب-22 أسرة-19,2381200338,2014-05-21,M,6,B,Jeddah,Pakistani,,G0020,JED-7
+S10027,Child-02 Family-06,طالب-02 أسرة-06,1744884335,2011-05-27,M,9,B,Riyadh North,Saudi,,G0021,RIY-8
+S10028,Child-32 Family-15,طالبة-32 أسرة-15,2863742646,2018-05-05,F,2,B,Jeddah,Egyptian,,G0022,
+S10029,Child-19 Family-15,طالبة-19 أسرة-15,2127951283,2008-10-20,F,12,B,Jeddah,Egyptian,,G0022,JED-2
+S10030,Child-38 Family-15,طالب-38 أسرة-15,2731471968,2019-12-12,M,2,B,Jeddah,Egyptian,,G0022,
+S10031,Child-02 Family-08,طالب-02 أسرة-08,1471903330,2011-08-09,M,10,B,Riyadh East,Saudi,,G0023,
+S10032,Child-33 Family-06,طالبة-33 أسرة-06,1034632498,2012-01-26,F,9,C,Riyadh East,Saudi,,G0024,
+S10033,Child-09 Family-02,طالب-09 أسرة-02,1025642233,2019-05-12,M,2,C,Riyadh North,Saudi,,G0025,
+S10034,Child-06 Family-19,طالب-06 أسرة-19,1802051428,2012-08-08,M,8,C,Riyadh East,Saudi,,G0026,
+S10035,Child-15 Family-05,طالبة-15 أسرة-05,1533924433,2014-04-18,F,6,B,Riyadh North,Saudi,,G0027,RIY-8
+S10036,Child-34 Family-05,طالب-34 أسرة-05,1056641706,2018-09-26,M,2,C,Riyadh North,Saudi,,G0027,RIY-1
+S10037,Child-33 Family-05,طالبة-33 أسرة-05,1887473234,2016-12-08,F,5,B,Riyadh North,Saudi,,G0027,
+S10038,Child-17 Family-14,طالبة-17 أسرة-14,2330780345,2018-09-04,F,2,B,Jeddah,Pakistani,,G0028,
+S10039,Child-05 Family-14,طالبة-05 أسرة-14,2385854780,2015-03-17,F,5,C,Jeddah,Pakistani,,G0028,
+S10040,Child-10 Family-14,طالبة-10 أسرة-14,2773820676,2009-03-13,F,11,C,Jeddah,Pakistani,,G0028,JED-2
+S10041,Child-01 Family-23,طالب-01 أسرة-23,1984684761,2020-01-08,M,1,C,Riyadh East,Saudi,,G0029,RIY-6
+S10042,Child-39 Family-23,طالب-39 أسرة-23,1623077414,2017-11-25,M,3,A,Riyadh East,Saudi,,G0029,RIY-3
+S10043,Child-34 Family-03,طالب-34 أسرة-03,1253371219,2016-05-05,M,4,B,Dammam,Saudi,,G0030,
+S10044,Child-32 Family-24,طالبة-32 أسرة-24,1868627094,2020-11-08,F,1,B,Dammam,Saudi,,G0031,
+S10045,Child-01 Family-19,طالب-01 أسرة-19,1629223554,2014-05-21,M,6,C,Dammam,Saudi,"hearing aid, front seat",G0032,
+S10046,Child-33 Family-02,طالبة-33 أسرة-02,1848613505,2012-02-29,F,8,A,Jeddah,Saudi,,G0033,
+S10047,Child-17 Family-02,طالبة-17 أسرة-02,1071875606,2019-07-28,F,1,C,Jeddah,Saudi,,G0033,
+S10048,Child-34 Family-02,طالب-34 أسرة-02,1731888362,2012-04-01,M,8,A,Jeddah,Saudi,,G0033,
+S10049,Child-05 Family-18,طالبة-05 أسرة-18,1926955995,2020-08-26,F,1,A,Riyadh North,Saudi,,G0034,
+S10050,Child-13 Family-16,طالب-13 أسرة-16,2484773296,2015-09-04,M,5,C,Jeddah,Sudanese,,G0035,JED-1
+S10051,Child-07 Family-11,طالبة-07 أسرة-11,1489475859,2009-05-20,F,11,A,Jeddah,Saudi,,G0036,
+S10052,Child-14 Family-18,طالبة-14 أسرة-18,2845139559,2014-10-06,F,6,C,Dammam,Jordanian,,G0037,DAM-9
+S10053,Child-28 Family-07,طالب-28 أسرة-07,2147806245,2018-09-26,M,3,A,Riyadh North,Syrian,,G0038,RIY-9
+S10054,Child-22 Family-04,طالب-22 أسرة-04,1233021682,2017-05-11,M,3,A,Riyadh North,Saudi,,G0039,
+S10055,Child-28 Family-20,طالب-28 أسرة-20,2217103869,2016-03-20,M,4,A,Riyadh North,Yemeni,,G0040,RIY-8
+S10056,Child-01 Family-20,طالب-01 أسرة-20,2156812876,2018-10-03,M,2,C,Riyadh North,Yemeni,,G0040,
+S10057,Child-37 Family-20,طالب-37 أسرة-20,2778698466,2013-07-17,M,7,C,Riyadh North,Yemeni,,G0040,
+S10058,Child-40 Family-02,طالب-40 أسرة-02,1689479929,2017-01-13,M,3,C,Riyadh North,Saudi,,G0041,
+S10059,Child-25 Family-19,طالب-25 أسرة-19,1855136837,2011-12-28,M,10,B,Riyadh East,Saudi,,G0042,RIY-6
+S10060,Child-07 Family-04,طالبة-07 أسرة-04,1586293295,2017-01-28,F,3,A,Riyadh North,Saudi,,G0043,
+S10061,Child-13 Family-04,طالب-13 أسرة-04,1586580146,2013-05-05,M,7,B,Riyadh North,Saudi,,G0043,
+S10062,Child-32 Family-20,طالبة-32 أسرة-20,1700655636,2015-03-01,F,6,A,Riyadh East,Saudi,,G0044,RIY-5
+S10063,Child-39 Family-01,طالب-39 أسرة-01,1891750886,2013-10-04,M,8,C,Jeddah,Saudi,,G0045,JED-2
+S10064,Child-21 Family-01,طالبة-21 أسرة-01,1255569453,2010-07-31,F,10,A,Jeddah,Saudi,,G0045,
+S10065,Child-24 Family-21,طالبة-24 أسرة-21,1350493279,2013-10-17,F,7,C,Riyadh East,Saudi,,G0046,RIY-8
+S10066,Child-38 Family-06,طالب-38 أسرة-06,2070135310,2008-07-24,M,12,A,Riyadh North,Pakistani,,G0047,
+S10067,Child-07 Family-19,طالبة-07 أسرة-19,2991666904,2011-07-21,F,9,B,Jeddah,Pakistani,,G0048,
+S10068,Child-06 Family-19,طالب-06 أسرة-19,2693483069,2014-05-25,M,6,B,Jeddah,Pakistani,,G0048,JED-5
+S10069,Child-34 Family-19,طالب-34 أسرة-19,2636665971,2009-05-17,M,11,A,Jeddah,Pakistani,"migraine, may rest in clinic",G0048,JED-6
+S10070,Child-40 Family-10,طالب-40 أسرة-10,1440593901,2011-01-10,M,9,B,Riyadh North,Saudi,,G0049,
+S10071,Child-09 Family-14,طالب-09 أسرة-14,1762995196,2015-08-19,M,6,A,Dammam,Saudi,"type 1 diabetes, insulin at lunch",G0050,
+S10072,Child-01 Family-12,طالب-01 أسرة-12,1812916940,2019-02-23,M,2,C,Jeddah,Saudi,,G0051,JED-3
+S10073,Child-34 Family-12,طالب-34 أسرة-12,1176914713,2012-02-11,M,8,C,Jeddah,Saudi,"type 1 diabetes, insulin at lunch",G0051,
+S10074,Child-28 Family-10,طالب-28 أسرة-10,2893479365,2016-02-06,M,4,C,Jeddah,Yemeni,,G0052,JED-1
+S10075,Child-26 Family-10,طالب-26 أسرة-10,2058665292,2016-11-23,M,4,B,Jeddah,Yemeni,,G0052,JED-8
+S10076,Child-33 Family-18,طالبة-33 أسرة-18,1455389705,2013-08-27,F,7,B,Riyadh North,Saudi,,G0053,
+S10077,Child-25 Family-18,طالب-25 أسرة-18,1259562491,2017-08-04,M,4,C,Riyadh North,Saudi,,G0053,
+S10078,Child-30 Family-06,طالب-30 أسرة-06,1551127557,2015-03-24,M,5,A,Jeddah,Saudi,severe egg allergy,G0054,
+S10079,Child-39 Family-17,طالب-39 أسرة-17,1975949521,2012-08-16,M,8,A,Jeddah,Saudi,,G0055,
+S10080,Child-15 Family-06,طالبة-15 أسرة-06,1417387998,2016-07-26,F,4,B,Jeddah,Saudi,,G0056,
+S10081,Child-16 Family-15,طالبة-16 أسرة-15,2795888742,2015-12-02,F,5,B,Riyadh East,Pakistani,,G0057,
+S10082,Child-18 Family-13,طالب-18 أسرة-13,1698085192,2017-12-17,M,4,C,Jeddah,Saudi,"epilepsy, care plan on file",G0058,
+S10083,Child-29 Family-04,طالبة-29 أسرة-04,2479045243,2016-01-04,F,5,C,Riyadh North,Jordanian,,G0059,RIY-1
+S10084,Child-04 Family-02,طالبة-04 أسرة-02,1200556501,2015-07-06,F,5,B,Riyadh North,Saudi,,G0060,RIY-3
+S10085,Child-33 Family-02,طالبة-33 أسرة-02,1094612894,2010-09-02,F,10,B,Riyadh North,Saudi,"epilepsy, care plan on file",G0060,RIY-5
+S10086,Child-37 Family-07,طالب-37 أسرة-07,1485452456,2018-04-06,M,2,B,Riyadh North,Saudi,,G0061,
+S10087,Child-36 Family-07,طالبة-36 أسرة-07,1500377971,2017-05-06,F,3,A,Riyadh North,Saudi,"ADHD, extra time in tests",G0061,
+S10088,Child-07 Family-03,طالبة-07 أسرة-03,1945401030,2010-03-16,F,10,C,Jeddah,Saudi,,G0062,
+S10089,Child-33 Family-03,طالبة-33 أسرة-03,1735626855,2020-07-05,F,1,C,Jeddah,Saudi,,G0062,
+S10090,Child-21 Family-12,طالبة-21 أسرة-12,2935272255,2012-12-10,F,8,B,Dammam,Syrian,,G0063,
+S10091,Child-07 Family-12,طالبة-07 أسرة-12,2629844854,2020-08-03,F,1,A,Dammam,Syrian,,G0063,
+S10092,Child-08 Family-01,طالب-08 أسرة-01,1491107169,2015-07-15,M,5,C,Riyadh East,Saudi,,G0064,
+S10093,Child-40 Family-07,طالب-40 أسرة-07,2798741331,2018-10-14,M,2,B,Dammam,Egyptian,,G0065,
+S10094,Child-10 Family-24,طالبة-10 أسرة-24,1320568054,2017-09-01,F,3,B,Jeddah,Saudi,,G0066,JED-4
+S10095,Child-03 Family-15,طالب-03 أسرة-15,2539018640,2017-11-08,M,3,A,Jeddah,Egyptian,,G0067,
+S10096,Child-17 Family-04,طالبة-17 أسرة-04,2699443866,2016-09-03,F,4,B,Jeddah,Jordanian,,G0068,JED-2
+S10097,Child-10 Family-04,طالبة-10 أسرة-04,2108796081,2019-08-18,F,1,A,Jeddah,Jordanian,,G0068,
+S10098,Child-33 Family-16,طالبة-33 أسرة-16,1738281192,2015-03-19,F,5,B,Dammam,Saudi,,G0069,DAM-8
+S10099,Child-28 Family-05,طالب-28 أسرة-05,1408276818,2018-09-05,M,2,B,Jeddah,Saudi,,G0070,
+S10100,Child-07 Family-04,طالبة-07 أسرة-04,2620700574,2018-10-18,F,3,C,Jeddah,Jordanian,,G0071,JED-3
+S10101,Child-12 Family-04,طالب-12 أسرة-04,2139223850,2014-10-15,M,6,A,Jeddah,Jordanian,,G0071,JED-6
+S10102,Child-28 Family-20,طالب-28 أسرة-20,1740421834,2008-04-29,M,12,A,Dammam,Saudi,,G0072,
+S10103,Child-26 Family-20,طالب-26 أسرة-20,1515479542,2009-07-11,M,11,A,Dammam,Saudi,,G0072,
+S10104,Child-01 Family-15,طالب-01 أسرة-15,1366816406,2010-06-22,M,10,A,Riyadh North,Saudi,,G0073,RIY-1
+S10105,Child-15 Family-15,طالبة-15 أسرة-15,1008401151,2014-02-22,F,6,A,Riyadh North,Saudi,,G0073,
+S10106,Child-20 Family-14,طالبة-20 أسرة-14,2164305177,2009-07-12,F,11,C,Jeddah,Yemeni,,G0074,JED-3
+S10107,Child-12 Family-05,طالب-12 أسرة-05,1194388934,2015-12-08,M,5,B,Riyadh East,Saudi,,G0075,
+S10108,Child-31 Family-05,طالبة-31 أسرة-05,1299001875,2010-10-08,F,10,A,Riyadh East,Saudi,,G0075,RIY-9
+S10109,Child-29 Family-21,طالبة-29 أسرة-21,1028752250,2017-11-12,F,3,C,Jeddah,Saudi,,G0076,
+S10110,Child-38 Family-06,طالب-38 أسرة-06,2146283896,2012-05-05,M,8,A,Dammam,Yemeni,,G0077,
+S10111,Child-40 Family-06,طالب-40 أسرة-06,2724949049,2014-07-03,M,6,C,Dammam,Yemeni,,G0077,DAM-7
+S10112,Child-29 Family-06,طالبة-29 أسرة-06,2944491771,2020-07-05,F,1,C,Dammam,Yemeni,,G0077,DAM-8
+S10113,Child-05 Family-01,طالبة-05 أسرة-01,2530955748,2015-02-06,F,5,B,Jeddah,Syrian,,G0078,
+S10114,Child-09 Family-24,طالب-09 أسرة-24,2508793607,2016-09-19,M,4,B,Riyadh North,Yemeni,,G0079,
+S10115,Child-21 Family-24,طالبة-21 أسرة-24,2895082460,2016-01-24,F,4,A,Riyadh North,Yemeni,,G0079,
+S10116,Child-12 Family-24,طالب-12 أسرة-24,2569927263,2018-12-31,M,2,C,Riyadh North,Yemeni,,G0079,RIY-9
+S10117,Child-09 Family-04,طالب-09 أسرة-04,1931071271,2011-05-20,M,9,A,Riyadh East,Saudi,,G0080,RIY-8
+S10118,Child-01 Family-04,طالب-01 أسرة-04,1976501560,2016-08-23,M,4,A,Riyadh East,Saudi,,G0080,RIY-5
+S10119,Child-06 Family-18,طالب-06 أسرة-18,2373515020,2018-01-27,M,2,A,Jeddah,Sudanese,,G0081,
+S10120,Child-20 Family-18,طالبة-20 أسرة-18,2764981711,2010-03-25,F,10,B,Jeddah,Sudanese,,G0081,
+S10121,Child-11 Family-14,طالبة-11 أسرة-14,1365065898,2014-06-25,F,7,C,Riyadh North,Saudi,,G0082,
+S10122,Child-09 Family-14,طالب-09 أسرة-14,1303626230,2012-12-06,M,8,B,Riyadh North,Saudi,,G0082,
+S10123,Child-15 Family-11,طالبة-15 أسرة-11,1720137231,2018-02-04,F,2,C,Riyadh North,Saudi,,G0083,
+S10124,Child-32 Family-11,طالبة-32 أسرة-11,1908535545,2010-08-10,F,11,B,Riyadh North,Saudi,"hearing aid, front seat",G0083,RIY-8
+S10125,Child-12 Family-11,طالب-12 أسرة-11,1230889112,2016-02-27,M,4,C,Riyadh North,Saudi,,G0083,RIY-4
+S10126,Child-02 Family-23,طالب-02 أسرة-23,1952253848,2008-12-12,M,12,B,Dammam,Saudi,,G0084,
+S10127,Child-02 Family-23,طالب-02 أسرة-23,1912832759,2015-01-20,M,5,B,Riyadh East,Saudi,,G0085,RIY-1
+S10128,Child-29 Family-14,طالبة-29 أسرة-14,1358439453,2015-04-06,F,6,A,Riyadh East,Saudi,,G0086,RIY-1
+S10129,Child-32 Family-14,طالبة-32 أسرة-14,1382926665,2017-07-02,F,3,A,Riyadh East,Saudi,,G0086,RIY-5
+S10130,Child-26 Family-02,طالب-26 أسرة-02,2524065139,2019-03-24,M,2,A,Dammam,Syrian,,G0087,
+S10131,Child-34 Family-02,طالب-34 أسرة-02,2520708445,2017-08-06,M,3,B,Dammam,Syrian,,G0087,
+S10132,Child-20 Family-04,طالبة-20 أسرة-04,2967694258,2012-10-07,F,8,A,Riyadh North,Egyptian,,G0088,RIY-9
+S10133,Child-24 Family-04,طالبة-24 أسرة-04,2349031924,2017-04-21,F,3,A,Riyadh North,Egyptian,,G0088,RIY-4
+S10134,Child-32 Family-04,طالبة-32 أسرة-04,2623146487,2017-01-03,F,3,A,Riyadh North,Egyptian,,G0088,
+S10135,Child-04 Family-21,طالبة-04 أسرة-21,1999191377,2013-05-09,F,7,C,Riyadh North,Saudi,,G0089,RIY-3
+S10136,Child-16 Family-07,طالبة-16 أسرة-07,1286258883,2010-02-03,F,10,A,Riyadh North,Saudi,,G0090,RIY-6
+S10137,Child-21 Family-07,طالبة-21 أسرة-07,1174206418,2015-04-04,F,5,B,Riyadh North,Saudi,"epilepsy, care plan on file",G0090,RIY-2
+S10138,Child-10 Family-07,طالبة-10 أسرة-07,1381655201,2018-09-26,F,3,C,Riyadh North,Saudi,,G0090,RIY-8
+S10139,Child-08 Family-06,طالب-08 أسرة-06,1622572116,2015-12-03,M,5,C,Jeddah,Saudi,,G0091,JED-4
+S10140,Child-07 Family-06,طالبة-07 أسرة-06,1411171607,2018-08-03,F,3,A,Jeddah,Saudi,,G0091,JED-7
+S10141,Child-35 Family-06,طالبة-35 أسرة-06,1847332397,2019-06-19,F,1,C,Jeddah,Saudi,,G0091,JED-6
+S10142,Child-05 Family-11,طالبة-05 أسرة-11,1717126493,2010-09-03,F,10,A,Riyadh North,Saudi,,G0092,RIY-8
+S10143,Child-24 Family-05,طالبة-24 أسرة-05,1322584020,2012-11-12,F,9,B,Riyadh East,Saudi,,G0093,
+S10144,Child-38 Family-05,طالب-38 أسرة-05,1259092271,2010-09-21,M,10,B,Riyadh East,Saudi,,G0093,
+S10145,Child-39 Family-05,طالب-39 أسرة-05,1008178590,2016-04-08,M,4,C,Riyadh East,Saudi,,G0093,RIY-8
+S10146,Child-37 Family-14,طالب-37 أسرة-14,1393577265,2018-05-15,M,2,A,Jeddah,Saudi,,G0094,JED-9
+S10147,Child-10 Family-14,طالبة-10 أسرة-14,1797241174,2012-05-08,F,9,B,Jeddah,Saudi,,G0094,
+S10148,Child-01 Family-18,طالب-01 أسرة-18,1504983729,2016-10-30,M,5,C,Riyadh East,Saudi,,G0095,
+S10149,Child-17 Family-18,طالبة-17 أسرة-18,1809944327,2017-11-15,F,4,A,Riyadh East,Saudi,,G0095,
+S10150,Child-05 Family-03,طالبة-05 أسرة-03,1444012886,2014-10-08,F,7,A,Riyadh North,Saudi,"asthma, inhaler in bag",G0096,
+S10151,Child-14 Family-14,طالبة-14 أسرة-14,2393924735,2010-06-02,F,10,A,Riyadh East,Pakistani,,G0097,RIY-9
+S10152,Child-13 Family-14,طالب-13 أسرة-14,2958763240,2020-05-31,M,1,A,Riyadh East,Pakistani,,G0097,
+S10153,Child-26 Family-09,طالب-26 أسرة-09,2780243771,2009-07-20,M,11,B,Riyadh East,Egyptian,,G0098,RIY-1
+S10154,Child-29 Family-09,طالبة-29 أسرة-09,2418273128,2017-01-01,F,3,A,Riyadh East,Egyptian,,G0098,RIY-7
+S10155,Child-16 Family-09,طالبة-16 أسرة-09,2842326621,2013-06-09,F,8,B,Riyadh East,Egyptian,,G0098,
+S10156,Child-35 Family-21,طالبة-35 أسرة-21,2278795332,2011-01-12,F,9,A,Jeddah,Indian,"nut allergy, carries auto-injector",G0099,
+S10157,Child-34 Family-21,طالب-34 أسرة-21,2061200683,2018-02-24,M,2,B,Jeddah,Indian,,G0099,JED-7
+S10158,Child-20 Family-12,طالبة-20 أسرة-12,1880919910,2017-07-02,F,3,A,Riyadh East,Saudi,,G0100,RIY-4
+S10159,Child-29 Family-12,طالبة-29 أسرة-12,1013130859,2011-06-29,F,10,A,Riyadh East,Saudi,,G0100,
+S10160,Child-08 Family-12,طالب-08 أسرة-12,1520841200,2012-01-09,M,8,C,Riyadh East,Saudi,,G0100,
+S10161,Child-36 Family-13,طالبة-36 أسرة-13,1373460168,2019-05-22,F,1,A,Jeddah,Saudi,,G0101,JED-1
+S10162,Child-13 Family-24,طالب-13 أسرة-24,1738737146,2013-03-09,M,7,B,Riyadh North,Saudi,,G0102,
+S10163,Child-13 Family-16,طالب-13 أسرة-16,1287368371,2011-10-03,M,9,C,Riyadh North,Saudi,,G0103,
+S10164,Child-11 Family-02,طالبة-11 أسرة-02,1575524209,2019-07-15,F,1,A,Dammam,Saudi,,G0104,DAM-6
+S10165,Child-35 Family-02,طالبة-35 أسرة-02,1456818623,2015-09-06,F,5,B,Dammam,Saudi,,G0104,DAM-1
+S10166,Child-38 Family-16,طالب-38 أسرة-16,1842999278,2016-09-21,M,4,C,Riyadh North,Saudi,,G0105,
+S10167,Child-28 Family-13,طالب-28 أسرة-13,1541842389,2010-06-22,M,11,C,Riyadh East,Saudi,,G0106,RIY-4
+S10168,Child-09 Family-13,طالب-09 أسرة-13,1065816678,2018-10-07,M,2,C,Riyadh East,Saudi,,G0106,RIY-1
+S10169,Child-01 Family-13,طالب-01 أسرة-13,1961865556,2020-03-08,M,1,B,Riyadh North,Saudi,,G0107,
+S10170,Child-33 Family-08,طالبة-33 أسرة-08,1607198947,2013-10-08,F,7,B,Jeddah,Saudi,,G0108,
+S10171,Child-21 Family-08,طالبة-21 أسرة-08,1011329219,2017-01-19,F,3,B,Jeddah,Saudi,,G0108,JED-4
+S10172,Child-25 Family-08,طالب-25 أسرة-08,1581149360,2016-01-03,M,5,B,Jeddah,Saudi,,G0108,JED-5
+S10173,Child-20 Family-05,طالبة-20 أسرة-05,1362459696,2019-08-24,F,2,C,Riyadh East,Saudi,,G0109,RIY-8
+S10174,Child-23 Family-05,طالب-23 أسرة-05,1093338495,2013-08-03,M,7,A,Riyadh East,Saudi,,G0109,RIY-1
+S10175,Child-36 Family-15,طالبة-36 أسرة-15,1094235958,2019-04-01,F,2,A,Dammam,Saudi,severe egg allergy,G0110,
+S10176,Child-23 Family-15,طالب-23 أسرة-15,1446351960,2017-08-19,M,4,A,Dammam,Saudi,,G0110,
+S10177,Child-20 Family-15,طالبة-20 أسرة-15,1147112690,2011-03-30,F,9,A,Dammam,Saudi,,G0110,
+S10178,Child-05 Family-09,طالبة-05 أسرة-09,2984765835,2012-03-21,F,8,A,Riyadh East,Jordanian,,G0111,
+S10179,Child-07 Family-20,طالبة-07 أسرة-20,2312469175,2015-05-10,F,5,B,Riyadh East,Indian,,G0112,
+S10180,Child-21 Family-20,طالبة-21 أسرة-20,1342589263,2017-03-03,F,3,A,Jeddah,Saudi,"type 1 diabetes, insulin at lunch",G0113,
+S10181,Child-35 Family-19,طالبة-35 أسرة-19,1400231262,2010-03-27,F,10,C,Jeddah,Saudi,,G0114,
+S10182,Child-31 Family-19,طالبة-31 أسرة-19,1350857293,2019-10-13,F,1,C,Jeddah,Saudi,,G0114,JED-4
+S10183,Child-26 Family-05,طالب-26 أسرة-05,1630955461,2014-07-08,M,6,C,Riyadh North,Saudi,,G0115,
+S10184,Child-02 Family-08,طالب-02 أسرة-08,1897533393,2011-08-14,M,9,B,Riyadh East,Saudi,,G0116,RIY-6
+S10185,Child-28 Family-05,طالب-28 أسرة-05,2173238762,2010-05-26,M,11,A,Riyadh East,Pakistani,,G0117,
+S10186,Child-39 Family-23,طالب-39 أسرة-23,1962516508,2013-04-03,M,7,C,Riyadh East,Saudi,,G0118,RIY-3
+S10187,Child-21 Family-23,طالبة-21 أسرة-23,1370227806,2015-05-07,F,5,A,Riyadh East,Saudi,"hearing aid, front seat",G0118,
+S10188,Child-16 Family-23,طالبة-16 أسرة-23,1303262907,2018-02-16,F,2,C,Riyadh East,Saudi,,G0118,
+S10189,Child-31 Family-21,طالبة-31 أسرة-21,1351959630,2018-07-26,F,3,B,Riyadh East,Saudi,,G0119,
+S10190,Child-38 Family-23,طالب-38 أسرة-23,1736060890,2013-08-19,M,7,C,Riyadh East,Saudi,,G0120,
+S10191,Child-38 Family-14,طالب-38 أسرة-14,1046589209,2009-04-10,M,11,A,Jeddah,Saudi,,G0121,
+S10192,Child-17 Family-23,طالبة-17 أسرة-23,2590699769,2014-07-22,F,6,B,Riyadh North,Sudanese,,G0122,
+S10193,Child-16 Family-23,طالبة-16 أسرة-23,2726537477,2010-04-27,F,10,B,Riyadh North,Sudanese,severe egg allergy,G0122,RIY-4
+S10194,Child-39 Family-23,طالب-39 أسرة-23,2085063663,2010-05-02,M,10,C,Riyadh North,Sudanese,severe egg allergy,G0122,RIY-8
+S10195,Child-17 Family-05,طالبة-17 أسرة-05,1601862310,2018-01-02,F,2,C,Riyadh North,Saudi,,G0123,
+S10196,Child-21 Family-19,طالبة-21 أسرة-19,1030789719,2008-10-21,F,12,B,Riyadh North,Saudi,"hearing aid, front seat",G0124,RIY-1
+S10197,Child-35 Family-14,طالبة-35 أسرة-14,1586147992,2016-01-24,F,4,C,Jeddah,Saudi,,G0125,
+S10198,Child-09 Family-01,طالب-09 أسرة-01,1058264115,2017-08-28,M,3,B,Jeddah,Saudi,,G0126,JED-5
+S10199,Child-20 Family-01,طالبة-20 أسرة-01,1020472615,2012-11-06,F,8,C,Jeddah,Saudi,,G0126,JED-2
+S10200,Child-03 Family-13,طالب-03 أسرة-13,1995305798,2016-11-06,M,4,C,Riyadh East,Saudi,,G0127,
+S10201,Child-40 Family-11,طالب-40 أسرة-11,1633505523,2015-05-09,M,5,C,Riyadh East,Saudi,,G0128,RIY-4
+S10202,Child-35 Family-15,طالبة-35 أسرة-15,1955558679,2015-02-01,F,6,A,Riyadh North,Saudi,,G0129,RIY-1
+S10203,Child-26 Family-15,طالب-26 أسرة-15,1045220444,2017-07-07,M,4,B,Riyadh North,Saudi,,G0129,RIY-9
+S10204,Child-12 Family-02,طالب-12 أسرة-02,1614524909,2017-09-18,M,3,B,Jeddah,Saudi,,G0130,JED-4
+S10205,Child-03 Family-07,طالب-03 أسرة-07,1662786400,2017-12-19,M,4,B,Riyadh North,Saudi,,G0131,
+S10206,Child-07 Family-11,طالبة-07 أسرة-11,1345446980,2010-08-21,F,10,B,Riyadh North,Saudi,,G0132,RIY-5
+S10207,Child-22 Family-01,طالب-22 أسرة-01,2749907076,2012-12-20,M,8,B,Riyadh North,Jordanian,,G0133,
+S10208,Child-36 Family-01,طالبة-36 أسرة-01,2874947565,2008-03-05,F,12,A,Riyadh North,Jordanian,,G0133,RIY-7
+S10209,Child-35 Family-01,طالبة-35 أسرة-01,2882755609,2019-03-29,F,2,A,Riyadh North,Jordanian,,G0133,
+S10210,Child-39 Family-20,طالب-39 أسرة-20,2772042085,2014-08-23,M,6,B,Dammam,Jordanian,,G0134,
+S10211,Child-11 Family-20,طالبة-11 أسرة-20,2893592996,2012-03-12,F,8,A,Dammam,Jordanian,,G0134,DAM-9
+S10212,Child-02 Family-19,طالب-02 أسرة-19,2110500482,2017-08-16,M,3,A,Riyadh East,Pakistani,,G0135,
+S10213,Child-13 Family-03,طالب-13 أسرة-03,1535210589,2019-10-08,M,1,B,Dammam,Saudi,,G0136,
+S10214,Child-27 Family-03,طالبة-27 أسرة-03,1763349929,2014-09-25,F,6,C,Dammam,Saudi,,G0136,DAM-3
+S10215,Child-40 Family-03,طالب-40 أسرة-03,1431817742,2017-09-03,M,3,B,Dammam,Saudi,,G0136,DAM-6
+S10216,Child-19 Family-04,طالبة-19 أسرة-04,1664680554,2010-12-16,F,11,A,Riyadh North,Saudi,,G0137,RIY-9
+S10217,Child-10 Family-11,طالبة-10 أسرة-11,2602895824,2015-03-23,F,5,A,Dammam,Sudanese,,G0138,
+S10218,Child-34 Family-11,طالب-34 أسرة-11,2412806154,2014-07-25,M,6,B,Dammam,Sudanese,,G0138,DAM-9
+S10219,Child-35 Family-11,طالبة-35 أسرة-11,2329747510,2016-11-19,F,5,C,Dammam,Sudanese,,G0138,
+S10220,Child-21 Family-17,طالبة-21 أسرة-17,2133536585,2010-06-11,F,11,B,Riyadh North,Egyptian,,G0139,
+S10221,Child-34 Family-08,طالب-34 أسرة-08,1780701462,2013-07-11,M,7,A,Jeddah,Saudi,,G0140,JED-8
+S10222,Child-09 Family-08,طالب-09 أسرة-08,1982507780,2013-01-18,M,7,C,Jeddah,Saudi,,G0140,
+S10223,Child-29 Family-01,طالبة-29 أسرة-01,1528328246,2018-01-11,F,2,A,Riyadh East,Saudi,,G0141,RIY-4
+S10224,Child-29 Family-11,طالبة-29 أسرة-11,1250787724,2016-09-15,F,4,C,Riyadh North,Saudi,,G0142,
+S10225,Child-10 Family-11,طالبة-10 أسرة-11,1288708060,2014-07-30,F,6,B,Riyadh East,Saudi,,G0143,
+S10226,Child-14 Family-06,طالبة-14 أسرة-06,1317630295,2017-05-31,F,3,C,Riyadh East,Saudi,,G0144,
+S10227,Child-23 Family-04,طالب-23 أسرة-04,2022686197,2019-04-30,M,2,B,Riyadh East,Pakistani,,G0145,
+S10228,Child-09 Family-04,طالب-09 أسرة-04,2514756988,2008-07-03,M,12,A,Riyadh East,Pakistani,"migraine, may rest in clinic",G0145,RIY-7
+S10229,Child-16 Family-13,طالبة-16 أسرة-13,1011344158,2012-03-29,F,8,C,Riyadh North,Saudi,,G0146,RIY-5
+S10230,Child-17 Family-13,طالبة-17 أسرة-13,1636067808,2009-12-28,F,11,B,Riyadh North,Saudi,,G0146,
+S10231,Child-37 Family-13,طالب-37 أسرة-13,1317398648,2013-02-25,M,7,B,Riyadh North,Saudi,,G0146,RIY-8
+S10232,Child-19 Family-15,طالبة-19 أسرة-15,1431606083,2012-06-20,F,8,B,Riyadh East,Saudi,,G0147,
+S10233,Child-30 Family-11,طالب-30 أسرة-11,2315296114,2011-05-12,M,9,C,Dammam,Syrian,,G0148,
+S10234,Child-12 Family-01,طالب-12 أسرة-01,1909438553,2017-09-30,M,4,C,Riyadh East,Saudi,,G0149,RIY-8
+S10235,Child-23 Family-01,طالب-23 أسرة-01,1080080546,2008-06-12,M,12,A,Riyadh East,Saudi,"asthma, inhaler in bag",G0149,
+S10236,Child-27 Family-01,طالبة-27 أسرة-01,1376850508,2018-01-12,F,2,B,Riyadh East,Saudi,,G0149,
+S10237,Child-32 Family-24,طالبة-32 أسرة-24,2885386670,2020-08-16,F,1,B,Dammam,Syrian,,G0150,DAM-6
+S10238,Child-28 Family-24,طالب-28 أسرة-24,2313881989,2014-08-19,M,6,C,Dammam,Syrian,,G0150,DAM-8
+S10239,Child-27 Family-24,طالبة-27 أسرة-24,1553506211,2008-04-26,F,12,A,Riyadh East,Saudi,,G0151,
+S10240,Child-20 Family-04,طالبة-20 أسرة-04,2174451824,2017-12-25,F,3,A,Jeddah,Jordanian,,G0152,JED-9
+S10241,Child-28 Family-04,طالب-28 أسرة-04,2563297841,2017-10-13,M,3,A,Jeddah,Jordanian,"hearing aid, front seat",G0152,
+S10242,Child-31 Family-17,طالبة-31 أسرة-17,1996213940,2017-08-21,F,3,C,Riyadh East,Saudi,,G0153,
+S10243,Child-32 Family-06,طالبة-32 أسرة-06,2109804520,2016-02-03,F,5,B,Riyadh East,Jordanian,,G0154,
+S10244,Child-25 Family-13,طالب-25 أسرة-13,1467229233,2020-05-25,M,1,C,Riyadh East,Saudi,,G0155,RIY-9
+S10245,Child-22 Family-15,طالب-22 أسرة-15,2052672492,2015-07-04,M,5,B,Jeddah,Syrian,"type 1 diabetes, insulin at lunch",G0156,JED-9
+S10246,Child-22 Family-21,طالب-22 أسرة-21,2411900632,2012-11-25,M,8,A,Jeddah,Indian,,G0157,JED-4
+S10247,Child-10 Family-14,طالبة-10 أسرة-14,1268517086,2010-12-06,F,10,A,Riyadh North,Saudi,,G0158,
+S10248,Child-34 Family-23,طالب-34 أسرة-23,1414916563,2015-11-27,M,5,B,Riyadh North,Saudi,,G0159,
+S10249,Child-39 Family-23,طالب-39 أسرة-23,1424861515,2018-02-08,M,2,B,Riyadh North,Saudi,,G0159,RIY-3
+S10250,Child-21 Family-06,طالبة-21 أسرة-06,1314075077,2015-02-27,F,6,C,Dammam,Saudi,,G0160,DAM-9
+S10251,Child-11 Family-18,طالبة-11 أسرة-18,1116443594,2011-05-27,F,9,C,Riyadh East,Saudi,"hearing aid, front seat",G0161,
+S10252,Child-15 Family-18,طالبة-15 أسرة-18,1902269251,2011-04-17,F,9,A,Riyadh East,Saudi,,G0161,
+S10253,Child-10 Family-18,طالبة-10 أسرة-18,1666074125,2020-11-01,F,1,C,Riyadh North,Saudi,,G0162,RIY-9
+S10254,Child-15 Family-18,طالبة-15 أسرة-18,1586659093,2018-05-15,F,2,A,Riyadh North,Saudi,,G0162,RIY-8
+S10255,Child-25 Family-19,طالب-25 أسرة-19,1574751518,2015-01-13,M,6,C,Riyadh East,Saudi,,G0163,
+S10256,Child-30 Family-05,طالب-30 أسرة-05,1613525454,2011-07-23,M,9,C,Jeddah,Saudi,,G0164,
+S10257,Child-27 Family-05,طالبة-27 أسرة-05,1247557247,2011-01-14,F,9,A,Jeddah,Saudi,,G0164,
+S10258,Child-28 Family-21,طالب-28 أسرة-21,2419568155,2018-05-17,M,2,A,Riyadh East,Indian,,G0165,
+S10259,Child-38 Family-21,طالب-38 أسرة-21,2848684080,2015-08-11,M,6,A,Riyadh East,Indian,,G0165,
+S10260,Child-26 Family-04,طالب-26 أسرة-04,1115150744,2018-12-15,M,3,B,Riyadh East,Saudi,,G0166,
+S10261,Child-17 Family-04,طالبة-17 أسرة-04,1057524872,2015-10-29,F,6,B,Riyadh East,Saudi,"ADHD, extra time in tests",G0166,RIY-6
+S10262,Child-21 Family-04,طالبة-21 أسرة-04,1298828572,2013-01-02,F,7,B,Riyadh East,Saudi,,G0166,
+S10263,Child-39 Family-14,طالب-39 أسرة-14,1211623459,2011-03-16,M,9,A,Dammam,Saudi,,G0167,
+S10264,Child-27 Family-09,طالبة-27 أسرة-09,1830407786,2010-04-09,F,11,A,Riyadh North,Saudi,,G0168,
+S10265,Child-26 Family-12,طالب-26 أسرة-12,2262510688,2013-05-29,M,7,B,Riyadh North,Yemeni,,G0169,RIY-5
+S10266,Child-09 Family-12,طالب-09 أسرة-12,2597053630,2012-04-20,M,8,A,Riyadh North,Yemeni,,G0169,
+S10267,Child-07 Family-19,طالبة-07 أسرة-19,2377238603,2018-01-08,F,2,B,Riyadh North,Indian,,G0170,RIY-6
+S10268,Child-01 Family-19,طالب-01 أسرة-19,2087311254,2016-09-02,M,4,A,Riyadh North,Indian,,G0170,RIY-1
+S10269,Child-33 Family-03,طالبة-33 أسرة-03,2868756112,2018-12-25,F,2,C,Riyadh North,Pakistani,,G0171,RIY-8
+S10270,Child-37 Family-07,طالب-37 أسرة-07,1289757614,2017-05-01,M,3,A,Jeddah,Saudi,,G0172,JED-1
+S10271,Child-23 Family-07,طالب-23 أسرة-07,1752986897,2013-03-14,M,7,C,Jeddah,Saudi,,G0172,
+S10272,Child-07 Family-07,طالبة-07 أسرة-07,1736370558,2019-03-10,F,1,A,Jeddah,Saudi,,G0172,JED-3
+S10273,Child-01 Family-04,طالب-01 أسرة-04,2858892879,2016-07-18,M,5,A,Jeddah,Syrian,,G0173,JED-5
+S10274,Child-29 Family-04,طالبة-29 أسرة-04,2551003401,2020-02-19,F,1,A,Jeddah,Syrian,,G0173,JED-2
+S10275,Child-27 Family-12,طالبة-27 أسرة-12,1529325856,2018-08-13,F,2,C,Riyadh North,Saudi,,G0174,RIY-9
+S10276,Child-21 Family-12,طالبة-21 أسرة-12,1547448150,2014-03-04,F,6,A,Riyadh North,Saudi,,G0174,
+S10277,Child-39 Family-09,طالب-39 أسرة-09,2336616180,2018-10-26,M,2,A,Dammam,Yemeni,,G0175,DAM-9
+S10278,Child-07 Family-23,طالبة-07 أسرة-23,1259286031,2013-07-22,F,8,A,Dammam,Saudi,,G0176,
+S10279,Child-35 Family-23,طالبة-35 أسرة-23,1145397986,2017-09-11,F,3,A,Dammam,Saudi,,G0176,DAM-8
+S10280,Child-21 Family-23,طالبة-21 أسرة-23,1246245104,2016-07-29,F,4,C,Dammam,Saudi,,G0176,
+S10281,Child-04 Family-01,طالبة-04 أسرة-01,1319184085,2016-12-22,F,4,B,Riyadh North,Saudi,,G0177,RIY-7
+S10282,Child-25 Family-01,طالب-25 أسرة-01,1200663884,2019-05-07,M,1,A,Riyadh North,Saudi,,G0177,RIY-1
+S10283,Child-11 Family-11,طالبة-11 أسرة-11,1797727671,2019-10-29,F,1,C,Riyadh East,Saudi,,G0178,
+S10284,Child-06 Family-11,طالب-06 أسرة-11,1946453244,2016-06-12,M,5,A,Riyadh East,Saudi,,G0178,
+S10285,Child-20 Family-12,طالبة-20 أسرة-12,1115088609,2015-06-29,F,5,B,Dammam,Saudi,"epilepsy, care plan on file",G0179,
+S10286,Child-32 Family-12,طالبة-32 أسرة-12,1066281690,2015-06-22,F,6,B,Dammam,Saudi,,G0179,DAM-8
+S10287,Child-19 Family-12,طالبة-19 أسرة-12,1316203255,2015-05-08,F,6,B,Dammam,Saudi,,G0179,
+S10288,Child-08 Family-20,طالب-08 أسرة-20,2067256299,2016-04-25,M,5,B,Riyadh North,Sudanese,"ADHD, extra time in tests",G0180,RIY-5
+S10289,Child-35 Family-04,طالبة-35 أسرة-04,1447927891,2009-09-22,F,11,B,Riyadh North,Saudi,,G0181,
+S10290,Child-11 Family-05,طالبة-11 أسرة-05,1880356998,2018-07-26,F,3,C,Riyadh East,Saudi,,G0182,RIY-9
+S10291,Child-01 Family-16,طالب-01 أسرة-16,1021096245,2008-03-24,M,12,A,Riyadh North,Saudi,,G0183,
+S10292,Child-35 Family-18,طالبة-35 أسرة-18,2605014879,2020-12-05,F,1,B,Jeddah,Syrian,,G0184,
+S10293,Child-02 Family-18,طالب-02 أسرة-18,1809007888,2010-04-08,M,11,B,Riyadh East,Saudi,,G0185,
+S10294,Child-16 Family-16,طالبة-16 أسرة-16,2885220806,2014-08-27,F,6,B,Dammam,Sudanese,,G0186,DAM-3
+S10295,Child-09 Family-16,طالب-09 أسرة-16,2602864728,2017-02-25,M,4,B,Dammam,Sudanese,,G0186,DAM-2
+S10296,Child-22 Family-15,طالب-22 أسرة-15,1246291893,2017-07-09,M,3,B,Jeddah,Saudi,,G0187,
+S10297,Child-06 Family-15,طالب-06 أسرة-15,1332552210,2016-08-06,M,5,A,Jeddah,Saudi,,G0187,
+S10298,Child-01 Family-20,طالب-01 أسرة-20,2477513485,2018-01-07,M,2,C,Jeddah,Jordanian,,G0188,
+S10299,Child-13 Family-20,طالب-13 أسرة-20,2436803576,2015-05-04,M,5,A,Jeddah,Jordanian,,G0188,
+S10300,Child-16 Family-20,طالبة-16 أسرة-20,2755812117,2017-04-26,F,4,C,Jeddah,Jordanian,,G0188,
+S10301,Child-21 Family-16,طالبة-21 أسرة-16,1044328010,2018-12-07,F,2,C,Jeddah,Saudi,,G0189,JED-5
+S10302,Child-30 Family-16,طالب-30 أسرة-16,1875398043,2013-08-02,M,7,A,Jeddah,Saudi,,G0189,JED-1
+S10303,Child-37 Family-16,طالب-37 أسرة-16,1113816113,2012-10-08,M,8,C,Jeddah,Saudi,,G0189,
+S10304,Child-10 Family-13,طالبة-10 أسرة-13,1401058945,2011-11-26,F,9,C,Riyadh North,Saudi,,G0190,RIY-1
+S10305,Child-07 Family-20,طالبة-07 أسرة-20,1989962657,2010-05-16,F,10,B,Jeddah,Saudi,,G0191,
+S10306,Child-07 Family-17,طالبة-07 أسرة-17,1326289196,2019-03-27,F,1,A,Jeddah,Saudi,,G0192,JED-8
+S10307,Child-11 Family-17,طالبة-11 أسرة-17,1784601878,2019-07-11,F,2,A,Jeddah,Saudi,,G0192,JED-1
+S10308,Child-26 Family-17,طالب-26 أسرة-17,1344254519,2012-12-06,M,9,B,Jeddah,Saudi,,G0192,
+S10309,Child-06 Family-14,طالب-06 أسرة-14,2707402997,2015-11-22,M,5,C,Riyadh East,Yemeni,,G0193,RIY-3
+S10310,Child-14 Family-14,طالبة-14 أسرة-14,2955222174,2010-12-28,F,10,B,Riyadh East,Yemeni,,G0193,
+S10311,Child-12 Family-21,طالب-12 أسرة-21,2913104588,2018-01-12,M,3,C,Riyadh East,Jordanian,,G0194,
+S10312,Child-36 Family-01,طالبة-36 أسرة-01,1376252601,2014-10-05,F,6,C,Dammam,Saudi,,G0195,
+S10313,Child-04 Family-01,طالبة-04 أسرة-01,1392740935,2018-05-10,F,3,A,Dammam,Saudi,,G0195,
+S10314,Child-16 Family-01,طالبة-16 أسرة-01,1077758070,2016-12-18,F,4,C,Dammam,Saudi,,G0195,
+S10315,Child-01 Family-01,طالب-01 أسرة-01,1265234938,2018-09-29,M,3,A,Dammam,Saudi,,G0196,DAM-5
+S10316,Child-14 Family-02,طالبة-14 أسرة-02,1451302525,2009-08-09,F,12,B,Jeddah,Saudi,,G0197,JED-6
+S10317,Child-03 Family-14,طالب-03 أسرة-14,1355728425,2013-10-05,M,7,B,Riyadh North,Saudi,,G0198,RIY-6
+S10318,Child-08 Family-07,طالب-08 أسرة-07,1155532042,2016-01-31,M,5,B,Dammam,Saudi,,G0199,DAM-2
+S10319,Child-06 Family-20,طالب-06 أسرة-20,1355431044,2013-02-06,M,7,A,Jeddah,Saudi,,G0200,JED-6
+S10320,Child-10 Family-20,طالبة-10 أسرة-20,2282690726,2018-09-05,F,3,B,Riyadh North,Jordanian,,G0201,RIY-7
+S10321,Child-19 Family-20,طالبة-19 أسرة-20,2702105304,2012-03-08,F,8,A,Riyadh North,Jordanian,,G0201,
+S10322,Child-14 Family-20,طالبة-14 أسرة-20,2523026367,2011-05-15,F,9,B,Riyadh North,Jordanian,"nut allergy, carries auto-injector",G0201,
+S10323,Child-18 Family-17,طالب-18 أسرة-17,1378359073,2017-10-18,M,3,A,Dammam,Saudi,"ADHD, extra time in tests",G0202,
+S10324,Child-11 Family-09,طالبة-11 أسرة-09,1847421952,2015-05-17,F,6,C,Riyadh East,Saudi,,G0203,
+S10325,Child-15 Family-09,طالبة-15 أسرة-09,1034804021,2019-11-14,F,1,A,Riyadh East,Saudi,,G0203,
+S10326,Child-20 Family-20,طالبة-20 أسرة-20,2148789705,2011-12-23,F,9,A,Riyadh North,Sudanese,,G0204,
+S10327,Child-05 Family-01,طالبة-05 أسرة-01,1716201384,2017-09-11,F,3,C,Riyadh East,Saudi,"ADHD, extra time in tests",G0205,RIY-2
+S10328,Child-12 Family-01,طالب-12 أسرة-01,1596425006,2019-12-31,M,1,C,Riyadh East,Saudi,,G0205,
+S10329,Child-15 Family-21,طالبة-15 أسرة-21,2964874253,2008-07-06,F,12,C,Jeddah,Indian,,G0206,JED-9
+S10330,Child-32 Family-21,طالبة-32 أسرة-21,2406229146,2011-01-17,F,9,C,Jeddah,Indian,,G0206,JED-6
+S10331,Child-07 Family-03,طالبة-07 أسرة-03,2385280735,2017-03-08,F,3,B,Jeddah,Sudanese,,G0207,
+S10332,Child-31 Family-03,طالبة-31 أسرة-03,2128004985,2018-11-12,F,2,C,Jeddah,Sudanese,,G0207,
+S10333,Child-06 Family-03,طالب-06 أسرة-03,2728328414,2010-10-24,M,10,C,Jeddah,Sudanese,,G0207,JED-8
+S10334,Child-13 Family-07,طالب-13 أسرة-07,2357923030,2013-10-18,M,8,B,Dammam,Jordanian,,G0208,DAM-5
+S10335,Child-18 Family-01,طالب-18 أسرة-01,1104465074,2016-10-01,M,4,C,Riyadh East,Saudi,,G0209,RIY-9
+S10336,Child-29 Family-01,طالبة-29 أسرة-01,1828277889,2018-05-09,F,2,C,Riyadh East,Saudi,,G0209,
+S10337,Child-02 Family-01,طالب-02 أسرة-01,1635505012,2011-05-23,M,9,A,Riyadh East,Saudi,"epilepsy, care plan on file",G0209,
+S10338,Child-23 Family-04,طالب-23 أسرة-04,1659290354,2019-05-01,M,2,B,Jeddah,Saudi,,G0210,
+S10339,Child-04 Family-21,طالبة-04 أسرة-21,2502837793,2016-05-31,F,4,A,Riyadh East,Sudanese,,G0211,
+S10340,Child-21 Family-21,طالبة-21 أسرة-21,2721015645,2011-12-26,F,10,A,Riyadh East,Sudanese,,G0211,
+S10341,Child-15 Family-21,طالبة-15 أسرة-21,2578395617,2015-01-05,F,6,B,Riyadh East,Sudanese,,G0211,
+S10342,Child-21 Family-22,طالبة-21 أسرة-22,1236090374,2019-02-02,F,1,B,Riyadh North,Saudi,,G0212,
+S10343,Child-20 Family-06,طالبة-20 أسرة-06,1445790497,2015-03-28,F,5,A,Dammam,Saudi,,G0213,
+S10344,Child-13 Family-01,طالب-13 أسرة-01,1115359845,2014-10-01,M,6,B,Riyadh East,Saudi,,G0214,RIY-4
+S10345,Child-15 Family-15,طالبة-15 أسرة-15,1200309443,2018-01-29,F,3,A,Riyadh East,Saudi,,G0215,RIY-6
+S10346,Child-37 Family-15,طالب-37 أسرة-15,1135746455,2010-07-28,M,10,C,Riyadh East,Saudi,,G0215,RIY-8
+S10347,Child-37 Family-15,طالب-37 أسرة-15,1085252118,2015-07-16,M,5,B,Riyadh East,Saudi,"migraine, may rest in clinic",G0215,RIY-9
+S10348,Child-24 Family-02,طالبة-24 أسرة-02,1341257256,2020-03-12,F,1,C,Jeddah,Saudi,,G0216,JED-3
+S10349,Child-11 Family-02,طالبة-11 أسرة-02,1084024385,2017-10-31,F,3,C,Jeddah,Saudi,,G0216,
+S10350,Child-12 Family-23,طالب-12 أسرة-23,1145802507,2012-07-09,M,8,B,Dammam,Saudi,,G0217,
+S10351,Child-39 Family-23,طالب-39 أسرة-23,1091330008,2012-12-12,M,8,B,Dammam,Saudi,,G0217,
+S10352,Child-28 Family-13,طالب-28 أسرة-13,1067373969,2013-10-21,M,7,A,Riyadh East,Saudi,,G0218,
+S10353,Child-29 Family-09,طالبة-29 أسرة-09,1852832842,2018-03-17,F,2,B,Dammam,Saudi,,G0219,DAM-8
+S10354,Child-08 Family-09,طالب-08 أسرة-09,1317307421,2012-08-28,M,8,A,Dammam,Saudi,,G0219,
+S10355,Child-28 Family-21,طالب-28 أسرة-21,1952622272,2017-06-30,M,4,A,Dammam,Saudi,,G0220,DAM-1
+S10356,Child-36 Family-18,طالبة-36 أسرة-18,1986738149,2013-08-26,F,7,C,Jeddah,Saudi,,G0221,
+S10357,Child-37 Family-18,طالب-37 أسرة-18,1227514705,2015-10-02,M,5,C,Jeddah,Saudi,,G0221,JED-1
+S10358,Child-26 Family-18,طالب-26 أسرة-18,1816715633,2010-06-17,M,10,B,Jeddah,Saudi,,G0221,
+S10359,Child-01 Family-18,طالب-01 أسرة-18,1561791923,2019-06-27,M,1,B,Riyadh East,Saudi,"ADHD, extra time in tests",G0222,
+S10360,Child-23 Family-04,طالب-23 أسرة-04,1625612812,2009-11-09,M,11,A,Riyadh East,Saudi,,G0223,RIY-4
+S10361,Child-15 Family-14,طالبة-15 أسرة-14,1817463774,2013-01-05,F,7,A,Riyadh East,Saudi,,G0224,RIY-6
+S10362,Child-09 Family-04,طالب-09 أسرة-04,2925963214,2019-06-01,M,1,A,Dammam,Syrian,,G0225,
+S10363,Child-37 Family-04,طالب-37 أسرة-04,2689901841,2012-04-04,M,8,A,Dammam,Syrian,,G0225,
+S10364,Child-33 Family-04,طالبة-33 أسرة-04,2631276557,2019-03-15,F,1,C,Dammam,Syrian,,G0225,
+S10365,Child-19 Family-06,طالبة-19 أسرة-06,1765807996,2018-07-24,F,2,C,Riyadh East,Saudi,,G0226,
+S10366,Child-15 Family-06,طالبة-15 أسرة-06,1889546526,2017-03-17,F,3,B,Riyadh East,Saudi,,G0226,
+S10367,Child-08 Family-13,طالب-08 أسرة-13,1723667111,2012-10-24,M,8,A,Riyadh North,Saudi,,G0227,RIY-4
+S10368,Child-38 Family-13,طالب-38 أسرة-13,1128756714,2019-01-10,M,2,B,Riyadh North,Saudi,,G0227,
+S10369,Child-09 Family-05,طالب-09 أسرة-05,1747477370,2016-11-20,M,5,B,Dammam,Saudi,,G0228,
+S10370,Child-25 Family-11,طالب-25 أسرة-11,1839672385,2012-01-17,M,8,C,Riyadh East,Saudi,"ADHD, extra time in tests",G0229,
+S10371,Child-10 Family-11,طالبة-10 أسرة-11,1115170616,2015-09-28,F,5,A,Jeddah,Saudi,,G0230,JED-6
+S10372,Child-03 Family-23,طالب-03 أسرة-23,1751712187,2018-01-27,M,2,A,Dammam,Saudi,,G0231,DAM-9
+S10373,Child-20 Family-23,طالبة-20 أسرة-23,1357531227,2020-10-30,F,1,C,Dammam,Saudi,,G0231,DAM-7
+S10374,Child-33 Family-23,طالبة-33 أسرة-23,1547861270,2012-06-04,F,8,A,Dammam,Saudi,,G0231,
+S10375,Child-39 Family-15,طالب-39 أسرة-15,1782823916,2012-03-03,M,8,C,Jeddah,Saudi,,G0232,
+S10376,Child-17 Family-15,طالبة-17 أسرة-15,1518639884,2010-10-04,F,10,A,Jeddah,Saudi,"type 1 diabetes, insulin at lunch",G0232,
+S10377,Child-03 Family-19,طالب-03 أسرة-19,2412280822,2018-06-20,M,2,A,Dammam,Egyptian,,G0233,
+S10378,Child-25 Family-19,طالب-25 أسرة-19,2944154090,2014-01-01,M,6,B,Dammam,Egyptian,,G0233,DAM-1
+S10379,Child-28 Family-05,طالب-28 أسرة-05,1047752791,2019-01-11,M,2,B,Jeddah,Saudi,,G0234,JED-3
+S10380,Child-15 Family-17,طالبة-15 أسرة-17,2648420147,2020-11-06,F,1,C,Jeddah,Pakistani,"type 1 diabetes, insulin at lunch",G0235,JED-7
+S10381,Child-11 Family-15,طالبة-11 أسرة-15,1611158419,2016-08-26,F,4,A,Riyadh North,Saudi,,G0236,
+S10382,Child-01 Family-17,طالب-01 أسرة-17,1921239482,2016-12-05,M,5,B,Riyadh North,Saudi,,G0237,
+S10383,Child-27 Family-17,طالبة-27 أسرة-17,1304481271,2017-06-04,F,3,B,Riyadh North,Saudi,"ADHD, extra time in tests",G0237,
+S10384,Child-06 Family-07,طالب-06 أسرة-07,1242056297,2013-03-24,M,7,B,Jeddah,Saudi,,G0238,
+S10385,Child-30 Family-07,طالب-30 أسرة-07,1715513808,2018-07-29,M,2,C,Jeddah,Saudi,,G0238,JED-8
+S10386,Child-39 Family-05,طالب-39 أسرة-05,1229913517,2013-07-28,M,8,A,Riyadh North,Saudi,"asthma, inhaler in bag",G0239,RIY-5
+S10387,Child-13 Family-22,طالب-13 أسرة-22,2315440805,2009-04-27,M,11,C,Riyadh East,Egyptian,,G0240,
+S10388,Child-22 Family-22,طالب-22 أسرة-22,2174545458,2016-01-10,M,5,C,Riyadh East,Egyptian,,G0240,
+S10389,Child-33 Family-12,طالبة-33 أسرة-12,1356766530,2018-10-03,F,2,C,Riyadh East,Saudi,,G0241,
+S10390,Child-02 Family-12,طالب-02 أسرة-12,1868605265,2015-09-14,M,5,A,Riyadh East,Saudi,,G0241,
+S10391,Child-31 Family-21,طالبة-31 أسرة-21,1169752856,2014-01-13,F,6,B,Riyadh North,Saudi,"epilepsy, care plan on file",G0242,
+S10392,Child-12 Family-21,طالب-12 أسرة-21,1368374704,2013-01-29,M,7,C,Riyadh North,Saudi,,G0242,RIY-3
+S10393,Child-17 Family-21,طالبة-17 أسرة-21,1263800030,2018-06-20,F,2,B,Riyadh North,Saudi,,G0242,
+S10394,Child-32 Family-23,طالبة-32 أسرة-23,2714490102,2017-03-25,F,4,B,Jeddah,Indian,,G0243,
+S10395,Child-23 Family-20,طالب-23 أسرة-20,1255238336,2019-07-29,M,2,A,Riyadh North,Saudi,,G0244,
+S10396,Child-18 Family-24,طالب-18 أسرة-24,1199658281,2011-02-23,M,9,C,Jeddah,Saudi,,G0245,JED-3
+S10397,Child-16 Family-20,طالبة-16 أسرة-20,1144130715,2016-10-07,F,4,C,Dammam,Saudi,,G0246,
+S10398,Child-27 Family-20,طالبة-27 أسرة-20,1041344944,2015-09-22,F,5,A,Dammam,Saudi,,G0246,
+S10399,Child-34 Family-22,طالب-34 أسرة-22,1202834429,2019-02-18,M,1,A,Riyadh North,Saudi,,G0247,
+S10400,Child-25 Family-03,طالب-25 أسرة-03,1591609452,2014-05-01,M,6,A,Dammam,Saudi,,G0248,
+S10401,Child-06 Family-03,طالب-06 أسرة-03,1154591302,2019-03-24,M,1,C,Dammam,Saudi,severe egg allergy,G0248,DAM-9
+S10402,Child-27 Family-14,طالبة-27 أسرة-14,2103453591,2020-09-27,F,1,B,Riyadh East,Indian,,G0249,
+S10403,Child-06 Family-24,طالب-06 أسرة-24,2715867357,2014-10-13,M,6,A,Riyadh East,Yemeni,,G0250,
+S10404,Child-08 Family-04,طالب-08 أسرة-04,1986263162,2017-08-10,M,3,B,Jeddah,Saudi,,G0251,JED-3
+S10405,Child-34 Family-04,طالب-34 أسرة-04,1943800708,2015-01-09,M,5,B,Jeddah,Saudi,,G0251,
+S10406,Child-13 Family-04,طالب-13 أسرة-04,1934090233,2013-10-28,M,8,B,Jeddah,Saudi,,G0251,
+S10407,Child-13 Family-01,طالب-13 أسرة-01,2745395558,2014-12-25,M,6,B,Riyadh East,Indian,,G0252,
+S10408,Child-37 Family-19,طالب-37 أسرة-19,2602271105,2012-01-30,M,9,A,Riyadh North,Syrian,,G0253,
+S10409,Child-22 Family-21,طالب-22 أسرة-21,2950653158,2019-05-23,M,1,B,Jeddah,Yemeni,,G0254,JED-8
+S10410,Child-05 Family-21,طالبة-05 أسرة-21,2643397913,2016-07-31,F,4,B,Jeddah,Yemeni,,G0254,
+S10411,Child-34 Family-21,طالب-34 أسرة-21,2955535431,2016-03-28,M,5,A,Jeddah,Yemeni,,G0254,
+S10412,Child-09 Family-03,طالب-09 أسرة-03,1973749887,2011-11-11,M,9,A,Riyadh East,Saudi,,G0255,RIY-6
+S10413,Child-14 Family-03,طالبة-14 أسرة-03,1084873554,2017-06-03,F,3,B,Riyadh East,Saudi,,G0255,
+S10414,Child-16 Family-17,طالبة-16 أسرة-17,1706110353,2011-07-05,F,9,A,Dammam,Saudi,,G0256,
+S10415,Child-33 Family-17,طالبة-33 أسرة-17,1024804082,2013-10-18,F,7,C,Dammam,Saudi,,G0256,
+S10416,Child-22 Family-23,طالب-22 أسرة-23,2285479551,2015-07-12,M,6,B,Jeddah,Indian,"migraine, may rest in clinic",G0257,
+S10417,Child-21 Family-23,طالبة-21 أسرة-23,2613750813,2015-11-01,F,5,C,Jeddah,Indian,,G0257,JED-7
+S10418,Child-21 Family-23,طالبة-21 أسرة-23,2472918642,2017-02-03,F,3,C,Jeddah,Indian,,G0257,JED-1
+S10419,Child-09 Family-19,طالب-09 أسرة-19,1056523456,2008-11-23,M,12,A,Riyadh North,Saudi,,G0258,RIY-8
+S10420,Child-10 Family-19,طالبة-10 أسرة-19,1862238601,2015-02-12,F,5,C,Riyadh North,Saudi,,G0258,
+S10421,Child-11 Family-13,طالبة-11 أسرة-13,1696553119,2012-02-05,F,8,B,Dammam,Saudi,,G0259,
+S10422,Child-10 Family-19,طالبة-10 أسرة-19,2446710855,2017-03-12,F,3,C,Dammam,Yemeni,,G0260,
+S10423,Child-29 Family-19,طالبة-29 أسرة-19,2204168147,2015-09-27,F,5,C,Dammam,Yemeni,,G0260,DAM-1
+S10424,Child-30 Family-19,طالب-30 أسرة-19,2364691359,2019-12-03,M,1,C,Dammam,Yemeni,,G0260,DAM-5
+S10425,Child-12 Family-04,طالب-12 أسرة-04,1479720200,2019-08-26,M,1,C,Riyadh North,Saudi,,G0261,
+S10426,Child-18 Family-04,طالب-18 أسرة-04,1548739256,2015-05-30,M,5,C,Riyadh North,Saudi,,G0261,
+S10427,Child-08 Family-04,طالب-08 أسرة-04,1979282439,2012-04-20,M,8,A,Riyadh North,Saudi,,G0261,
+S10428,Child-02 Family-16,طالب-02 أسرة-16,2897296470,2015-01-22,M,5,B,Riyadh North,Egyptian,,G0262,
+S10429,Child-37 Family-16,طالب-37 أسرة-16,2500887703,2019-08-10,M,2,C,Riyadh North,Egyptian,,G0262,
+S10430,Child-40 Family-24,طالب-40 أسرة-24,1971692633,2014-05-15,M,6,B,Dammam,Saudi,,G0263,
+S10431,Child-38 Family-24,طالب-38 أسرة-24,1930577060,2013-09-21,M,7,B,Dammam,Saudi,"type 1 diabetes, insulin at lunch",G0263,DAM-2
+S10432,Child-40 Family-11,طالب-40 أسرة-11,2695428729,2011-08-28,M,9,A,Riyadh East,Jordanian,,G0264,RIY-5
+S10433,Child-08 Family-11,طالب-08 أسرة-11,2488281461,2017-10-29,M,3,B,Riyadh East,Jordanian,"hearing aid, front seat",G0264,
+S10434,Child-20 Family-11,طالبة-20 أسرة-11,2950490921,2015-06-05,F,5,C,Riyadh East,Jordanian,,G0264,RIY-3
+S10435,Child-24 Family-18,طالبة-24 أسرة-18,1004739135,2014-06-01,F,6,C,Jeddah,Saudi,"ADHD, extra time in tests",G0265,
+S10436,Child-36 Family-18,طالبة-36 أسرة-18,1729710144,2017-10-30,F,3,C,Jeddah,Saudi,,G0265,
+S10437,Child-32 Family-14,طالبة-32 أسرة-14,1662548726,2008-10-20,F,12,A,Jeddah,Saudi,,G0266,JED-3
+S10438,Child-24 Family-14,طالبة-24 أسرة-14,1675677396,2017-06-01,F,3,A,Jeddah,Saudi,,G0266,JED-5
+S10439,Child-22 Family-14,طالب-22 أسرة-14,1029147561,2019-08-21,M,1,B,Jeddah,Saudi,,G0266,JED-4
+S10440,Child-17 Family-01,طالبة-17 أسرة-01,1627285935,2011-07-26,F,9,C,Riyadh North,Saudi,,G0267,RIY-9
+S10441,Child-40 Family-05,طالب-40 أسرة-05,1850417046,2013-05-25,M,7,C,Riyadh North,Saudi,,G0268,
+S10442,Child-24 Family-12,طالبة-24 أسرة-12,1012759716,2017-12-19,F,4,B,Riyadh North,Saudi,,G0269,RIY-1
+S10443,Child-10 Family-12,طالبة-10 أسرة-12,1190947262,2011-08-24,F,10,C,Riyadh North,Saudi,,G0269,
+S10444,Child-11 Family-12,طالبة-11 أسرة-12,1000014701,2018-03-18,F,2,B,Riyadh North,Saudi,,G0269,RIY-1
+S10445,Child-35 Family-15,طالبة-35 أسرة-15,1222268793,2013-10-24,F,7,A,Riyadh North,Saudi,,G0270,RIY-1
+S10446,Child-06 Family-15,طالب-06 أسرة-15,1406508527,2010-05-09,M,10,A,Riyadh North,Saudi,,G0270,
+S10447,Child-35 Family-15,طالبة-35 أسرة-15,1029782680,2016-08-07,F,4,A,Riyadh North,Saudi,,G0270,RIY-3
+S10448,Child-11 Family-20,طالبة-11 أسرة-20,2109101724,2017-12-09,F,4,B,Jeddah,Egyptian,,G0271,JED-1
+S10449,Child-19 Family-18,طالبة-19 أسرة-18,1934585492,2011-03-27,F,9,B,Riyadh East,Saudi,,G0272,
+S10450,Child-02 Family-24,طالب-02 أسرة-24,1251487968,2017-02-10,M,3,C,Riyadh North,Saudi,,G0273,
+S10451,Child-39 Family-24,طالب-39 أسرة-24,1615056592,2012-03-10,M,8,C,Riyadh North,Saudi,,G0273,
+S10452,Child-39 Family-02,طالب-39 أسرة-02,1825554633,2013-03-15,M,7,B,Riyadh North,Saudi,"asthma, inhaler in bag",G0274,RIY-2
+S10453,Child-21 Family-02,طالبة-21 أسرة-02,1813662695,2014-03-14,F,7,B,Riyadh North,Saudi,,G0274,
+S10454,Child-25 Family-20,طالب-25 أسرة-20,1007867875,2019-06-06,M,2,B,Dammam,Saudi,,G0275,
+S10455,Child-27 Family-06,طالبة-27 أسرة-06,2899197398,2014-11-08,F,7,A,Jeddah,Egyptian,,G0276,
+S10456,Child-32 Family-06,طالبة-32 أسرة-06,2365386728,2016-05-08,F,5,B,Jeddah,Egyptian,,G0276,
+S10457,Child-16 Family-04,طالبة-16 أسرة-04,2509277962,2017-06-14,F,3,B,Dammam,Yemeni,,G0277,DAM-3
+S10458,Child-39 Family-04,طالب-39 أسرة-04,2983245071,2019-07-16,M,1,B,Dammam,Yemeni,,G0277,
+S10459,Child-08 Family-13,طالب-08 أسرة-13,2003343197,2019-06-06,M,1,B,Riyadh East,Sudanese,,G0278,
+S10460,Child-40 Family-07,طالب-40 أسرة-07,1261322493,2018-06-22,M,2,B,Riyadh North,Saudi,,G0279,
+S10461,Child-38 Family-02,طالب-38 أسرة-02,1782112742,2012-02-04,M,8,A,Jeddah,Saudi,,G0280,JED-8
+S10462,Child-37 Family-02,طالب-37 أسرة-02,1773499973,2018-01-26,M,2,A,Jeddah,Saudi,,G0280,
+S10463,Child-04 Family-11,طالبة-04 أسرة-11,2261244235,2010-02-13,F,10,C,Riyadh North,Pakistani,,G0281,
+S10464,Child-11 Family-11,طالبة-11 أسرة-11,2892199642,2019-10-27,F,1,C,Riyadh North,Pakistani,,G0281,RIY-3
+S10465,Child-36 Family-17,طالبة-36 أسرة-17,1983428427,2019-03-30,F,1,C,Jeddah,Saudi,"migraine, may rest in clinic",G0282,
+S10466,Child-15 Family-15,طالبة-15 أسرة-15,2748069112,2014-02-16,F,6,B,Riyadh East,Egyptian,,G0283,RIY-5
+S10467,Child-18 Family-14,طالب-18 أسرة-14,1641942421,2010-08-29,M,11,C,Riyadh North,Saudi,"epilepsy, care plan on file",G0284,RIY-1
+S10468,Child-34 Family-14,طالب-34 أسرة-14,1140861288,2019-06-10,M,2,B,Riyadh North,Saudi,,G0284,
+S10469,Child-36 Family-17,طالبة-36 أسرة-17,1419247183,2013-05-26,F,7,A,Riyadh North,Saudi,severe egg allergy,G0285,RIY-8
+S10470,Child-14 Family-09,طالبة-14 أسرة-09,1200047119,2018-01-07,F,2,B,Dammam,Saudi,,G0286,DAM-4
+S10471,Child-05 Family-09,طالبة-05 أسرة-09,1496328965,2016-08-14,F,4,C,Dammam,Saudi,,G0286,
+S10472,Child-11 Family-09,طالبة-11 أسرة-09,1006101080,2016-02-12,F,5,B,Dammam,Saudi,,G0286,
+S10473,Child-15 Family-07,طالبة-15 أسرة-07,2231430851,2019-03-05,F,1,C,Riyadh North,Yemeni,,G0287,RIY-3
+S10474,Child-40 Family-11,طالب-40 أسرة-11,2367744157,2017-06-20,M,3,C,Riyadh East,Indian,,G0288,RIY-7
+S10475,Child-20 Family-21,طالبة-20 أسرة-21,1532201410,2016-03-03,F,5,B,Dammam,Saudi,,G0289,DAM-9
+S10476,Child-15 Family-11,طالبة-15 أسرة-11,1816685409,2016-09-09,F,4,A,Riyadh East,Saudi,,G0290,
+S10477,Child-07 Family-01,طالبة-07 أسرة-01,1645084495,2010-07-16,F,10,B,Dammam,Saudi,,G0291,
+S10478,Child-01 Family-20,طالب-01 أسرة-20,1749081902,2009-05-03,M,12,B,Riyadh East,Saudi,,G0292,
+S10479,Child-23 Family-20,طالب-23 أسرة-20,1744265410,2018-10-16,M,2,C,Riyadh East,Saudi,,G0292,RIY-4
+S10480,Child-08 Family-20,طالب-08 أسرة-20,1557721355,2020-09-20,M,1,A,Riyadh East,Saudi,,G0292,
+S10481,Child-24 Family-22,طالبة-24 أسرة-22,2484617480,2014-12-19,F,7,A,Jeddah,Indian,,G0293,
+S10482,Child-37 Family-08,طالب-37 أسرة-08,1261168329,2015-10-15,M,5,C,Riyadh East,Saudi,,G0294,
+S10483,Child-14 Family-14,طالبة-14 أسرة-14,1868245114,2015-03-15,F,5,B,Riyadh East,Saudi,,G0295,
+S10484,Child-23 Family-03,طالب-23 أسرة-03,1941570270,2012-12-06,M,8,B,Jeddah,Saudi,,G0296,JED-7
+S10485,Child-07 Family-03,طالبة-07 أسرة-03,1821681401,2017-04-01,F,3,C,Jeddah,Saudi,,G0296,
+S10486,Child-04 Family-09,طالبة-04 أسرة-09,1863763450,2017-06-27,F,3,A,Riyadh East,Saudi,,G0297,
+S10487,Child-34 Family-09,طالب-34 أسرة-09,1247517873,2013-09-15,M,7,B,Riyadh East,Saudi,"migraine, may rest in clinic",G0297,RIY-4
+S10488,Child-32 Family-16,طالبة-32 أسرة-16,1814494971,2020-07-22,F,1,C,Riyadh East,Saudi,,G0298,RIY-6
+S10489,Child-11 Family-16,طالبة-11 أسرة-16,1360863130,2019-01-29,F,1,B,Riyadh East,Saudi,,G0298,
+S10490,Child-28 Family-23,طالب-28 أسرة-23,2940515326,2014-01-16,M,6,B,Riyadh East,Sudanese,,G0299,RIY-1
+S10491,Child-34 Family-16,طالب-34 أسرة-16,1804883331,2015-01-19,M,6,C,Dammam,Saudi,,G0300,
+S10492,Child-26 Family-13,طالب-26 أسرة-13,1233177664,2010-11-09,M,10,B,Riyadh East,Saudi,,G0301,
+S10493,Child-15 Family-13,طالبة-15 أسرة-13,1186828101,2015-11-15,F,5,C,Riyadh East,Saudi,"hearing aid, front seat",G0301,
+S10494,Child-25 Family-07,طالب-25 أسرة-07,1759274960,2012-08-22,M,8,C,Jeddah,Saudi,,G0302,
+S10495,Child-24 Family-19,طالبة-24 أسرة-19,1351148290,2015-04-30,F,5,C,Dammam,Saudi,,G0303,
+S10496,Child-21 Family-19,طالبة-21 أسرة-19,1614255122,2016-03-20,F,4,B,Dammam,Saudi,,G0303,
+S10497,Child-38 Family-19,طالب-38 أسرة-19,1064022050,2014-12-28,M,6,B,Dammam,Saudi,,G0303,
+S10498,Child-37 Family-15,طالب-37 أسرة-15,1945391376,2017-07-20,M,3,C,Riyadh East,Saudi,"epilepsy, care plan on file",G0304,
+S10499,Child-39 Family-15,طالب-39 أسرة-15,1912567169,2017-03-13,M,3,C,Riyadh East,Saudi,,G0304,RIY-7
+S10500,Child-05 Family-04,طالبة-05 أسرة-04,2496986571,2009-01-05,F,11,A,Riyadh North,Syrian,,G0305,
+S10501,Child-01 Family-04,طالب-01 أسرة-04,2277539840,2017-01-24,M,3,A,Riyadh North,Syrian,,G0305,
+S10502,Child-09 Family-18,طالب-09 أسرة-18,2706673681,2016-05-24,M,4,B,Riyadh North,Yemeni,,G0306,
+S10503,Child-11 Family-20,طالبة-11 أسرة-20,2884621597,2009-04-03,F,11,B,Riyadh North,Jordanian,,G0307,
+S10504,Child-03 Family-23,طالب-03 أسرة-23,1933139200,2019-03-15,M,1,C,Riyadh North,Saudi,,G0308,RIY-4
+S10505,Child-35 Family-19,طالبة-35 أسرة-19,1365893032,2011-11-14,F,9,C,Riyadh East,Saudi,,G0309,RIY-1
+S10506,Child-10 Family-12,طالبة-10 أسرة-12,1272073303,2013-09-22,F,7,B,Riyadh East,Saudi,,G0310,RIY-8
+S10507,Child-04 Family-12,طالبة-04 أسرة-12,1022063913,2017-04-04,F,4,C,Riyadh East,Saudi,,G0310,
+S10508,Child-33 Family-12,طالبة-33 أسرة-12,1977208580,2014-07-28,F,7,A,Riyadh East,Saudi,,G0310,
+S10509,Child-32 Family-03,طالبة-32 أسرة-03,2191228745,2011-11-13,F,9,C,Riyadh North,Jordanian,,G0311,
+S10510,Child-34 Family-03,طالب-34 أسرة-03,2345618151,2017-09-24,M,3,B,Riyadh North,Jordanian,,G0311,RIY-7
+S10511,Child-07 Family-03,طالبة-07 أسرة-03,2330592412,2019-05-28,F,1,A,Riyadh North,Jordanian,,G0311,
+S10512,Child-37 Family-05,طالب-37 أسرة-05,1168971476,2019-08-28,M,2,C,Riyadh North,Saudi,,G0312,RIY-9
+S10513,Child-15 Family-05,طالبة-15 أسرة-05,1547595683,2015-03-08,F,5,A,Riyadh North,Saudi,,G0312,
+S10514,Child-15 Family-11,طالبة-15 أسرة-11,2947297102,2020-09-25,F,1,B,Riyadh North,Jordanian,,G0313,RIY-8
+S10515,Child-13 Family-11,طالب-13 أسرة-11,2940375454,2010-04-28,M,10,C,Riyadh North,Jordanian,,G0313,RIY-1
+S10516,Child-20 Family-17,طالبة-20 أسرة-17,1481160079,2019-08-23,F,1,B,Riyadh North,Saudi,,G0314,
+S10517,Child-27 Family-17,طالبة-27 أسرة-17,1236749075,2016-12-27,F,4,C,Riyadh North,Saudi,"migraine, may rest in clinic",G0314,
+S10518,Child-37 Family-15,طالب-37 أسرة-15,1454394271,2011-04-30,M,9,C,Jeddah,Saudi,,G0315,JED-1
+S10519,Child-23 Family-01,طالب-23 أسرة-01,1702474571,2019-11-27,M,1,A,Riyadh East,Saudi,,G0316,RIY-7
+S10520,Child-05 Family-01,طالبة-05 أسرة-01,1464207703,2016-12-08,F,5,A,Riyadh East,Saudi,,G0316,
+S10521,Child-03 Family-01,طالب-03 أسرة-01,1241768822,2017-12-26,M,4,B,Riyadh East,Saudi,,G0316,RIY-9
+S10522,Child-31 Family-03,طالبة-31 أسرة-03,1709073676,2008-11-04,F,12,B,Riyadh East,Saudi,"migraine, may rest in clinic",G0317,
+S10523,Child-11 Family-01,طالبة-11 أسرة-01,2471433197,2020-05-18,F,1,C,Riyadh North,Jordanian,,G0318,RIY-3
+S10524,Child-17 Family-01,طالبة-17 أسرة-01,2869358705,2019-04-23,F,1,B,Riyadh North,Jordanian,,G0318,RIY-6
+S10525,Child-07 Family-01,طالبة-07 أسرة-01,2950667215,2009-02-23,F,11,C,Riyadh North,Jordanian,,G0318,RIY-6
+S10526,Child-20 Family-14,طالبة-20 أسرة-14,1240295368,2011-08-23,F,9,C,Riyadh North,Saudi,,G0319,
+S10527,Child-32 Family-14,طالبة-32 أسرة-14,1327850242,2012-01-07,F,8,C,Riyadh North,Saudi,"asthma, inhaler in bag",G0319,
+S10528,Child-37 Family-06,طالب-37 أسرة-06,1148405891,2019-04-02,M,1,A,Riyadh North,Saudi,,G0320,RIY-5
+S10529,Child-31 Family-06,طالبة-31 أسرة-06,1128613087,2010-06-01,F,10,C,Riyadh North,Saudi,severe egg allergy,G0320,
+S10530,Child-40 Family-05,طالب-40 أسرة-05,1433012387,2018-09-02,M,2,B,Riyadh East,Saudi,,G0321,RIY-3
+S10531,Child-30 Family-09,طالب-30 أسرة-09,1038681172,2014-05-07,M,6,A,Jeddah,Saudi,,G0322,JED-8
+S10532,Child-13 Family-09,طالب-13 أسرة-09,1013133813,2016-09-17,M,4,A,Jeddah,Saudi,,G0322,
+S10533,Child-37 Family-09,طالب-37 أسرة-09,1910141433,2013-06-09,M,7,C,Jeddah,Saudi,,G0322,
+S10534,Child-39 Family-05,طالب-39 أسرة-05,1134053297,2020-04-11,M,1,A,Riyadh North,Saudi,,G0323,RIY-2
+S10535,Child-21 Family-05,طالبة-21 أسرة-05,1021911824,2011-09-04,F,9,B,Riyadh North,Saudi,,G0323,RIY-1
+S10536,Child-21 Family-22,طالبة-21 أسرة-22,1968217290,2015-12-13,F,5,A,Jeddah,Saudi,"type 1 diabetes, insulin at lunch",G0324,
+S10537,Child-40 Family-24,طالب-40 أسرة-24,1722997506,2018-09-02,M,2,C,Riyadh North,Saudi,,G0325,
+S10538,Child-16 Family-24,طالبة-16 أسرة-24,1510266101,2018-06-16,F,2,C,Riyadh North,Saudi,,G0325,
+S10539,Child-33 Family-05,طالبة-33 أسرة-05,1847427887,2018-08-17,F,2,B,Jeddah,Saudi,,G0326,JED-5
+S10540,Child-11 Family-05,طالبة-11 أسرة-05,1388107181,2015-09-03,F,6,A,Jeddah,Saudi,,G0326,
+S10541,Child-30 Family-05,طالب-30 أسرة-05,1188631163,2017-03-07,M,3,A,Jeddah,Saudi,,G0326,
+S10542,Child-36 Family-09,طالبة-36 أسرة-09,2314824757,2017-12-18,F,3,B,Riyadh North,Indian,,G0327,
+S10543,Child-08 Family-10,طالب-08 أسرة-10,1147668484,2015-01-18,M,6,C,Riyadh East,Saudi,,G0328,RIY-6
+S10544,Child-15 Family-10,طالبة-15 أسرة-10,1134248534,2019-06-18,F,1,A,Riyadh East,Saudi,,G0328,RIY-5
+S10545,Child-01 Family-12,طالب-01 أسرة-12,2217685442,2009-07-04,M,11,A,Riyadh East,Pakistani,,G0329,
+S10546,Child-35 Family-14,طالبة-35 أسرة-14,1055035667,2019-12-03,F,1,A,Dammam,Saudi,,G0330,
+S10547,Child-31 Family-14,طالبة-31 أسرة-14,1183698889,2018-08-01,F,3,A,Dammam,Saudi,,G0330,DAM-5
+S10548,Child-31 Family-14,طالبة-31 أسرة-14,1139066140,2009-10-19,F,11,A,Dammam,Saudi,,G0330,DAM-9
+S10549,Child-14 Family-18,طالبة-14 أسرة-18,1337613156,2011-05-03,F,9,A,Riyadh East,Saudi,,G0331,
+S10550,Child-12 Family-18,طالب-12 أسرة-18,1210298001,2018-01-16,M,3,B,Riyadh East,Saudi,,G0331,RIY-7
+S10551,Child-14 Family-23,طالبة-14 أسرة-23,1390315578,2013-03-02,F,7,A,Jeddah,Saudi,,G0332,
+S10552,Child-29 Family-23,طالبة-29 أسرة-23,1913687912,2019-12-26,F,1,B,Jeddah,Saudi,,G0332,
+S10553,Child-26 Family-03,طالب-26 أسرة-03,1773834750,2009-11-28,M,11,A,Jeddah,Saudi,,G0333,JED-4
+S10554,Child-06 Family-18,طالب-06 أسرة-18,1227870089,2017-05-29,M,4,A,Dammam,Saudi,"type 1 diabetes, insulin at lunch",G0334,DAM-5
+S10555,Child-27 Family-10,طالبة-27 أسرة-10,1801167379,2014-01-02,F,6,B,Riyadh North,Saudi,"migraine, may rest in clinic",G0335,
+S10556,Child-09 Family-10,طالب-09 أسرة-10,1163612249,2009-06-14,M,11,A,Riyadh North,Saudi,,G0335,
+S10557,Child-10 Family-12,طالبة-10 أسرة-12,1232783967,2018-02-27,F,2,B,Riyadh North,Saudi,,G0336,RIY-6
+S10558,Child-14 Family-05,طالبة-14 أسرة-05,1928057579,2012-06-27,F,8,B,Riyadh North,Saudi,,G0337,RIY-3
+S10559,Child-33 Family-05,طالبة-33 أسرة-05,1965089454,2018-10-04,F,2,C,Riyadh North,Saudi,,G0337,
+S10560,Child-37 Family-03,طالب-37 أسرة-03,2062737155,2014-10-19,M,6,C,Riyadh North,Syrian,,G0338,RIY-2
+S10561,Child-08 Family-04,طالب-08 أسرة-04,1415786617,2008-08-23,M,12,C,Riyadh North,Saudi,,G0339,
+S10562,Child-31 Family-14,طالبة-31 أسرة-14,1564601470,2016-01-04,F,4,C,Dammam,Saudi,,G0340,
+S10563,Child-25 Family-06,طالب-25 أسرة-06,1534961818,2018-04-21,M,2,C,Jeddah,Saudi,,G0341,
+S10564,Child-03 Family-06,طالب-03 أسرة-06,1736918528,2013-02-15,M,7,C,Jeddah,Saudi,"ADHD, extra time in tests",G0341,JED-9
+S10565,Child-38 Family-11,طالب-38 أسرة-11,1222336586,2013-03-25,M,7,A,Dammam,Saudi,,G0342,
+S10566,Child-19 Family-11,طالبة-19 أسرة-11,1626024389,2015-07-13,F,6,A,Dammam,Saudi,,G0342,
+S10567,Child-24 Family-21,طالبة-24 أسرة-21,2923970811,2010-11-25,F,11,A,Riyadh North,Pakistani,,G0343,
+S10568,Child-40 Family-06,طالب-40 أسرة-06,1683651168,2018-01-01,M,2,B,Jeddah,Saudi,,G0344,
+S10569,Child-25 Family-24,طالب-25 أسرة-24,1318850636,2012-07-02,M,9,B,Jeddah,Saudi,,G0345,
+S10570,Child-18 Family-08,طالب-18 أسرة-08,1175267877,2014-11-05,M,7,B,Dammam,Saudi,,G0346,
+S10571,Child-14 Family-08,طالبة-14 أسرة-08,1697543946,2019-02-18,F,1,B,Dammam,Saudi,,G0346,
+S10572,Child-24 Family-08,طالبة-24 أسرة-08,1827273246,2017-01-10,F,3,B,Dammam,Saudi,,G0346,
+S10573,Child-06 Family-14,طالب-06 أسرة-14,2986668846,2011-11-11,M,9,C,Riyadh North,Egyptian,,G0347,RIY-3
+S10574,Child-15 Family-06,طالبة-15 أسرة-06,2177073989,2017-03-28,F,3,A,Jeddah,Pakistani,,G0348,
+S10575,Child-02 Family-17,طالب-02 أسرة-17,1691398724,2016-04-13,M,4,B,Jeddah,Saudi,,G0349,
+S10576,Child-04 Family-12,طالبة-04 أسرة-12,1075610088,2018-01-14,F,2,A,Riyadh North,Saudi,,G0350,
+S10577,Child-30 Family-20,طالب-30 أسرة-20,1811818777,2014-08-02,M,6,C,Dammam,Saudi,,G0351,
+S10578,Child-29 Family-20,طالبة-29 أسرة-20,1842034482,2016-06-08,F,4,C,Dammam,Saudi,,G0351,
+S10579,Child-25 Family-04,طالب-25 أسرة-04,1595911460,2014-03-14,M,6,C,Riyadh North,Saudi,,G0352,RIY-8
+S10580,Child-32 Family-04,طالبة-32 أسرة-04,1714211367,2016-02-15,F,4,A,Riyadh North,Saudi,,G0352,
+S10581,Child-23 Family-04,طالب-23 أسرة-04,1453358767,2014-05-12,M,6,B,Riyadh North,Saudi,,G0352,
+S10582,Child-22 Family-10,طالب-22 أسرة-10,2322672631,2011-01-12,M,9,B,Jeddah,Jordanian,,G0353,JED-3
+S10583,Child-39 Family-21,طالب-39 أسرة-21,2896031684,2017-05-13,M,3,A,Riyadh North,Syrian,,G0354,
+S10584,Child-07 Family-21,طالبة-07 أسرة-21,2210536724,2009-04-16,F,11,B,Riyadh North,Syrian,,G0354,
+S10585,Child-21 Family-12,طالبة-21 أسرة-12,1271777600,2017-10-11,F,3,A,Riyadh North,Saudi,,G0355,RIY-9
+S10586,Child-04 Family-12,طالبة-04 أسرة-12,1036039784,2011-07-23,F,9,A,Riyadh North,Saudi,,G0355,
+S10587,Child-34 Family-03,طالب-34 أسرة-03,2335517624,2018-08-24,M,2,B,Riyadh East,Yemeni,,G0356,RIY-5
+S10588,Child-15 Family-05,طالبة-15 أسرة-05,1446067581,2013-03-10,F,7,A,Riyadh East,Saudi,,G0357,
+S10589,Child-32 Family-05,طالبة-32 أسرة-05,1240441280,2016-06-18,F,4,B,Riyadh East,Saudi,"hearing aid, front seat",G0357,
+S10590,Child-14 Family-17,طالبة-14 أسرة-17,1586480967,2018-03-15,F,3,B,Riyadh East,Saudi,,G0358,RIY-8
+S10591,Child-40 Family-09,طالب-40 أسرة-09,2755191889,2015-01-22,M,6,C,Riyadh North,Indian,,G0359,
+S10592,Child-21 Family-09,طالبة-21 أسرة-09,2779750605,2013-08-29,F,8,A,Riyadh North,Indian,"hearing aid, front seat",G0359,
+S10593,Child-17 Family-09,طالبة-17 أسرة-09,2296363758,2011-12-06,F,9,B,Riyadh North,Indian,,G0359,RIY-8
+S10594,Child-29 Family-12,طالبة-29 أسرة-12,1826650789,2018-12-13,F,2,C,Jeddah,Saudi,,G0360,
+S10595,Child-02 Family-08,طالب-02 أسرة-08,2993197862,2016-05-10,M,4,B,Jeddah,Indian,,G0361,JED-7
+S10596,Child-05 Family-08,طالبة-05 أسرة-08,2489687393,2010-05-23,F,10,A,Jeddah,Indian,,G0361,
+S10597,Child-18 Family-13,طالب-18 أسرة-13,1862553200,2018-07-01,M,3,B,Jeddah,Saudi,,G0362,
+S10598,Child-36 Family-18,طالبة-36 أسرة-18,2802094887,2019-03-28,F,2,B,Riyadh North,Syrian,,G0363,RIY-5
+S10599,Child-12 Family-20,طالب-12 أسرة-20,1164667592,2013-07-04,M,8,A,Jeddah,Saudi,,G0364,JED-7
+S10600,Child-30 Family-20,طالب-30 أسرة-20,1870681146,2015-12-18,M,5,B,Jeddah,Saudi,,G0364,
+S10601,Child-06 Family-17,طالب-06 أسرة-17,1425182762,2011-10-22,M,10,B,Riyadh North,Saudi,,G0365,RIY-8
+S10602,Child-29 Family-06,طالبة-29 أسرة-06,1461314857,2019-11-30,F,1,C,Riyadh East,Saudi,,G0366,
+S10603,Child-23 Family-06,طالب-23 أسرة-06,1557190636,2018-08-31,M,2,A,Riyadh East,Saudi,,G0366,RIY-8
+S10604,Child-07 Family-06,طالبة-07 أسرة-06,1659744975,2012-01-24,F,8,A,Riyadh East,Saudi,,G0366,RIY-1
+S10605,Child-06 Family-01,طالب-06 أسرة-01,1934262324,2019-01-03,M,1,C,Jeddah,Saudi,,G0367,JED-6
+S10606,Child-13 Family-15,طالب-13 أسرة-15,1809898607,2018-07-02,M,2,A,Riyadh North,Saudi,,G0368,
+S10607,Child-06 Family-15,طالب-06 أسرة-15,1253695716,2019-01-06,M,2,C,Riyadh North,Saudi,,G0368,RIY-8
+S10608,Child-06 Family-16,طالب-06 أسرة-16,2354948519,2017-01-01,M,4,A,Jeddah,Pakistani,,G0369,
+S10609,Child-38 Family-24,طالب-38 أسرة-24,1581689276,2018-09-15,M,2,A,Riyadh North,Saudi,,G0370,
+S10610,Child-07 Family-04,طالبة-07 أسرة-04,1530803075,2014-01-06,F,6,A,Riyadh North,Saudi,,G0371,
+S10611,Child-08 Family-24,طالب-08 أسرة-24,1565358869,2016-06-08,M,4,B,Riyadh North,Saudi,,G0372,
+S10612,Child-35 Family-04,طالبة-35 أسرة-04,1311246270,2013-05-30,F,7,A,Jeddah,Saudi,"asthma, inhaler in bag",G0373,
+S10613,Child-26 Family-11,طالب-26 أسرة-11,2693963264,2010-10-16,M,10,A,Jeddah,Syrian,,G0374,
+S10614,Child-20 Family-11,طالبة-20 أسرة-11,2968139075,2018-03-11,F,2,C,Jeddah,Syrian,,G0374,
+S10615,Child-01 Family-16,طالب-01 أسرة-16,1384198964,2012-02-24,M,8,C,Riyadh East,Saudi,"epilepsy, care plan on file",G0375,RIY-2
+S10616,Child-17 Family-01,طالبة-17 أسرة-01,2289082889,2018-10-27,F,2,B,Riyadh North,Pakistani,,G0376,RIY-6
+S10617,Child-26 Family-01,طالب-26 أسرة-01,2477701079,2013-03-05,M,8,C,Riyadh North,Pakistani,,G0376,
+S10618,Child-10 Family-23,طالبة-10 أسرة-23,1930646628,2017-05-17,F,3,C,Riyadh East,Saudi,"nut allergy, carries auto-injector",G0377,RIY-5
+S10619,Child-12 Family-23,طالب-12 أسرة-23,1525461721,2013-03-25,M,7,B,Riyadh East,Saudi,,G0377,RIY-8
+S10620,Child-20 Family-23,طالبة-20 أسرة-23,2139745555,2008-07-23,F,12,A,Riyadh North,Indian,,G0378,RIY-2
+S10621,Child-14 Family-10,طالبة-14 أسرة-10,1759336750,2010-08-17,F,10,A,Jeddah,Saudi,,G0379,JED-3
+S10622,Child-28 Family-04,طالب-28 أسرة-04,1870581839,2010-02-04,M,10,C,Riyadh North,Saudi,,G0380,RIY-3
+S10623,Child-38 Family-04,طالب-38 أسرة-04,1418506596,2008-06-26,M,12,B,Riyadh North,Saudi,,G0380,
+S10624,Child-17 Family-04,طالبة-17 أسرة-04,1125640431,2014-11-18,F,6,A,Riyadh North,Saudi,,G0380,RIY-9
+S10625,Child-13 Family-18,طالب-13 أسرة-18,1860170993,2011-06-22,M,9,A,Riyadh North,Saudi,,G0381,
+S10626,Child-39 Family-17,طالب-39 أسرة-17,1595597853,2019-01-23,M,1,B,Riyadh East,Saudi,,G0382,
+S10627,Child-29 Family-17,طالبة-29 أسرة-17,1269301003,2013-02-27,F,7,A,Riyadh East,Saudi,,G0382,
+S10628,Child-27 Family-17,طالبة-27 أسرة-17,1145238160,2009-05-21,F,11,A,Riyadh East,Saudi,,G0382,
+S10629,Child-31 Family-09,طالبة-31 أسرة-09,1350446045,2013-06-12,F,7,A,Riyadh North,Saudi,,G0383,
+S10630,Child-25 Family-09,طالب-25 أسرة-09,1231296184,2011-11-08,M,9,B,Riyadh North,Saudi,,G0383,RIY-5
+S10631,Child-24 Family-10,طالبة-24 أسرة-10,1904132641,2011-10-13,F,9,A,Riyadh North,Saudi,,G0384,
+S10632,Child-30 Family-13,طالب-30 أسرة-13,1724152084,2014-10-07,M,6,C,Riyadh North,Saudi,,G0385,RIY-5
+S10633,Child-08 Family-13,طالب-08 أسرة-13,1057552581,2016-07-13,M,4,C,Riyadh North,Saudi,,G0385,
+S10634,Child-37 Family-20,طالب-37 أسرة-20,1812837097,2017-09-14,M,4,C,Riyadh North,Saudi,,G0386,
+S10635,Child-36 Family-20,طالبة-36 أسرة-20,1130617786,2009-04-25,F,11,C,Riyadh North,Saudi,,G0386,
+S10636,Child-22 Family-04,طالب-22 أسرة-04,1304280393,2015-01-26,M,5,C,Riyadh North,Saudi,,G0387,RIY-6
+S10637,Child-39 Family-04,طالب-39 أسرة-04,1990355528,2018-02-23,M,3,B,Riyadh North,Saudi,,G0387,
+S10638,Child-25 Family-20,طالب-25 أسرة-20,1741714342,2017-07-15,M,3,A,Jeddah,Saudi,,G0388,JED-1
+S10639,Child-20 Family-20,طالبة-20 أسرة-20,1930318157,2017-10-27,F,3,C,Jeddah,Saudi,,G0388,
+S10640,Child-06 Family-16,طالب-06 أسرة-16,2542693756,2015-07-15,M,5,C,Jeddah,Syrian,,G0389,JED-1
+S10641,Child-17 Family-16,طالبة-17 أسرة-16,2734695453,2015-10-07,F,5,A,Jeddah,Syrian,,G0389,JED-6
+S10642,Child-21 Family-16,طالبة-21 أسرة-16,1234753528,2014-04-05,F,6,B,Jeddah,Saudi,,G0390,
+S10643,Child-40 Family-12,طالب-40 أسرة-12,1347144409,2014-07-23,M,6,A,Jeddah,Saudi,,G0391,JED-9
+S10644,Child-16 Family-12,طالبة-16 أسرة-12,1798203388,2012-02-28,F,8,B,Jeddah,Saudi,,G0391,
+S10645,Child-23 Family-12,طالب-23 أسرة-12,1327305688,2012-08-31,M,8,C,Jeddah,Saudi,,G0391,JED-8
+S10646,Child-39 Family-17,طالب-39 أسرة-17,1471716365,2012-09-02,M,9,C,Jeddah,Saudi,,G0392,
+S10647,Child-39 Family-17,طالب-39 أسرة-17,1979751852,2010-05-26,M,10,A,Jeddah,Saudi,,G0392,
+S10648,Child-15 Family-22,طالبة-15 أسرة-22,1494143712,2011-02-25,F,9,A,Riyadh North,Saudi,,G0393,
+S10649,Child-16 Family-04,طالبة-16 أسرة-04,1621409489,2014-12-28,F,7,A,Riyadh North,Saudi,,G0394,
+S10650,Child-27 Family-04,طالبة-27 أسرة-04,1399178625,2010-09-03,F,10,A,Riyadh North,Saudi,,G0394,RIY-3
+S10651,Child-18 Family-21,طالب-18 أسرة-21,2400367610,2014-06-13,M,6,B,Dammam,Jordanian,,G0395,
+S10652,Child-28 Family-21,طالب-28 أسرة-21,1741270845,2011-12-23,M,9,C,Jeddah,Saudi,,G0396,JED-4
+S10653,Child-12 Family-09,طالب-12 أسرة-09,2474537458,2011-06-08,M,9,B,Dammam,Jordanian,,G0397,DAM-5
+S10654,Child-09 Family-20,طالب-09 أسرة-20,1998386823,2014-05-09,M,6,A,Dammam,Saudi,,G0398,
+S10655,Child-31 Family-02,طالبة-31 أسرة-02,1457289297,2015-07-01,F,5,C,Riyadh East,Saudi,,G0399,RIY-8
+S10656,Child-36 Family-02,طالبة-36 أسرة-02,1221624289,2015-11-25,F,5,C,Riyadh East,Saudi,,G0399,
+S10657,Child-34 Family-21,طالب-34 أسرة-21,1812831540,2012-11-20,M,8,C,Dammam,Saudi,,G0400,
+S10658,Child-32 Family-21,طالبة-32 أسرة-21,1807802797,2015-04-12,F,5,C,Dammam,Saudi,"type 1 diabetes, insulin at lunch",G0400,DAM-6
+S10659,Child-24 Family-08,طالبة-24 أسرة-08,1205187988,2017-03-28,F,3,A,Riyadh East,Saudi,"epilepsy, care plan on file",G0401,
+S10660,Child-07 Family-01,طالبة-07 أسرة-01,1513426771,2009-06-18,F,11,C,Riyadh North,Saudi,,G0402,
+S10661,Child-10 Family-01,طالبة-10 أسرة-01,1776582619,2020-02-19,F,1,B,Riyadh North,Saudi,,G0402,RIY-7
+S10662,Child-14 Family-21,طالبة-14 أسرة-21,1619850454,2014-01-23,F,6,C,Jeddah,Saudi,,G0403,
+S10663,Child-24 Family-15,طالبة-24 أسرة-15,1596190844,2014-03-03,F,6,C,Jeddah,Saudi,,G0404,
+S10664,Child-10 Family-15,طالبة-10 أسرة-15,1558668259,2018-03-17,F,2,A,Jeddah,Saudi,,G0404,
+S10665,Child-36 Family-23,طالبة-36 أسرة-23,2851508227,2012-09-05,F,8,C,Riyadh North,Sudanese,,G0405,RIY-7
+S10666,Child-09 Family-12,طالب-09 أسرة-12,2540011147,2012-10-27,M,8,A,Jeddah,Sudanese,"ADHD, extra time in tests",G0406,JED-6
+S10667,Child-39 Family-10,طالب-39 أسرة-10,1139998821,2017-06-28,M,4,A,Riyadh North,Saudi,"ADHD, extra time in tests",G0407,
+S10668,Child-21 Family-10,طالبة-21 أسرة-10,1216137182,2012-12-14,F,9,C,Riyadh North,Saudi,,G0407,RIY-5
+S10669,Child-07 Family-10,طالبة-07 أسرة-10,1477047385,2018-01-26,F,2,A,Riyadh North,Saudi,,G0407,RIY-6
+S10670,Child-07 Family-19,طالبة-07 أسرة-19,2749870443,2010-10-28,F,10,B,Riyadh East,Syrian,,G0408,
+S10671,Child-18 Family-19,طالب-18 أسرة-19,2897127559,2015-05-09,M,6,A,Riyadh East,Syrian,,G0408,
+S10672,Child-18 Family-16,طالب-18 أسرة-16,1218510824,2015-12-07,M,5,B,Riyadh North,Saudi,,G0409,
+S10673,Child-22 Family-16,طالب-22 أسرة-16,1961477904,2019-01-04,M,1,A,Riyadh North,Saudi,,G0409,RIY-9
+S10674,Child-07 Family-08,طالبة-07 أسرة-08,1431727915,2017-01-04,F,3,C,Riyadh East,Saudi,,G0410,RIY-8
+S10675,Child-01 Family-17,طالب-01 أسرة-17,1230655818,2016-06-18,M,4,B,Riyadh North,Saudi,,G0411,RIY-9
+S10676,Child-12 Family-17,طالب-12 أسرة-17,1364210939,2017-12-11,M,3,C,Riyadh North,Saudi,,G0411,
+S10677,Child-04 Family-03,طالبة-04 أسرة-03,1705118122,2017-06-16,F,3,B,Jeddah,Saudi,,G0412,
+S10678,Child-06 Family-03,طالب-06 أسرة-03,1239067764,2011-08-05,M,9,B,Jeddah,Saudi,,G0412,
+S10679,Child-13 Family-15,طالب-13 أسرة-15,1330848070,2018-09-14,M,2,C,Riyadh North,Saudi,,G0413,
+S10680,Child-40 Family-15,طالب-40 أسرة-15,1196927839,2011-08-06,M,9,B,Riyadh North,Saudi,,G0413,
+S10681,Child-15 Family-19,طالبة-15 أسرة-19,1761387489,2015-05-09,F,5,A,Riyadh East,Saudi,"hearing aid, front seat",G0414,
+S10682,Child-39 Family-19,طالب-39 أسرة-19,1796479826,2015-12-04,M,5,C,Riyadh East,Saudi,,G0414,RIY-7
+S10683,Child-33 Family-18,طالبة-33 أسرة-18,2145235144,2014-04-05,F,6,A,Jeddah,Egyptian,,G0415,JED-3
+S10684,Child-21 Family-18,طالبة-21 أسرة-18,2307159623,2008-10-22,F,12,C,Jeddah,Egyptian,,G0415,JED-3
+S10685,Child-34 Family-18,طالب-34 أسرة-18,2854621962,2017-06-09,M,3,C,Jeddah,Egyptian,"ADHD, extra time in tests",G0415,
+S10686,Child-07 Family-19,طالبة-07 أسرة-19,1121644896,2015-02-26,F,5,B,Riyadh East,Saudi,,G0416,RIY-7
+S10687,Child-02 Family-02,طالب-02 أسرة-02,1775941347,2017-03-02,M,4,B,Riyadh North,Saudi,,G0417,RIY-9
+S10688,Child-17 Family-02,طالبة-17 أسرة-02,1302866171,2013-03-02,F,7,B,Riyadh North,Saudi,,G0417,
+S10689,Child-30 Family-04,طالب-30 أسرة-04,1434519323,2018-03-07,M,2,A,Riyadh East,Saudi,,G0418,
+S10690,Child-17 Family-22,طالبة-17 أسرة-22,2484688598,2019-12-26,F,1,C,Jeddah,Pakistani,,G0419,
+S10691,Child-12 Family-16,طالب-12 أسرة-16,1570030549,2019-04-07,M,1,C,Riyadh North,Saudi,,G0420,RIY-1
+S10692,Child-39 Family-12,طالب-39 أسرة-12,1446642484,2013-05-06,M,8,A,Riyadh East,Saudi,,G0421,
+S10693,Child-31 Family-16,طالبة-31 أسرة-16,1416337735,2019-12-29,F,1,B,Riyadh East,Saudi,,G0422,
+S10694,Child-34 Family-16,طالب-34 أسرة-16,1391379666,2014-07-18,M,7,C,Riyadh East,Saudi,,G0423,RIY-9
+S10695,Child-19 Family-20,طالبة-19 أسرة-20,1074207351,2019-02-07,F,2,C,Jeddah,Saudi,,G0424,JED-5
+S10696,Child-39 Family-20,طالب-39 أسرة-20,1029775970,2012-08-01,M,8,C,Jeddah,Saudi,"asthma, inhaler in bag",G0424,
+S10697,Child-05 Family-13,طالبة-05 أسرة-13,1739291849,2014-08-22,F,6,C,Riyadh North,Saudi,,G0425,RIY-3
+S10698,Child-26 Family-03,طالب-26 أسرة-03,1686979314,2012-01-20,M,8,B,Jeddah,Saudi,,G0426,
+S10699,Child-36 Family-03,طالبة-36 أسرة-03,1410001049,2019-09-08,F,1,B,Jeddah,Saudi,,G0426,
+S10700,Child-12 Family-03,طالب-12 أسرة-03,1883744130,2016-02-25,M,4,A,Jeddah,Saudi,"migraine, may rest in clinic",G0426,
+S10701,Child-35 Family-02,طالبة-35 أسرة-02,2335112600,2012-11-14,F,8,C,Riyadh East,Yemeni,,G0427,
+S10702,Child-06 Family-17,طالب-06 أسرة-17,2851067859,2018-08-14,M,2,B,Riyadh East,Egyptian,,G0428,
+S10703,Child-20 Family-03,طالبة-20 أسرة-03,2544514294,2020-05-27,F,1,C,Dammam,Indian,,G0429,DAM-4
+S10704,Child-37 Family-07,طالب-37 أسرة-07,1412859195,2016-11-13,M,4,B,Riyadh North,Saudi,,G0430,
+S10705,Child-13 Family-07,طالب-13 أسرة-07,1476345390,2016-07-30,M,4,B,Riyadh North,Saudi,,G0430,
+S10706,Child-20 Family-09,طالبة-20 أسرة-09,1465112519,2013-01-27,F,7,A,Riyadh East,Saudi,,G0431,
+S10707,Child-40 Family-12,طالب-40 أسرة-12,2943120743,2017-11-14,M,3,A,Riyadh North,Syrian,,G0432,
+S10708,Child-12 Family-12,طالب-12 أسرة-12,2613159788,2013-03-30,M,7,A,Riyadh North,Syrian,,G0432,
+S10709,Child-37 Family-12,طالب-37 أسرة-12,2822117466,2010-10-26,M,10,C,Riyadh North,Syrian,"asthma, inhaler in bag",G0432,
+S10710,Child-14 Family-07,طالبة-14 أسرة-07,1104912546,2011-11-11,F,9,A,Riyadh East,Saudi,"ADHD, extra time in tests",G0433,RIY-4
+S10711,Child-29 Family-19,طالبة-29 أسرة-19,1783021676,2011-12-04,F,9,A,Jeddah,Saudi,,G0434,JED-9
+S10712,Child-32 Family-16,طالبة-32 أسرة-16,1100080854,2019-08-18,F,2,A,Dammam,Saudi,,G0435,
+S10713,Child-26 Family-24,طالب-26 أسرة-24,1858796066,2018-08-03,M,2,A,Riyadh North,Saudi,,G0436,
+S10714,Child-08 Family-24,طالب-08 أسرة-24,1135146218,2014-03-07,M,7,C,Riyadh North,Saudi,,G0436,RIY-5
+S10715,Child-06 Family-19,طالب-06 أسرة-19,1604113865,2008-03-31,M,12,B,Riyadh North,Saudi,,G0437,
+S10716,Child-37 Family-19,طالب-37 أسرة-19,1023600056,2014-06-30,M,6,B,Riyadh North,Saudi,,G0437,
+S10717,Child-02 Family-09,طالب-02 أسرة-09,1599319164,2012-02-15,M,8,A,Jeddah,Saudi,,G0438,
+S10718,Child-37 Family-09,طالب-37 أسرة-09,1852968704,2019-07-26,M,1,B,Jeddah,Saudi,,G0438,JED-8
+S10719,Child-23 Family-05,طالب-23 أسرة-05,1322040540,2012-12-28,M,9,C,Riyadh North,Saudi,"hearing aid, front seat",G0439,
+S10720,Child-10 Family-05,طالبة-10 أسرة-05,1443588203,2016-11-24,F,4,C,Riyadh North,Saudi,,G0439,
+S10721,Child-07 Family-16,طالبة-07 أسرة-16,1189716271,2014-02-01,F,6,B,Riyadh East,Saudi,,G0440,RIY-1
+S10722,Child-01 Family-10,طالب-01 أسرة-10,1854698078,2013-05-18,M,8,C,Dammam,Saudi,,G0441,
+S10723,Child-38 Family-15,طالب-38 أسرة-15,1187214633,2010-01-24,M,10,B,Riyadh East,Saudi,,G0442,
+S10724,Child-02 Family-01,طالب-02 أسرة-01,1769245951,2017-07-03,M,3,B,Jeddah,Saudi,,G0443,
+S10725,Child-36 Family-01,طالبة-36 أسرة-01,1161842010,2016-11-15,F,4,C,Jeddah,Saudi,,G0443,
+S10726,Child-36 Family-01,طالبة-36 أسرة-01,1435736737,2016-07-26,F,4,B,Riyadh North,Saudi,,G0444,
+S10727,Child-15 Family-01,طالبة-15 أسرة-01,1184266611,2019-01-14,F,1,C,Riyadh North,Saudi,"asthma, inhaler in bag",G0444,
+S10728,Child-08 Family-12,طالب-08 أسرة-12,1345612396,2011-10-01,M,9,B,Riyadh North,Saudi,,G0445,RIY-7
+S10729,Child-17 Family-12,طالبة-17 أسرة-12,1558374848,2014-05-25,F,6,B,Riyadh North,Saudi,,G0445,RIY-8
+S10730,Child-09 Family-10,طالب-09 أسرة-10,1180986186,2014-02-16,M,6,C,Jeddah,Saudi,"nut allergy, carries auto-injector",G0446,JED-2
+S10731,Child-38 Family-10,طالب-38 أسرة-10,1325895099,2012-05-02,M,8,B,Jeddah,Saudi,,G0446,JED-8
+S10732,Child-07 Family-10,طالبة-07 أسرة-10,1974287871,2018-04-07,F,3,A,Jeddah,Saudi,,G0446,JED-9
+S10733,Child-20 Family-23,طالبة-20 أسرة-23,1762508266,2012-01-29,F,8,C,Riyadh East,Saudi,,G0447,
+S10734,Child-04 Family-11,طالبة-04 أسرة-11,1696984326,2014-03-09,F,6,B,Riyadh North,Saudi,,G0448,
+S10735,Child-29 Family-11,طالبة-29 أسرة-11,1737950371,2013-05-26,F,8,C,Riyadh North,Saudi,,G0448,RIY-4
+S10736,Child-03 Family-11,طالب-03 أسرة-11,1206715233,2019-05-07,M,1,C,Riyadh North,Saudi,severe egg allergy,G0448,
+S10737,Child-17 Family-23,طالبة-17 أسرة-23,1289351176,2019-03-18,F,1,C,Riyadh North,Saudi,,G0449,
+S10738,Child-39 Family-23,طالب-39 أسرة-23,1792155483,2015-07-26,M,5,C,Riyadh North,Saudi,,G0449,
+S10739,Child-10 Family-23,طالبة-10 أسرة-23,1813188424,2011-01-19,F,9,B,Riyadh North,Saudi,,G0449,RIY-6
+S10740,Child-09 Family-07,طالب-09 أسرة-07,1664396412,2014-12-26,M,7,C,Riyadh North,Saudi,,G0450,RIY-5
+S10741,Child-19 Family-20,طالبة-19 أسرة-20,1177537113,2018-12-24,F,2,C,Riyadh East,Saudi,,G0451,RIY-8
+S10742,Child-38 Family-20,طالب-38 أسرة-20,1255053453,2019-06-18,M,1,C,Riyadh East,Saudi,"epilepsy, care plan on file",G0451,RIY-3
+S10743,Child-01 Family-20,طالب-01 أسرة-20,1545925392,2012-11-17,M,8,A,Riyadh East,Saudi,,G0451,RIY-5
+S10744,Child-16 Family-19,طالبة-16 أسرة-19,2298685833,2012-11-22,F,8,A,Riyadh North,Indian,,G0452,RIY-3
+S10745,Child-27 Family-19,طالبة-27 أسرة-19,2276986259,2010-02-05,F,10,A,Riyadh North,Indian,,G0452,RIY-9
+S10746,Child-37 Family-19,طالب-37 أسرة-19,2231429214,2010-07-21,M,11,B,Riyadh North,Indian,,G0452,RIY-9
+S10747,Child-33 Family-05,طالبة-33 أسرة-05,1655437628,2016-05-13,F,4,C,Dammam,Saudi,,G0453,
+S10748,Child-27 Family-01,طالبة-27 أسرة-01,2933522652,2014-03-27,F,6,C,Riyadh North,Indian,,G0454,
+S10749,Child-16 Family-05,طالبة-16 أسرة-05,2849020652,2018-06-08,F,2,A,Riyadh East,Jordanian,,G0455,RIY-4
+S10750,Child-16 Family-05,طالبة-16 أسرة-05,2022474391,2018-02-19,F,3,C,Riyadh East,Jordanian,"epilepsy, care plan on file",G0455,
+S10751,Child-12 Family-01,طالب-12 أسرة-01,2016323104,2016-05-13,M,4,A,Riyadh North,Jordanian,,G0456,
+S10752,Child-16 Family-01,طالبة-16 أسرة-01,2112354776,2016-03-23,F,5,A,Riyadh North,Jordanian,,G0456,
+S10753,Child-25 Family-05,طالب-25 أسرة-05,1367329767,2008-01-27,M,12,B,Riyadh East,Saudi,,G0457,RIY-3
+S10754,Child-37 Family-05,طالب-37 أسرة-05,1451443304,2013-10-23,M,7,B,Riyadh East,Saudi,,G0457,
+S10755,Child-21 Family-22,طالبة-21 أسرة-22,1401611696,2011-05-13,F,10,C,Riyadh North,Saudi,"asthma, inhaler in bag",G0458,
+S10756,Child-28 Family-22,طالب-28 أسرة-22,1242706909,2016-01-25,M,4,C,Riyadh North,Saudi,,G0458,
+S10757,Child-24 Family-01,طالبة-24 أسرة-01,1078216553,2016-04-26,F,4,C,Riyadh North,Saudi,,G0459,RIY-5
+S10758,Child-20 Family-01,طالبة-20 أسرة-01,1564203989,2012-06-13,F,8,B,Riyadh North,Saudi,,G0459,RIY-4
+S10759,Child-29 Family-01,طالبة-29 أسرة-01,1413888614,2016-04-13,F,4,A,Riyadh North,Saudi,,G0459,RIY-7
+S10760,Child-11 Family-19,طالبة-11 أسرة-19,1645178877,2010-08-14,F,10,C,Riyadh North,Saudi,"migraine, may rest in clinic",G0460,RIY-4
+S10761,Child-32 Family-08,طالبة-32 أسرة-08,1851494120,2011-10-05,F,10,B,Riyadh East,Saudi,"migraine, may rest in clinic",G0461,RIY-4
+S10762,Child-05 Family-08,طالبة-05 أسرة-08,1895781924,2011-01-01,F,9,A,Riyadh East,Saudi,,G0461,RIY-7
+S10763,Child-18 Family-08,طالب-18 أسرة-08,1260385840,2014-07-28,M,6,C,Riyadh East,Saudi,,G0461,
+S10764,Child-33 Family-10,طالبة-33 أسرة-10,1276752127,2019-10-21,F,2,C,Riyadh North,Saudi,,G0462,
+S10765,Child-04 Family-10,طالبة-04 أسرة-10,1453533855,2019-12-28,F,1,C,Riyadh North,Saudi,,G0462,
+S10766,Child-09 Family-10,طالب-09 أسرة-10,1169138516,2019-04-25,M,1,A,Riyadh North,Saudi,"asthma, inhaler in bag",G0462,RIY-7
+S10767,Child-33 Family-12,طالبة-33 أسرة-12,1359290765,2017-01-14,F,3,A,Dammam,Saudi,,G0463,DAM-7
+S10768,Child-10 Family-05,طالبة-10 أسرة-05,1732845306,2015-06-23,F,5,B,Riyadh North,Saudi,,G0464,
+S10769,Child-39 Family-05,طالب-39 أسرة-05,1727346516,2012-06-13,M,8,B,Riyadh North,Saudi,,G0464,
+S10770,Child-31 Family-08,طالبة-31 أسرة-08,2330829282,2018-02-12,F,2,C,Jeddah,Indian,,G0465,
+S10771,Child-18 Family-07,طالب-18 أسرة-07,1264469946,2019-09-12,M,2,C,Riyadh North,Saudi,,G0466,RIY-7
+S10772,Child-08 Family-23,طالب-08 أسرة-23,1109786273,2011-06-01,M,9,B,Riyadh North,Saudi,,G0467,
+S10773,Child-02 Family-23,طالب-02 أسرة-23,1973492605,2016-08-11,M,5,B,Riyadh North,Saudi,,G0467,
+S10774,Child-10 Family-22,طالبة-10 أسرة-22,1746544292,2015-03-08,F,5,B,Riyadh East,Saudi,,G0468,
+S10775,Child-31 Family-22,طالبة-31 أسرة-22,1666912318,2015-01-13,F,6,B,Riyadh East,Saudi,,G0468,
+S10776,Child-12 Family-23,طالب-12 أسرة-23,1035270016,2016-06-03,M,4,C,Riyadh North,Saudi,,G0469,
+S10777,Child-12 Family-23,طالب-12 أسرة-23,1834456528,2011-08-04,M,9,B,Riyadh North,Saudi,,G0469,
+S10778,Child-40 Family-09,طالب-40 أسرة-09,1995956692,2017-07-16,M,3,B,Jeddah,Saudi,,G0470,JED-8
+S10779,Child-30 Family-09,طالب-30 أسرة-09,1625540048,2016-10-26,M,4,C,Jeddah,Saudi,,G0470,JED-5
+S10780,Child-20 Family-06,طالبة-20 أسرة-06,1146967069,2012-10-11,F,9,C,Riyadh East,Saudi,,G0471,
+S10781,Child-34 Family-06,طالب-34 أسرة-06,1759689682,2016-10-02,M,5,B,Riyadh East,Saudi,,G0471,
+S10782,Child-06 Family-06,طالب-06 أسرة-06,1905072541,2017-05-22,M,3,A,Riyadh East,Saudi,,G0471,RIY-9
+S10783,Child-37 Family-08,طالب-37 أسرة-08,1604440347,2020-06-16,M,1,C,Riyadh North,Saudi,,G0472,
+S10784,Child-17 Family-08,طالبة-17 أسرة-08,1627887366,2013-10-08,F,7,A,Jeddah,Saudi,"migraine, may rest in clinic",G0473,JED-7
+S10785,Child-01 Family-08,طالب-01 أسرة-08,2658401111,2011-09-30,M,9,B,Riyadh North,Egyptian,,G0474,
+S10786,Child-19 Family-08,طالبة-19 أسرة-08,2001210681,2017-01-15,F,3,A,Riyadh North,Egyptian,,G0474,
+S10787,Child-27 Family-07,طالبة-27 أسرة-07,2795745209,2017-02-16,F,3,C,Jeddah,Indian,,G0475,JED-1
+S10788,Child-16 Family-14,طالبة-16 أسرة-14,2672237275,2014-01-19,F,6,B,Riyadh North,Indian,,G0476,RIY-3
+S10789,Child-39 Family-19,طالب-39 أسرة-19,2860658747,2013-07-10,M,7,B,Jeddah,Syrian,,G0477,JED-3
+S10790,Child-15 Family-19,طالبة-15 أسرة-19,2283456186,2017-11-11,F,3,B,Jeddah,Syrian,"asthma, inhaler in bag",G0477,JED-8
+S10791,Child-05 Family-19,طالبة-05 أسرة-19,2035543228,2011-05-29,F,9,C,Jeddah,Syrian,,G0477,JED-5
+S10792,Child-17 Family-18,طالبة-17 أسرة-18,1527189708,2012-04-26,F,8,B,Riyadh East,Saudi,,G0478,
+S10793,Child-16 Family-04,طالبة-16 أسرة-04,1732960950,2014-04-17,F,6,C,Jeddah,Saudi,,G0479,JED-2
+S10794,Child-22 Family-05,طالب-22 أسرة-05,1611693618,2015-12-13,M,5,B,Riyadh East,Saudi,,G0480,
+S10795,Child-09 Family-05,طالب-09 أسرة-05,1693248061,2016-11-17,M,4,B,Riyadh East,Saudi,,G0480,
+S10796,Child-09 Family-05,طالب-09 أسرة-05,1731836875,2019-03-27,M,2,B,Riyadh East,Saudi,,G0480,
+S10797,Child-39 Family-08,طالب-39 أسرة-08,1989762921,2015-07-30,M,5,A,Riyadh East,Saudi,,G0481,
+S10798,Child-24 Family-08,طالبة-24 أسرة-08,1497327382,2014-08-23,F,6,C,Riyadh East,Saudi,,G0481,
+S10799,Child-36 Family-07,طالبة-36 أسرة-07,1244615376,2015-03-23,F,5,C,Riyadh East,Saudi,,G0482,
+S10800,Child-30 Family-07,طالب-30 أسرة-07,1098255566,2016-10-20,M,4,A,Riyadh East,Saudi,,G0482,
+S10801,Child-38 Family-21,طالب-38 أسرة-21,2394095428,2018-07-03,M,2,C,Riyadh North,Pakistani,,G0483,
+S10802,Child-14 Family-04,طالبة-14 أسرة-04,1089228163,2011-11-19,F,10,A,Riyadh North,Saudi,,G0484,
+S10803,Child-26 Family-12,طالب-26 أسرة-12,1992843558,2018-06-03,M,2,A,Riyadh East,Saudi,"migraine, may rest in clinic",G0485,
+S10804,Child-20 Family-12,طالبة-20 أسرة-12,1993461660,2016-04-04,F,4,C,Riyadh East,Saudi,,G0485,
+S10805,Child-28 Family-03,طالب-28 أسرة-03,1556050458,2016-09-02,M,4,C,Riyadh East,Saudi,"ADHD, extra time in tests",G0486,RIY-4
+S10806,Child-31 Family-03,طالبة-31 أسرة-03,1140921385,2018-10-11,F,3,A,Riyadh East,Saudi,,G0486,
+S10807,Child-32 Family-03,طالبة-32 أسرة-03,1017473658,2012-05-24,F,8,A,Riyadh East,Saudi,,G0486,RIY-6
+S10808,Child-37 Family-24,طالب-37 أسرة-24,2872841583,2013-03-29,M,8,A,Riyadh North,Pakistani,,G0487,RIY-4
+S10809,Child-01 Family-21,طالب-01 أسرة-21,1369874791,2010-12-08,M,10,B,Riyadh North,Saudi,,G0488,
+S10810,Child-35 Family-04,طالبة-35 أسرة-04,1433735752,2017-08-03,F,3,C,Dammam,Saudi,,G0489,DAM-7
+S10811,Child-35 Family-01,طالبة-35 أسرة-01,1969837726,2015-11-25,F,5,A,Dammam,Saudi,,G0490,DAM-5
+S10812,Child-31 Family-14,طالبة-31 أسرة-14,1453662797,2011-12-21,F,9,A,Riyadh North,Saudi,,G0491,
+S10813,Child-19 Family-08,طالبة-19 أسرة-08,1071788107,2019-09-30,F,1,C,Riyadh North,Saudi,,G0492,
+S10814,Child-01 Family-08,طالب-01 أسرة-08,1683667220,2015-01-05,M,6,C,Riyadh North,Saudi,,G0492,
+S10815,Child-06 Family-01,طالب-06 أسرة-01,1898749322,2015-03-30,M,5,B,Jeddah,Saudi,,G0493,
+S10816,Child-17 Family-01,طالبة-17 أسرة-01,1856082857,2015-06-10,F,5,B,Jeddah,Saudi,,G0493,
+S10817,Child-24 Family-02,طالبة-24 أسرة-02,1204540198,2013-04-06,F,8,B,Riyadh East,Saudi,,G0494,
+S10818,Child-19 Family-05,طالبة-19 أسرة-05,1415641654,2016-03-29,F,4,C,Riyadh East,Saudi,,G0495,RIY-3
+S10819,Child-14 Family-22,طالبة-14 أسرة-22,1058556641,2014-05-09,F,6,C,Riyadh North,Saudi,"migraine, may rest in clinic",G0496,RIY-2
+S10820,Child-16 Family-22,طالبة-16 أسرة-22,1226336990,2012-08-06,F,8,A,Riyadh North,Saudi,,G0496,
+S10821,Child-21 Family-16,طالبة-21 أسرة-16,1697518028,2009-06-26,F,12,A,Jeddah,Saudi,,G0497,
+S10822,Child-25 Family-16,طالب-25 أسرة-16,1172077151,2012-05-26,M,9,B,Jeddah,Saudi,,G0497,JED-2
+S10823,Child-27 Family-16,طالبة-27 أسرة-16,1952202783,2012-08-24,F,8,C,Jeddah,Saudi,"type 1 diabetes, insulin at lunch",G0497,
+S10824,Child-03 Family-05,طالب-03 أسرة-05,1306976846,2015-12-04,M,5,C,Riyadh East,Saudi,severe egg allergy,G0498,
+S10825,Child-29 Family-16,طالبة-29 أسرة-16,2686390596,2019-10-08,F,1,A,Riyadh East,Indian,,G0499,RIY-4
+S10826,Child-30 Family-11,طالب-30 أسرة-11,1735481047,2014-05-14,M,7,B,Jeddah,Saudi,,G0500,JED-6
+S10827,Child-18 Family-11,طالب-18 أسرة-11,1546841419,2008-05-26,M,12,C,Jeddah,Saudi,,G0500,JED-7
+S10828,Child-22 Family-14,طالب-22 أسرة-14,1396647235,2012-12-07,M,8,B,Riyadh North,Saudi,,G0501,
+S10829,Child-12 Family-19,طالب-12 أسرة-19,2267904025,2011-03-22,M,9,A,Riyadh East,Jordanian,,G0502,
+S10830,Child-08 Family-03,طالب-08 أسرة-03,1531498379,2013-08-20,M,7,B,Riyadh North,Saudi,,G0503,
+S10831,Child-05 Family-01,طالبة-05 أسرة-01,1485407075,2017-06-13,F,3,C,Dammam,Saudi,"ADHD, extra time in tests",G0504,
+S10832,Child-11 Family-12,طالبة-11 أسرة-12,1477127817,2016-05-27,F,4,B,Dammam,Saudi,,G0505,DAM-5
+S10833,Child-23 Family-12,طالب-23 أسرة-12,1558619886,2014-05-07,M,6,A,Dammam,Saudi,,G0505,
+S10834,Child-35 Family-17,طالبة-35 أسرة-17,2714128429,2014-06-16,F,7,C,Riyadh North,Jordanian,,G0506,
+S10835,Child-09 Family-24,طالب-09 أسرة-24,1204002217,2016-09-09,M,4,A,Riyadh North,Saudi,,G0507,
+S10836,Child-25 Family-06,طالب-25 أسرة-06,1786351514,2018-03-13,M,2,B,Riyadh North,Saudi,,G0508,RIY-7
+S10837,Child-19 Family-06,طالبة-19 أسرة-06,1305672988,2019-12-05,F,2,B,Riyadh North,Saudi,,G0508,RIY-7
+S10838,Child-24 Family-18,طالبة-24 أسرة-18,2845380844,2020-01-10,F,1,A,Riyadh North,Syrian,,G0509,RIY-8
+S10839,Child-15 Family-10,طالبة-15 أسرة-10,1049981126,2016-01-23,F,4,C,Riyadh East,Saudi,"ADHD, extra time in tests",G0510,
+S10840,Child-07 Family-02,طالبة-07 أسرة-02,1975712884,2018-02-23,F,2,B,Jeddah,Saudi,,G0511,
+S10841,Child-31 Family-22,طالبة-31 أسرة-22,2662159700,2019-12-23,F,1,A,Dammam,Jordanian,,G0512,DAM-4
+S10842,Child-04 Family-18,طالبة-04 أسرة-18,1317861810,2015-03-16,F,5,A,Dammam,Saudi,,G0513,DAM-2
+S10843,Child-15 Family-18,طالبة-15 أسرة-18,1968014009,2013-06-20,F,7,A,Riyadh North,Saudi,"migraine, may rest in clinic",G0514,
+S10844,Child-25 Family-14,طالب-25 أسرة-14,2852360589,2017-02-26,M,4,C,Dammam,Syrian,,G0515,
+S10845,Child-06 Family-09,طالب-06 أسرة-09,1629174497,2019-09-17,M,1,B,Riyadh East,Saudi,,G0516,
+S10846,Child-29 Family-17,طالبة-29 أسرة-17,1283343686,2015-07-24,F,5,C,Riyadh East,Saudi,,G0517,RIY-1
+S10847,Child-23 Family-17,طالب-23 أسرة-17,1381846135,2019-06-29,M,1,B,Riyadh East,Saudi,"nut allergy, carries auto-injector",G0517,
+S10848,Child-26 Family-02,طالب-26 أسرة-02,2049857802,2018-04-15,M,3,C,Riyadh East,Pakistani,,G0518,RIY-3
+S10849,Child-17 Family-14,طالبة-17 أسرة-14,2016643626,2014-07-12,F,7,C,Riyadh East,Yemeni,,G0519,
+S10850,Child-33 Family-02,طالبة-33 أسرة-02,2634920678,2016-06-09,F,5,A,Riyadh North,Egyptian,"ADHD, extra time in tests",G0520,
+S10851,Child-17 Family-02,طالبة-17 أسرة-02,2641907329,2011-04-05,F,10,B,Riyadh North,Egyptian,,G0520,
+S10852,Child-08 Family-21,طالب-08 أسرة-21,1364765355,2017-10-30,M,3,C,Jeddah,Saudi,,G0521,JED-1
+S10853,Child-35 Family-21,طالبة-35 أسرة-21,1939867842,2018-04-12,F,2,C,Jeddah,Saudi,,G0521,
+S10854,Child-38 Family-21,طالب-38 أسرة-21,1030272998,2018-06-03,M,3,C,Jeddah,Saudi,,G0521,
+S10855,Child-29 Family-01,طالبة-29 أسرة-01,1147325568,2017-10-14,F,3,A,Riyadh East,Saudi,,G0522,RIY-5
+S10856,Child-03 Family-08,طالب-03 أسرة-08,1668679317,2014-02-06,M,6,B,Riyadh North,Saudi,,G0523,RIY-4
+S10857,Child-37 Family-04,طالب-37 أسرة-04,1868830882,2017-01-21,M,3,B,Riyadh East,Saudi,"asthma, inhaler in bag",G0524,RIY-9
+S10858,Child-03 Family-16,طالب-03 أسرة-16,1143206244,2013-02-07,M,8,B,Jeddah,Saudi,,G0525,JED-9
+S10859,Child-40 Family-16,طالب-40 أسرة-16,1683857306,2018-09-02,M,2,C,Jeddah,Saudi,"ADHD, extra time in tests",G0525,
+S10860,Child-38 Family-16,طالب-38 أسرة-16,1797930452,2019-08-15,M,2,C,Jeddah,Saudi,,G0525,
+S10861,Child-08 Family-15,طالب-08 أسرة-15,1107880697,2017-07-04,M,3,B,Riyadh North,Saudi,,G0526,
+S10862,Child-01 Family-22,طالب-01 أسرة-22,1975845291,2017-03-13,M,4,B,Jeddah,Saudi,"hearing aid, front seat",G0527,
+S10863,Child-11 Family-22,طالبة-11 أسرة-22,1428388727,2016-11-21,F,4,A,Jeddah,Saudi,severe egg allergy,G0527,
+S10864,Child-35 Family-05,طالبة-35 أسرة-05,1686971564,2011-10-07,F,10,A,Jeddah,Saudi,,G0528,
+S10865,Child-10 Family-12,طالبة-10 أسرة-12,1050972548,2019-10-10,F,1,A,Riyadh North,Saudi,,G0529,RIY-9
+S10866,Child-28 Family-01,طالب-28 أسرة-01,2853497593,2016-05-14,M,4,A,Riyadh North,Syrian,"ADHD, extra time in tests",G0530,
+S10867,Child-29 Family-11,طالبة-29 أسرة-11,1989712443,2017-01-08,F,3,C,Riyadh East,Saudi,,G0531,
+S10868,Child-22 Family-11,طالب-22 أسرة-11,1034285082,2012-01-15,M,9,A,Riyadh East,Saudi,,G0531,
+S10869,Child-17 Family-11,طالبة-17 أسرة-11,1430705978,2016-12-30,F,4,A,Riyadh East,Saudi,,G0531,
+S10870,Child-13 Family-12,طالب-13 أسرة-12,1456143012,2015-09-09,M,5,A,Riyadh East,Saudi,,G0532,
+S10871,Child-32 Family-12,طالبة-32 أسرة-12,1252086193,2018-01-02,F,2,C,Riyadh East,Saudi,,G0532,RIY-4
+S10872,Child-12 Family-05,طالب-12 أسرة-05,2341772559,2013-09-05,M,7,A,Dammam,Jordanian,,G0533,DAM-2
+S10873,Child-02 Family-05,طالب-02 أسرة-05,2096492595,2011-07-01,M,10,C,Dammam,Jordanian,,G0533,DAM-4
+S10874,Child-23 Family-11,طالب-23 أسرة-11,1163063544,2014-07-11,M,6,A,Dammam,Saudi,,G0534,DAM-1
+S10875,Child-26 Family-11,طالب-26 أسرة-11,1244800349,2017-05-13,M,4,A,Dammam,Saudi,,G0534,DAM-2
+S10876,Child-29 Family-11,طالبة-29 أسرة-11,1160570586,2015-03-03,F,5,C,Dammam,Saudi,,G0534,DAM-7
+S10877,Child-38 Family-16,طالب-38 أسرة-16,1008467140,2011-09-16,M,9,A,Jeddah,Saudi,,G0535,
+S10878,Child-08 Family-16,طالب-08 أسرة-16,1079986012,2018-09-16,M,3,A,Jeddah,Saudi,,G0535,JED-8
+S10879,Child-08 Family-16,طالب-08 أسرة-16,1513652166,2019-06-05,M,1,B,Jeddah,Saudi,,G0535,
+S10880,Child-21 Family-08,طالبة-21 أسرة-08,1511812257,2009-04-30,F,11,A,Jeddah,Saudi,,G0536,JED-2
+S10881,Child-15 Family-21,طالبة-15 أسرة-21,1018394909,2017-02-19,F,3,C,Riyadh East,Saudi,,G0537,RIY-4
+S10882,Child-27 Family-21,طالبة-27 أسرة-21,1235967271,2020-11-08,F,1,B,Riyadh East,Saudi,"type 1 diabetes, insulin at lunch",G0537,
+S10883,Child-13 Family-04,طالب-13 أسرة-04,1048280726,2012-12-08,M,8,A,Dammam,Saudi,"asthma, inhaler in bag",G0538,
+S10884,Child-08 Family-20,طالب-08 أسرة-20,1103868496,2012-11-01,M,8,B,Riyadh East,Saudi,,G0539,
+S10885,Child-05 Family-16,طالبة-05 أسرة-16,1813164780,2018-08-18,F,2,B,Jeddah,Saudi,,G0540,
+S10886,Child-27 Family-16,طالبة-27 أسرة-16,1778356805,2016-01-01,F,4,B,Jeddah,Saudi,,G0540,
+S10887,Child-34 Family-17,طالب-34 أسرة-17,1550443423,2013-01-07,M,8,A,Jeddah,Saudi,"epilepsy, care plan on file",G0541,JED-5
+S10888,Child-15 Family-05,طالبة-15 أسرة-05,2085044280,2015-01-19,F,5,C,Dammam,Indian,,G0542,DAM-4
+S10889,Child-07 Family-08,طالبة-07 أسرة-08,1683350780,2016-11-15,F,4,A,Riyadh North,Saudi,,G0543,
+S10890,Child-34 Family-09,طالب-34 أسرة-09,1065761957,2011-08-18,M,9,C,Riyadh North,Saudi,,G0544,RIY-6
+S10891,Child-35 Family-09,طالبة-35 أسرة-09,1470254081,2016-08-08,F,4,C,Riyadh North,Saudi,,G0544,
+S10892,Child-23 Family-18,طالب-23 أسرة-18,1343688647,2019-06-07,M,1,A,Riyadh North,Saudi,,G0545,RIY-3
+S10893,Child-33 Family-08,طالبة-33 أسرة-08,2148453069,2018-06-20,F,2,C,Riyadh North,Egyptian,,G0546,RIY-7
+S10894,Child-31 Family-08,طالبة-31 أسرة-08,2535146075,2017-11-06,F,3,C,Riyadh North,Egyptian,,G0546,
+S10895,Child-29 Family-12,طالبة-29 أسرة-12,1733695406,2014-07-13,F,6,A,Riyadh North,Saudi,,G0547,
+S10896,Child-03 Family-06,طالب-03 أسرة-06,1619784307,2018-02-17,M,2,C,Riyadh North,Saudi,,G0548,RIY-3
+S10897,Child-20 Family-06,طالبة-20 أسرة-06,1471104259,2019-02-19,F,1,B,Riyadh North,Saudi,"ADHD, extra time in tests",G0548,
+S10898,Child-36 Family-06,طالبة-36 أسرة-06,1879474566,2017-07-26,F,3,B,Riyadh North,Saudi,,G0548,
+S10899,Child-08 Family-03,طالب-08 أسرة-03,1852309544,2012-09-02,M,8,C,Jeddah,Saudi,,G0549,JED-3
+S10900,Child-14 Family-03,طالبة-14 أسرة-03,1705957163,2014-09-12,F,6,B,Jeddah,Saudi,,G0549,
+S10901,Child-25 Family-02,طالب-25 أسرة-02,1877639888,2013-09-18,M,7,A,Riyadh East,Saudi,,G0550,
+S10902,Child-33 Family-02,طالبة-33 أسرة-02,1387866432,2010-06-09,F,11,C,Riyadh East,Saudi,,G0550,
+S10903,Child-02 Family-19,طالب-02 أسرة-19,1756757016,2019-09-22,M,2,C,Riyadh North,Saudi,,G0551,
+S10904,Child-19 Family-01,طالبة-19 أسرة-01,1391106474,2011-11-03,F,9,B,Dammam,Saudi,,G0552,DAM-2
+S10905,Child-16 Family-09,طالبة-16 أسرة-09,1450340045,2017-06-09,F,4,C,Riyadh East,Saudi,,G0553,
+S10906,Child-09 Family-09,طالب-09 أسرة-09,1692963655,2018-06-29,M,2,A,Riyadh East,Saudi,,G0553,
+S10907,Child-37 Family-01,طالب-37 أسرة-01,2576388588,2015-03-10,M,6,A,Riyadh East,Yemeni,,G0554,
+S10908,Child-19 Family-01,طالبة-19 أسرة-01,2779378031,2017-12-13,F,4,B,Riyadh East,Yemeni,,G0554,RIY-7
+S10909,Child-01 Family-22,طالب-01 أسرة-22,1782997534,2016-04-19,M,4,B,Riyadh North,Saudi,,G0555,RIY-7
+S10910,Child-32 Family-06,طالبة-32 أسرة-06,2781993672,2018-02-21,F,2,B,Riyadh North,Pakistani,,G0556,RIY-4
+S10911,Child-29 Family-06,طالبة-29 أسرة-06,2532482432,2019-03-17,F,1,B,Riyadh North,Pakistani,,G0556,
+S10912,Child-38 Family-23,طالب-38 أسرة-23,2714691262,2019-05-06,M,1,B,Jeddah,Sudanese,,G0557,
+S10913,Child-23 Family-12,طالب-23 أسرة-12,2553999175,2015-09-09,M,5,A,Riyadh North,Syrian,,G0558,RIY-5
+S10914,Child-16 Family-20,طالبة-16 أسرة-20,1087156875,2017-09-09,F,3,B,Dammam,Saudi,,G0559,
+S10915,Child-38 Family-20,طالب-38 أسرة-20,1877824341,2019-01-23,M,1,C,Dammam,Saudi,,G0559,DAM-2
+S10916,Child-24 Family-20,طالبة-24 أسرة-20,2746695548,2019-04-07,F,1,C,Riyadh North,Sudanese,,G0560,RIY-4
+S10917,Child-31 Family-18,طالبة-31 أسرة-18,2440235859,2016-11-18,F,5,B,Riyadh North,Indian,,G0561,
+S10918,Child-20 Family-18,طالبة-20 أسرة-18,2522919391,2011-03-20,F,9,A,Riyadh North,Indian,,G0561,RIY-3
+S10919,Child-29 Family-07,طالبة-29 أسرة-07,1412893268,2019-10-23,F,1,C,Jeddah,Saudi,"type 1 diabetes, insulin at lunch",G0562,
+S10920,Child-30 Family-07,طالب-30 أسرة-07,1131321930,2019-08-16,M,1,C,Jeddah,Saudi,,G0562,
+S10921,Child-36 Family-07,طالبة-36 أسرة-07,1955241156,2012-10-07,F,8,B,Riyadh North,Saudi,,G0563,
+S10922,Child-36 Family-16,طالبة-36 أسرة-16,1697062872,2013-07-02,F,7,A,Jeddah,Saudi,,G0564,
+S10923,Child-26 Family-17,طالب-26 أسرة-17,1091909200,2017-05-24,M,3,A,Riyadh East,Saudi,,G0565,RIY-1
+S10924,Child-16 Family-12,طالبة-16 أسرة-12,1279532236,2015-05-11,F,5,A,Riyadh North,Saudi,,G0566,RIY-3
+S10925,Child-04 Family-06,طالبة-04 أسرة-06,2007302960,2014-12-24,F,6,C,Riyadh East,Egyptian,,G0567,
+S10926,Child-04 Family-06,طالبة-04 أسرة-06,2232184170,2018-12-01,F,3,B,Riyadh East,Egyptian,,G0567,
+S10927,Child-27 Family-07,طالبة-27 أسرة-07,1358394528,2013-10-11,F,7,B,Riyadh East,Saudi,,G0568,
+S10928,Child-30 Family-07,طالب-30 أسرة-07,1434401785,2016-01-06,M,4,A,Riyadh East,Saudi,,G0568,
+S10929,Child-23 Family-22,طالب-23 أسرة-22,2311109076,2009-03-20,M,12,B,Riyadh East,Yemeni,,G0569,RIY-7
+S10930,Child-24 Family-22,طالبة-24 أسرة-22,2317405415,2010-08-30,F,11,A,Riyadh East,Yemeni,,G0569,RIY-2
+S10931,Child-39 Family-22,طالب-39 أسرة-22,2735588105,2013-01-15,M,7,B,Riyadh East,Yemeni,,G0569,
+S10932,Child-10 Family-14,طالبة-10 أسرة-14,1066174157,2009-03-11,F,11,A,Dammam,Saudi,,G0570,
+S10933,Child-32 Family-14,طالبة-32 أسرة-14,1184957947,2010-01-02,F,10,B,Riyadh East,Saudi,,G0571,RIY-4
+S10934,Child-28 Family-14,طالب-28 أسرة-14,1806821030,2018-03-09,M,3,C,Riyadh East,Saudi,,G0571,RIY-1
+S10935,Child-27 Family-07,طالبة-27 أسرة-07,1550371666,2013-06-19,F,7,A,Riyadh East,Saudi,,G0572,RIY-7
+S10936,Child-33 Family-07,طالبة-33 أسرة-07,1880767885,2016-11-20,F,4,B,Riyadh East,Saudi,,G0572,
+S10937,Child-03 Family-07,طالب-03 أسرة-07,1344447189,2012-11-03,M,8,C,Riyadh East,Saudi,,G0572,
+S10938,Child-25 Family-09,طالب-25 أسرة-09,1980008141,2014-05-31,M,6,B,Riyadh North,Saudi,,G0573,RIY-7
+S10939,Child-27 Family-09,طالبة-27 أسرة-09,1693384263,2015-07-02,F,5,B,Riyadh North,Saudi,,G0573,RIY-9
+S10940,Child-37 Family-09,طالب-37 أسرة-09,1095148601,2016-03-09,M,4,B,Riyadh North,Saudi,,G0573,
+S10941,Child-32 Family-14,طالبة-32 أسرة-14,1887242896,2011-01-14,F,9,B,Riyadh East,Saudi,,G0574,
+S10942,Child-02 Family-21,طالب-02 أسرة-21,2624930752,2017-06-21,M,3,C,Jeddah,Pakistani,,G0575,
+S10943,Child-34 Family-06,طالب-34 أسرة-06,2096192498,2015-08-08,M,5,B,Riyadh North,Sudanese,,G0576,
+S10944,Child-01 Family-14,طالب-01 أسرة-14,2587941054,2012-08-31,M,8,B,Jeddah,Sudanese,,G0577,JED-6
+S10945,Child-08 Family-19,طالب-08 أسرة-19,1343559447,2012-04-30,M,8,A,Riyadh North,Saudi,,G0578,
+S10946,Child-19 Family-19,طالبة-19 أسرة-19,1256335190,2015-07-14,F,5,A,Riyadh North,Saudi,,G0578,
+S10947,Child-31 Family-20,طالبة-31 أسرة-20,1432131981,2016-06-09,F,4,C,Jeddah,Saudi,,G0579,JED-7
+S10948,Child-22 Family-20,طالب-22 أسرة-20,1412426726,2013-03-31,M,7,A,Jeddah,Saudi,,G0579,
+S10949,Child-23 Family-20,طالب-23 أسرة-20,1674479807,2014-01-20,M,6,C,Jeddah,Saudi,"migraine, may rest in clinic",G0579,
+S10950,Child-13 Family-12,طالب-13 أسرة-12,1270514170,2015-05-22,M,6,B,Jeddah,Saudi,severe egg allergy,G0580,JED-4
+S10951,Child-21 Family-12,طالبة-21 أسرة-12,1447423759,2016-06-11,F,4,A,Jeddah,Saudi,,G0580,
+S10952,Child-16 Family-22,طالبة-16 أسرة-22,2645135658,2019-07-10,F,1,B,Riyadh North,Jordanian,,G0581,RIY-4
+S10953,Child-03 Family-22,طالب-03 أسرة-22,2058856066,2019-09-10,M,2,A,Riyadh North,Jordanian,,G0581,
+S10954,Child-35 Family-01,طالبة-35 أسرة-01,2824040428,2020-06-29,F,1,B,Riyadh East,Sudanese,,G0582,
+S10955,Child-02 Family-01,طالب-02 أسرة-01,2036591917,2012-04-27,M,9,B,Riyadh East,Sudanese,,G0582,
+S10956,Child-11 Family-17,طالبة-11 أسرة-17,1477612431,2010-05-03,F,10,B,Riyadh North,Saudi,,G0583,
+S10957,Child-08 Family-17,طالب-08 أسرة-17,1632158628,2018-02-16,M,2,C,Riyadh North,Saudi,,G0583,
+S10958,Child-34 Family-17,طالب-34 أسرة-17,1618745669,2011-08-15,M,9,A,Riyadh North,Saudi,,G0583,
+S10959,Child-04 Family-14,طالبة-04 أسرة-14,1137065611,2016-03-03,F,4,B,Riyadh North,Saudi,,G0584,
+S10960,Child-04 Family-14,طالبة-04 أسرة-14,1692682966,2015-01-27,F,5,A,Riyadh North,Saudi,,G0584,
+S10961,Child-37 Family-12,طالب-37 أسرة-12,1046993249,2018-09-25,M,2,B,Dammam,Saudi,,G0585,DAM-7
+S10962,Child-24 Family-12,طالبة-24 أسرة-12,1714991291,2015-10-16,F,5,C,Dammam,Saudi,,G0585,DAM-7
+S10963,Child-11 Family-17,طالبة-11 أسرة-17,1501756906,2015-10-26,F,5,C,Dammam,Saudi,,G0586,
+S10964,Child-14 Family-17,طالبة-14 أسرة-17,1034743876,2016-10-28,F,4,C,Dammam,Saudi,,G0586,
+S10965,Child-27 Family-06,طالبة-27 أسرة-06,1698605075,2019-02-25,F,2,A,Riyadh East,Saudi,,G0587,
+S10966,Child-32 Family-06,طالبة-32 أسرة-06,1709888405,2017-08-07,F,3,B,Riyadh East,Saudi,,G0587,RIY-2
+S10967,Child-02 Family-07,طالب-02 أسرة-07,1742989519,2014-04-21,M,6,A,Riyadh East,Saudi,,G0588,
+S10968,Child-24 Family-17,طالبة-24 أسرة-17,1722936217,2013-09-08,F,7,C,Jeddah,Saudi,,G0589,
+S10969,Child-24 Family-17,طالبة-24 أسرة-17,1985452426,2019-05-19,F,1,B,Jeddah,Saudi,,G0589,
+S10970,Child-27 Family-17,طالبة-27 أسرة-17,1041375630,2019-06-11,F,1,C,Jeddah,Saudi,,G0589,
+S10971,Child-19 Family-05,طالبة-19 أسرة-05,1455158003,2011-07-15,F,9,C,Riyadh East,Saudi,,G0590,
+S10972,Child-12 Family-05,طالب-12 أسرة-05,1284213397,2020-05-31,M,1,A,Riyadh East,Saudi,,G0590,RIY-4
+S10973,Child-32 Family-11,طالبة-32 أسرة-11,1687192553,2010-06-28,F,10,A,Dammam,Saudi,"hearing aid, front seat",G0591,DAM-5
+S10974,Child-38 Family-02,طالب-38 أسرة-02,1218073097,2012-04-17,M,8,B,Riyadh North,Saudi,,G0592,RIY-9
+S10975,Child-32 Family-02,طالبة-32 أسرة-02,1672745498,2017-07-03,F,4,A,Riyadh North,Saudi,,G0592,RIY-7
+S10976,Child-07 Family-03,طالبة-07 أسرة-03,1211794883,2013-12-27,F,7,A,Riyadh East,Saudi,severe egg allergy,G0593,RIY-8
+S10977,Child-11 Family-03,طالبة-11 أسرة-03,1696268413,2018-07-26,F,2,C,Riyadh East,Saudi,,G0593,
+S10978,Child-31 Family-10,طالبة-31 أسرة-10,1308672608,2020-06-14,F,1,B,Riyadh North,Saudi,,G0594,
+S10979,Child-14 Family-11,طالبة-14 أسرة-11,1836073372,2017-07-03,F,4,A,Dammam,Saudi,,G0595,
+S10980,Child-18 Family-11,طالب-18 أسرة-11,1427592856,2016-12-25,M,4,B,Dammam,Saudi,,G0595,
+S10981,Child-23 Family-03,طالب-23 أسرة-03,1570339159,2014-09-08,M,6,B,Riyadh North,Saudi,,G0596,
+S10982,Child-09 Family-22,طالب-09 أسرة-22,1848396496,2016-12-27,M,5,C,Riyadh North,Saudi,,G0597,
+S10983,Child-23 Family-22,طالب-23 أسرة-22,1188153641,2015-09-27,M,5,C,Riyadh North,Saudi,,G0597,
+S10984,Child-02 Family-11,طالب-02 أسرة-11,1896393190,2014-03-07,M,6,B,Jeddah,Saudi,,G0598,
+S10985,Child-23 Family-13,طالب-23 أسرة-13,1372522292,2018-01-30,M,2,A,Jeddah,Saudi,,G0599,JED-7
+S10986,Child-02 Family-14,طالب-02 أسرة-14,1101920959,2019-06-13,M,1,A,Dammam,Saudi,,G0600,
+S10987,Child-26 Family-14,طالب-26 أسرة-14,1626536788,2012-03-02,M,8,C,Dammam,Saudi,,G0600,DAM-3
+S10988,Child-07 Family-16,طالبة-07 أسرة-16,1979332687,2011-05-24,F,10,B,Jeddah,Saudi,,G0601,
+S10989,Child-39 Family-16,طالب-39 أسرة-16,1730287812,2019-11-18,M,1,C,Jeddah,Saudi,,G0601,
+S10990,Child-32 Family-18,طالبة-32 أسرة-18,1145695772,2013-11-13,F,7,B,Dammam,Saudi,,G0602,DAM-4
+S10991,Child-09 Family-18,طالب-09 أسرة-18,1071290611,2013-01-21,M,8,C,Dammam,Saudi,,G0602,DAM-6
+S10992,Child-30 Family-09,طالب-30 أسرة-09,2123587792,2017-01-12,M,3,A,Jeddah,Indian,,G0603,JED-9
+S10993,Child-10 Family-09,طالبة-10 أسرة-09,2668265214,2019-11-17,F,1,A,Jeddah,Indian,"asthma, inhaler in bag",G0603,JED-2
+S10994,Child-40 Family-06,طالب-40 أسرة-06,1643659660,2011-10-18,M,9,C,Riyadh North,Saudi,,G0604,
+S10995,Child-22 Family-06,طالب-22 أسرة-06,1556697789,2012-10-04,M,8,A,Riyadh North,Saudi,,G0604,RIY-2
+S10996,Child-28 Family-09,طالب-28 أسرة-09,1484003514,2013-04-01,M,7,C,Dammam,Saudi,,G0605,
+S10997,Child-25 Family-09,طالب-25 أسرة-09,1466847383,2014-11-17,M,6,A,Dammam,Saudi,,G0605,
+S10998,Child-04 Family-09,طالبة-04 أسرة-09,1339126560,2016-07-18,F,5,A,Dammam,Saudi,,G0605,DAM-7
+S10999,Child-29 Family-14,طالبة-29 أسرة-14,1284827552,2014-06-19,F,6,B,Dammam,Saudi,,G0606,DAM-2
+S11000,Child-07 Family-13,طالبة-07 أسرة-13,1800001181,2014-08-26,F,7,B,Jeddah,Saudi,,G0607,JED-7
+S11001,Child-04 Family-01,طالبة-04 أسرة-01,1891560725,2019-07-05,F,2,B,Riyadh North,Saudi,,G0608,RIY-4
+S11002,Child-25 Family-01,طالب-25 أسرة-01,1488302075,2016-03-02,M,4,A,Riyadh North,Saudi,,G0608,
+S11003,Child-23 Family-01,طالب-23 أسرة-01,1073078090,2017-09-15,M,3,B,Riyadh North,Saudi,,G0608,RIY-2
+S11004,Child-33 Family-21,طالبة-33 أسرة-21,1342648779,2016-06-21,F,4,A,Riyadh North,Saudi,,G0609,
+S11005,Child-40 Family-20,طالب-40 أسرة-20,1554830867,2016-10-01,M,5,A,Riyadh North,Saudi,"epilepsy, care plan on file",G0610,RIY-8
+S11006,Child-10 Family-20,طالبة-10 أسرة-20,1570844680,2012-03-20,F,8,B,Riyadh North,Saudi,,G0610,
+S11007,Child-38 Family-11,طالب-38 أسرة-11,1888613117,2019-02-09,M,2,A,Riyadh East,Saudi,,G0611,RIY-2
+S11008,Child-27 Family-16,طالبة-27 أسرة-16,1077455531,2018-01-08,F,2,B,Dammam,Saudi,,G0612,
+S11009,Child-35 Family-03,طالبة-35 أسرة-03,1003595423,2013-09-13,F,7,A,Jeddah,Saudi,,G0613,
+S11010,Child-08 Family-03,طالب-08 أسرة-03,1653142333,2015-05-23,M,5,C,Jeddah,Saudi,,G0613,
+S11011,Child-39 Family-15,طالب-39 أسرة-15,2593085919,2011-02-17,M,9,A,Dammam,Egyptian,"asthma, inhaler in bag",G0614,
+S11012,Child-10 Family-15,طالبة-10 أسرة-15,2511715435,2019-05-14,F,1,C,Dammam,Egyptian,,G0614,
+S11013,Child-19 Family-04,طالبة-19 أسرة-04,1952130096,2010-02-03,F,10,A,Jeddah,Saudi,,G0615,JED-2
+S11014,Child-03 Family-04,طالب-03 أسرة-04,2735716244,2010-03-09,M,10,C,Jeddah,Indian,,G0616,JED-3
+S11015,Child-02 Family-04,طالب-02 أسرة-04,2093262986,2015-05-16,M,5,A,Jeddah,Indian,,G0616,
+S11016,Child-34 Family-16,طالب-34 أسرة-16,1800247876,2011-06-07,M,9,B,Riyadh North,Saudi,,G0617,RIY-7
+S11017,Child-15 Family-16,طالبة-15 أسرة-16,1466072957,2016-06-23,F,4,A,Riyadh North,Saudi,,G0617,RIY-8
+S11018,Child-21 Family-12,طالبة-21 أسرة-12,2593560921,2016-06-24,F,4,B,Riyadh East,Pakistani,"nut allergy, carries auto-injector",G0618,RIY-9
+S11019,Child-30 Family-06,طالب-30 أسرة-06,1643471358,2011-09-18,M,9,C,Dammam,Saudi,,G0619,
+S11020,Child-18 Family-03,طالب-18 أسرة-03,1062006179,2019-12-29,M,1,C,Riyadh East,Saudi,"epilepsy, care plan on file",G0620,RIY-7
+S11021,Child-29 Family-03,طالبة-29 أسرة-03,1090081531,2018-10-24,F,2,C,Riyadh East,Saudi,,G0620,RIY-2
+S11022,Child-27 Family-09,طالبة-27 أسرة-09,1690383772,2020-05-10,F,1,A,Dammam,Saudi,,G0621,
+S11023,Child-26 Family-24,طالب-26 أسرة-24,1710446809,2015-06-11,M,5,A,Jeddah,Saudi,,G0622,JED-9
+S11024,Child-13 Family-24,طالب-13 أسرة-24,1497196869,2008-06-18,M,12,B,Jeddah,Saudi,,G0622,JED-2
+S11025,Child-03 Family-24,طالب-03 أسرة-24,1731240426,2016-01-25,M,4,C,Jeddah,Saudi,"hearing aid, front seat",G0622,JED-8
+S11026,Child-24 Family-04,طالبة-24 أسرة-04,1086118117,2008-02-07,F,12,C,Riyadh North,Saudi,,G0623,
+S11027,Child-14 Family-04,طالبة-14 أسرة-04,1089576524,2017-10-15,F,3,A,Riyadh North,Saudi,,G0623,
+S11028,Child-27 Family-04,طالبة-27 أسرة-04,1714811442,2018-06-25,F,3,C,Riyadh North,Saudi,,G0623,RIY-4
+S11029,Child-19 Family-24,طالبة-19 أسرة-24,1672347755,2008-11-06,F,12,B,Riyadh East,Saudi,,G0624,
+S11030,Child-01 Family-22,طالب-01 أسرة-22,1805991074,2017-09-13,M,3,B,Jeddah,Saudi,"migraine, may rest in clinic",G0625,
+S11031,Child-34 Family-22,طالب-34 أسرة-22,1035316345,2015-03-30,M,5,C,Jeddah,Saudi,,G0625,
+S11032,Child-31 Family-22,طالبة-31 أسرة-22,1720851098,2017-07-17,F,3,A,Jeddah,Saudi,,G0625,
+S11033,Child-02 Family-24,طالب-02 أسرة-24,1821920607,2012-08-01,M,8,B,Dammam,Saudi,,G0626,
+S11034,Child-24 Family-24,طالبة-24 أسرة-24,1052639254,2015-01-27,F,5,A,Dammam,Saudi,,G0626,
+S11035,Child-13 Family-11,طالب-13 أسرة-11,1250966470,2014-09-17,M,6,C,Riyadh East,Saudi,,G0627,
+S11036,Child-07 Family-11,طالبة-07 أسرة-11,1964283732,2008-10-04,F,12,B,Riyadh East,Saudi,,G0627,
+S11037,Child-40 Family-17,طالب-40 أسرة-17,2843472250,2019-09-21,M,2,A,Jeddah,Yemeni,,G0628,
+S11038,Child-01 Family-04,طالب-01 أسرة-04,2442762871,2016-11-19,M,4,B,Riyadh East,Syrian,,G0629,
+S11039,Child-02 Family-01,طالب-02 أسرة-01,1589956517,2016-08-28,M,5,A,Riyadh East,Saudi,"epilepsy, care plan on file",G0630,
+S11040,Child-11 Family-21,طالبة-11 أسرة-21,2160201718,2018-11-28,F,2,B,Jeddah,Syrian,,G0631,
+S11041,Child-34 Family-24,طالب-34 أسرة-24,1236940751,2016-01-16,M,4,A,Riyadh East,Saudi,,G0632,
+S11042,Child-14 Family-21,طالبة-14 أسرة-21,2074265906,2020-12-07,F,1,C,Riyadh East,Yemeni,,G0633,
+S11043,Child-13 Family-17,طالب-13 أسرة-17,1349832896,2012-10-21,M,8,A,Riyadh North,Saudi,"type 1 diabetes, insulin at lunch",G0634,
+S11044,Child-34 Family-05,طالب-34 أسرة-05,2465653759,2016-02-24,M,5,A,Riyadh North,Jordanian,,G0635,
+S11045,Child-19 Family-23,طالبة-19 أسرة-23,1784507996,2016-05-31,F,4,A,Jeddah,Saudi,,G0636,JED-1
+S11046,Child-31 Family-02,طالبة-31 أسرة-02,2396972077,2018-12-03,F,2,A,Riyadh East,Indian,"nut allergy, carries auto-injector",G0637,RIY-5
+S11047,Child-12 Family-09,طالب-12 أسرة-09,1838622638,2015-06-12,M,6,C,Riyadh East,Saudi,,G0638,RIY-7
+S11048,Child-38 Family-09,طالب-38 أسرة-09,1872377140,2009-08-05,M,12,A,Dammam,Saudi,,G0639,DAM-5
+S11049,Child-15 Family-10,طالبة-15 أسرة-10,1809965502,2019-07-31,F,2,A,Riyadh North,Saudi,,G0640,RIY-4
+S11050,Child-32 Family-10,طالبة-32 أسرة-10,1322745929,2008-09-17,F,12,A,Riyadh North,Saudi,,G0640,RIY-4
+S11051,Child-39 Family-16,طالب-39 أسرة-16,2417123191,2016-03-24,M,4,A,Dammam,Syrian,,G0641,
+S11052,Child-05 Family-05,طالبة-05 أسرة-05,1789921858,2014-12-16,F,7,B,Riyadh East,Saudi,,G0642,RIY-5
+S11053,Child-09 Family-18,طالب-09 أسرة-18,1970340127,2015-11-23,M,5,C,Riyadh North,Saudi,,G0643,
+S11054,Child-10 Family-18,طالبة-10 أسرة-18,1620306065,2011-10-19,F,9,B,Riyadh North,Saudi,,G0643,RIY-2
+S11055,Child-16 Family-02,طالبة-16 أسرة-02,2849338503,2011-07-05,F,9,A,Jeddah,Indian,,G0644,
+S11056,Child-22 Family-02,طالب-22 أسرة-02,2705295673,2015-05-22,M,5,C,Jeddah,Indian,,G0644,JED-1
+S11057,Child-17 Family-05,طالبة-17 أسرة-05,1836845128,2010-02-18,F,10,C,Riyadh North,Saudi,,G0645,RIY-5
+S11058,Child-20 Family-11,طالبة-20 أسرة-11,1003018846,2019-10-11,F,1,C,Riyadh East,Saudi,,G0646,
+S11059,Child-35 Family-12,طالبة-35 أسرة-12,1769960944,2009-01-15,F,11,B,Riyadh East,Saudi,,G0647,RIY-6
+S11060,Child-10 Family-12,طالبة-10 أسرة-12,1451442600,2015-01-21,F,6,C,Riyadh East,Saudi,,G0647,
+S11061,Child-34 Family-12,طالب-34 أسرة-12,1127342941,2018-06-25,M,2,A,Riyadh East,Saudi,,G0647,
+S11062,Child-35 Family-02,طالبة-35 أسرة-02,2189584737,2014-07-15,F,6,A,Riyadh North,Pakistani,,G0648,RIY-3
+S11063,Child-16 Family-02,طالبة-16 أسرة-02,2797428883,2014-10-15,F,6,B,Riyadh North,Pakistani,,G0648,
+S11064,Child-06 Family-17,طالب-06 أسرة-17,1710889263,2014-08-25,M,6,C,Dammam,Saudi,,G0649,DAM-1
+S11065,Child-13 Family-03,طالب-13 أسرة-03,1118591714,2012-10-02,M,8,B,Riyadh East,Saudi,,G0650,
+S11066,Child-39 Family-13,طالب-39 أسرة-13,1789444857,2010-01-06,M,11,C,Riyadh East,Saudi,,G0651,RIY-5
+S11067,Child-22 Family-13,طالب-22 أسرة-13,1523112735,2013-08-02,M,7,C,Riyadh East,Saudi,,G0651,
+S11068,Child-33 Family-23,طالبة-33 أسرة-23,1315429894,2011-06-14,F,9,C,Riyadh North,Saudi,,G0652,
+S11069,Child-31 Family-23,طالبة-31 أسرة-23,1455795188,2012-07-28,F,8,C,Riyadh North,Saudi,"hearing aid, front seat",G0652,RIY-9
+S11070,Child-24 Family-03,طالبة-24 أسرة-03,2744187735,2017-03-09,F,3,C,Riyadh East,Syrian,,G0653,RIY-5
+S11071,Child-13 Family-03,طالب-13 أسرة-03,2805918571,2014-11-28,M,6,B,Riyadh East,Syrian,,G0653,
+S11072,Child-38 Family-11,طالب-38 أسرة-11,1440709301,2011-10-27,M,9,C,Riyadh North,Saudi,,G0654,RIY-2
+S11073,Child-33 Family-11,طالبة-33 أسرة-11,1957331352,2017-05-19,F,3,A,Riyadh North,Saudi,,G0654,RIY-7
+S11074,Child-14 Family-10,طالبة-14 أسرة-10,1917419234,2009-03-24,F,11,C,Riyadh North,Saudi,,G0655,
+S11075,Child-19 Family-03,طالبة-19 أسرة-03,1365476010,2016-11-14,F,4,A,Riyadh East,Saudi,,G0656,
+S11076,Child-07 Family-03,طالبة-07 أسرة-03,1387351507,2008-07-23,F,12,C,Riyadh East,Saudi,,G0656,
+S11077,Child-16 Family-03,طالبة-16 أسرة-03,1883637814,2016-06-10,F,4,B,Riyadh East,Saudi,,G0656,
+S11078,Child-07 Family-18,طالبة-07 أسرة-18,1461413626,2009-07-10,F,11,A,Dammam,Saudi,,G0657,
+S11079,Child-01 Family-13,طالب-01 أسرة-13,2766975032,2016-10-21,M,4,B,Riyadh East,Indian,,G0658,
+S11080,Child-17 Family-13,طالبة-17 أسرة-13,2558028786,2014-12-18,F,6,C,Dammam,Indian,,G0659,DAM-3
+S11081,Child-12 Family-01,طالب-12 أسرة-01,1440595201,2019-08-01,M,1,C,Riyadh East,Saudi,,G0660,
+S11082,Child-10 Family-01,طالبة-10 أسرة-01,1293306917,2009-08-29,F,11,B,Riyadh East,Saudi,,G0660,
+S11083,Child-22 Family-05,طالب-22 أسرة-05,2940538014,2019-04-16,M,1,B,Dammam,Egyptian,,G0661,DAM-5
+S11084,Child-40 Family-07,طالب-40 أسرة-07,2989020256,2017-01-23,M,3,C,Jeddah,Sudanese,severe egg allergy,G0662,
+S11085,Child-12 Family-07,طالب-12 أسرة-07,2367810813,2017-09-30,M,3,A,Jeddah,Sudanese,,G0662,
+S11086,Child-20 Family-07,طالبة-20 أسرة-07,1227666561,2010-10-30,F,10,B,Riyadh East,Saudi,,G0663,
+S11087,Child-03 Family-16,طالب-03 أسرة-16,1848464829,2018-06-17,M,2,A,Riyadh East,Saudi,"ADHD, extra time in tests",G0664,
+S11088,Child-16 Family-16,طالبة-16 أسرة-16,1540976048,2011-07-22,F,10,A,Riyadh East,Saudi,,G0664,
+S11089,Child-08 Family-04,طالب-08 أسرة-04,1077938267,2016-05-29,M,4,A,Riyadh East,Saudi,,G0665,
+S11090,Child-18 Family-17,طالب-18 أسرة-17,1350599954,2019-09-07,M,1,B,Riyadh North,Saudi,,G0666,RIY-5
+S11091,Child-22 Family-22,طالب-22 أسرة-22,1998218166,2017-12-24,M,4,B,Riyadh North,Saudi,,G0667,
+S11092,Child-19 Family-22,طالبة-19 أسرة-22,1776761354,2019-02-18,F,1,B,Riyadh North,Saudi,,G0667,
+S11093,Child-07 Family-05,طالبة-07 أسرة-05,2812058165,2015-02-16,F,5,B,Riyadh North,Syrian,,G0668,
+S11094,Child-13 Family-05,طالب-13 أسرة-05,2881608389,2019-11-21,M,1,A,Riyadh North,Syrian,"hearing aid, front seat",G0668,
+S11095,Child-15 Family-13,طالبة-15 أسرة-13,2143981337,2018-11-27,F,2,B,Riyadh East,Yemeni,,G0669,
+S11096,Child-04 Family-13,طالبة-04 أسرة-13,2376328695,2012-12-26,F,8,B,Riyadh East,Yemeni,,G0669,RIY-2
+S11097,Child-07 Family-06,طالبة-07 أسرة-06,1533640969,2012-02-25,F,9,B,Jeddah,Saudi,,G0670,
+S11098,Child-15 Family-03,طالبة-15 أسرة-03,1633599286,2015-04-20,F,6,C,Riyadh East,Saudi,,G0671,RIY-4
+S11099,Child-39 Family-12,طالب-39 أسرة-12,1239417837,2013-05-29,M,8,B,Jeddah,Saudi,,G0672,JED-4
+S11100,Child-05 Family-23,طالبة-05 أسرة-23,1617954745,2018-03-21,F,2,B,Jeddah,Saudi,,G0673,JED-2
+S11101,Child-28 Family-23,طالب-28 أسرة-23,1963297683,2018-12-03,M,2,B,Jeddah,Saudi,,G0673,
+S11102,Child-23 Family-23,طالب-23 أسرة-23,1491115335,2009-02-09,M,12,C,Jeddah,Saudi,"ADHD, extra time in tests",G0673,
+S11103,Child-11 Family-16,طالبة-11 أسرة-16,2002022871,2015-01-26,F,5,C,Dammam,Indian,,G0674,DAM-9
+S11104,Child-20 Family-02,طالبة-20 أسرة-02,1331047830,2010-02-20,F,10,A,Riyadh North,Saudi,,G0675,
+S11105,Child-33 Family-22,طالبة-33 أسرة-22,2083888124,2015-01-22,F,5,A,Riyadh North,Indian,,G0676,RIY-5
+S11106,Child-18 Family-10,طالب-18 أسرة-10,1351908214,2019-11-26,M,1,A,Riyadh North,Saudi,,G0677,
+S11107,Child-30 Family-10,طالب-30 أسرة-10,1689734730,2011-09-12,M,9,B,Riyadh North,Saudi,,G0677,
+S11108,Child-38 Family-13,طالب-38 أسرة-13,1704930003,2010-01-13,M,10,A,Riyadh East,Saudi,,G0678,
+S11109,Child-19 Family-22,طالبة-19 أسرة-22,2535590643,2019-10-18,F,2,A,Riyadh North,Pakistani,,G0679,RIY-3
+S11110,Child-20 Family-04,طالبة-20 أسرة-04,1069854474,2015-01-17,F,5,A,Riyadh North,Saudi,,G0680,RIY-3
+S11111,Child-30 Family-07,طالب-30 أسرة-07,2879894933,2019-06-02,M,1,C,Jeddah,Pakistani,,G0681,
+S11112,Child-31 Family-07,طالبة-31 أسرة-07,2967662698,2009-04-12,F,11,B,Jeddah,Pakistani,,G0681,JED-1
+S11113,Child-04 Family-16,طالبة-04 أسرة-16,2403444084,2010-02-04,F,11,C,Riyadh East,Yemeni,,G0682,RIY-2
+S11114,Child-25 Family-08,طالب-25 أسرة-08,1422017292,2019-08-31,M,1,C,Riyadh East,Saudi,,G0683,
+S11115,Child-16 Family-08,طالبة-16 أسرة-08,1807112045,2019-03-07,F,1,B,Riyadh East,Saudi,,G0683,RIY-9
+S11116,Child-36 Family-04,طالبة-36 أسرة-04,1419562451,2015-01-26,F,5,B,Riyadh East,Saudi,,G0684,
+S11117,Child-39 Family-04,طالب-39 أسرة-04,1752811973,2015-04-19,M,6,C,Riyadh East,Saudi,,G0684,
+S11118,Child-36 Family-18,طالبة-36 أسرة-18,1412106176,2009-08-30,F,12,A,Riyadh East,Saudi,"ADHD, extra time in tests",G0685,RIY-4
+S11119,Child-04 Family-10,طالبة-04 أسرة-10,1248989965,2014-02-18,F,6,B,Dammam,Saudi,,G0686,DAM-8
+S11120,Child-13 Family-10,طالب-13 أسرة-10,1088001348,2015-10-26,M,5,C,Dammam,Saudi,,G0686,DAM-6
+S11121,Child-09 Family-24,طالب-09 أسرة-24,2102116809,2010-07-08,M,10,B,Riyadh North,Egyptian,,G0687,RIY-5
+S11122,Child-40 Family-18,طالب-40 أسرة-18,1796839358,2019-07-28,M,1,C,Jeddah,Saudi,,G0688,JED-7
+S11123,Child-09 Family-09,طالب-09 أسرة-09,1690680042,2015-01-20,M,5,A,Riyadh North,Saudi,,G0689,RIY-9
+S11124,Child-31 Family-09,طالبة-31 أسرة-09,1161304700,2018-07-18,F,2,B,Riyadh North,Saudi,,G0689,
+S11125,Child-19 Family-16,طالبة-19 أسرة-16,1881923558,2012-03-03,F,9,A,Riyadh North,Saudi,"ADHD, extra time in tests",G0690,RIY-6
+S11126,Child-23 Family-04,طالب-23 أسرة-04,2896493678,2018-09-13,M,2,C,Riyadh North,Jordanian,,G0691,RIY-8
+S11127,Child-08 Family-12,طالب-08 أسرة-12,1820577668,2011-10-09,M,9,C,Riyadh East,Saudi,,G0692,
+S11128,Child-07 Family-06,طالبة-07 أسرة-06,2547454103,2009-04-08,F,11,B,Riyadh East,Pakistani,,G0693,RIY-5
+S11129,Child-21 Family-06,طالبة-21 أسرة-06,2195926397,2019-08-16,F,1,B,Riyadh East,Pakistani,,G0693,RIY-4
+S11130,Child-06 Family-21,طالب-06 أسرة-21,2679699406,2012-07-28,M,8,B,Riyadh North,Sudanese,,G0694,RIY-9
+S11131,Child-22 Family-21,طالب-22 أسرة-21,2251967445,2010-12-28,M,10,C,Riyadh North,Sudanese,,G0694,
+S11132,Child-20 Family-19,طالبة-20 أسرة-19,2152432334,2012-01-10,F,8,C,Riyadh North,Sudanese,severe egg allergy,G0695,RIY-3
+S11133,Child-13 Family-02,طالب-13 أسرة-02,1829696194,2012-06-06,M,9,C,Jeddah,Saudi,,G0696,JED-9
+S11134,Child-25 Family-02,طالب-25 أسرة-02,1048359934,2012-07-18,M,8,B,Jeddah,Saudi,,G0696,JED-4
+S11135,Child-30 Family-07,طالب-30 أسرة-07,1685157913,2009-02-10,M,12,B,Riyadh North,Saudi,,G0697,
+S11136,Child-02 Family-01,طالب-02 أسرة-01,1740175110,2011-08-30,M,9,A,Dammam,Saudi,,G0698,DAM-4
+S11137,Child-26 Family-07,طالب-26 أسرة-07,1917161958,2011-07-21,M,9,B,Riyadh North,Saudi,,G0699,
+S11138,Child-26 Family-20,طالب-26 أسرة-20,1303310742,2015-06-22,M,5,A,Riyadh North,Saudi,,G0700,RIY-1
+S11139,Child-23 Family-24,طالب-23 أسرة-24,2359045755,2016-06-04,M,4,A,Riyadh North,Jordanian,,G0701,
+S11140,Child-03 Family-24,طالب-03 أسرة-24,2558519338,2012-02-21,M,8,A,Riyadh North,Jordanian,"migraine, may rest in clinic",G0701,
+S11141,Child-04 Family-12,طالبة-04 أسرة-12,1300260587,2019-04-06,F,1,A,Jeddah,Saudi,,G0702,JED-5
+S11142,Child-09 Family-05,طالب-09 أسرة-05,1747548634,2018-07-20,M,2,A,Jeddah,Saudi,,G0703,
+S11143,Child-33 Family-10,طالبة-33 أسرة-10,1680582414,2019-01-02,F,1,B,Riyadh East,Saudi,,G0704,
+S11144,Child-16 Family-10,طالبة-16 أسرة-10,1035882746,2016-05-14,F,5,B,Riyadh North,Saudi,,G0705,
+S11145,Child-19 Family-10,طالبة-19 أسرة-10,1140135976,2009-02-22,F,11,A,Riyadh North,Saudi,,G0705,
+S11146,Child-37 Family-14,طالب-37 أسرة-14,1815913581,2015-10-23,M,6,B,Riyadh East,Saudi,,G0706,
+S11147,Child-05 Family-03,طالبة-05 أسرة-03,2875344928,2010-07-14,F,11,B,Riyadh North,Sudanese,,G0707,
+S11148,Child-11 Family-03,طالبة-11 أسرة-03,2360543920,2017-11-03,F,3,B,Riyadh North,Sudanese,,G0707,
+S11149,Child-05 Family-02,طالبة-05 أسرة-02,1904848597,2013-04-28,F,7,A,Jeddah,Saudi,,G0708,
+S11150,Child-28 Family-02,طالب-28 أسرة-02,1522959969,2019-06-08,M,2,A,Jeddah,Saudi,"hearing aid, front seat",G0708,
+S11151,Child-03 Family-22,طالب-03 أسرة-22,2010203874,2017-01-22,M,4,A,Riyadh East,Sudanese,,G0709,
+S11152,Child-38 Family-22,طالب-38 أسرة-22,2666167348,2018-10-17,M,3,C,Riyadh East,Sudanese,,G0709,
+S11153,Child-17 Family-22,طالبة-17 أسرة-22,2538328609,2014-12-13,F,6,B,Riyadh East,Sudanese,,G0709,RIY-3
+S11154,Child-28 Family-14,طالب-28 أسرة-14,2580225676,2019-11-05,M,1,C,Riyadh East,Pakistani,,G0710,
+S11155,Child-09 Family-14,طالب-09 أسرة-14,2354186332,2017-06-29,M,4,C,Riyadh East,Pakistani,,G0710,
+S11156,Child-03 Family-14,طالب-03 أسرة-14,2605726995,2012-02-27,M,9,B,Riyadh East,Pakistani,,G0710,
+S11157,Child-31 Family-01,طالبة-31 أسرة-01,1980534414,2019-06-19,F,1,C,Riyadh East,Saudi,,G0711,
+S11158,Child-30 Family-01,طالب-30 أسرة-01,1984850505,2019-03-03,M,1,C,Riyadh East,Saudi,,G0711,
+S11159,Child-18 Family-01,طالب-18 أسرة-01,1649570684,2018-01-24,M,2,A,Riyadh East,Saudi,,G0711,RIY-7
+S11160,Child-02 Family-23,طالب-02 أسرة-23,2439934696,2009-09-19,M,12,C,Riyadh North,Yemeni,,G0712,
+S11161,Child-09 Family-20,طالب-09 أسرة-20,1104726231,2016-01-14,M,4,B,Riyadh North,Saudi,,G0713,RIY-2
+S11162,Child-10 Family-05,طالبة-10 أسرة-05,1773809054,2010-11-26,F,10,B,Jeddah,Saudi,,G0714,
+S11163,Child-30 Family-19,طالب-30 أسرة-19,1482312748,2016-10-28,M,4,B,Riyadh North,Saudi,,G0715,
+S11164,Child-05 Family-07,طالبة-05 أسرة-07,1947919251,2009-01-23,F,11,C,Riyadh North,Saudi,,G0716,RIY-1
+S11165,Child-14 Family-15,طالبة-14 أسرة-15,1080169825,2014-06-14,F,6,C,Riyadh North,Saudi,,G0717,RIY-5
+S11166,Child-28 Family-23,طالب-28 أسرة-23,1216582192,2017-10-19,M,4,C,Dammam,Saudi,,G0718,
+S11167,Child-12 Family-23,طالب-12 أسرة-23,1125068126,2017-06-24,M,3,C,Dammam,Saudi,,G0718,
+S11168,Child-40 Family-10,طالب-40 أسرة-10,1381218478,2019-06-30,M,2,C,Riyadh North,Saudi,,G0719,RIY-3
+S11169,Child-30 Family-10,طالب-30 أسرة-10,1019966120,2012-11-14,M,8,B,Riyadh North,Saudi,,G0719,
+S11170,Child-02 Family-10,طالب-02 أسرة-10,1217815808,2019-09-13,M,1,B,Riyadh North,Saudi,,G0719,RIY-3
+S11171,Child-20 Family-06,طالبة-20 أسرة-06,1362740598,2018-06-28,F,2,B,Jeddah,Saudi,,G0720,JED-9
+S11172,Child-13 Family-06,طالب-13 أسرة-06,1582388745,2016-01-09,M,4,C,Jeddah,Saudi,"hearing aid, front seat",G0720,
+S11173,Child-35 Family-24,طالبة-35 أسرة-24,1722461616,2014-12-21,F,7,C,Riyadh North,Saudi,,G0721,RIY-6
+S11174,Child-06 Family-19,طالب-06 أسرة-19,1179967098,2018-03-11,M,2,C,Riyadh North,Saudi,,G0722,
+S11175,Child-06 Family-02,طالب-06 أسرة-02,1926817503,2012-10-03,M,8,C,Dammam,Saudi,,G0723,DAM-5
+S11176,Child-30 Family-17,طالب-30 أسرة-17,1960118141,2010-10-30,M,10,B,Riyadh East,Saudi,severe egg allergy,G0724,
+S11177,Child-02 Family-17,طالب-02 أسرة-17,1909286221,2011-02-25,M,9,C,Riyadh East,Saudi,,G0724,
+S11178,Child-08 Family-17,طالب-08 أسرة-17,1300146081,2009-01-05,M,11,C,Riyadh East,Saudi,"migraine, may rest in clinic",G0724,
+S11179,Child-02 Family-20,طالب-02 أسرة-20,2544179430,2012-01-02,M,8,A,Dammam,Egyptian,,G0725,
+S11180,Child-13 Family-11,طالب-13 أسرة-11,1682539305,2017-03-21,M,3,B,Riyadh North,Saudi,,G0726,RIY-2
+S11181,Child-20 Family-11,طالبة-20 أسرة-11,1477412391,2014-01-13,F,6,A,Riyadh North,Saudi,,G0726,
+S11182,Child-05 Family-11,طالبة-05 أسرة-11,1188957743,2018-10-30,F,3,A,Riyadh North,Saudi,,G0726,
+S11183,Child-32 Family-22,طالبة-32 أسرة-22,1860722190,2014-11-14,F,6,C,Dammam,Saudi,,G0727,
+S11184,Child-36 Family-23,طالبة-36 أسرة-23,1058069990,2018-08-19,F,2,A,Riyadh East,Saudi,,G0728,
+S11185,Child-25 Family-23,طالب-25 أسرة-23,1720038108,2015-10-01,M,5,A,Riyadh East,Saudi,,G0728,
+S11186,Child-03 Family-17,طالب-03 أسرة-17,2161485857,2016-04-04,M,5,C,Riyadh North,Sudanese,,G0729,RIY-6
+S11187,Child-05 Family-17,طالبة-05 أسرة-17,2754588653,2019-04-27,F,1,A,Riyadh North,Sudanese,,G0729,RIY-6
+S11188,Child-35 Family-15,طالبة-35 أسرة-15,1006232917,2013-11-03,F,7,C,Riyadh East,Saudi,,G0730,
+S11189,Child-37 Family-04,طالب-37 أسرة-04,1296355368,2008-11-04,M,12,C,Riyadh North,Saudi,,G0731,
+S11190,Child-40 Family-04,طالب-40 أسرة-04,1425319419,2012-11-12,M,8,C,Riyadh North,Saudi,,G0731,
+S11191,Child-20 Family-08,طالبة-20 أسرة-08,1179748339,2019-09-08,F,1,B,Riyadh North,Saudi,,G0732,
+S11192,Child-12 Family-08,طالب-12 أسرة-08,1841520287,2016-02-25,M,5,B,Riyadh North,Saudi,,G0732,RIY-3
+S11193,Child-33 Family-10,طالبة-33 أسرة-10,1499715957,2016-02-03,F,4,A,Riyadh East,Saudi,,G0733,
+S11194,Child-37 Family-24,طالب-37 أسرة-24,2531318960,2017-03-15,M,4,A,Dammam,Egyptian,,G0734,
+S11195,Child-10 Family-14,طالبة-10 أسرة-14,1150644408,2018-11-16,F,3,C,Riyadh East,Saudi,,G0735,RIY-1
+S11196,Child-09 Family-14,طالب-09 أسرة-14,1010090280,2019-10-31,M,1,A,Riyadh East,Saudi,,G0735,
+S11197,Child-36 Family-19,طالبة-36 أسرة-19,2352317474,2013-06-27,F,7,A,Riyadh North,Syrian,,G0736,
+S11198,Child-03 Family-06,طالب-03 أسرة-06,1754727276,2018-06-16,M,2,B,Riyadh East,Saudi,"asthma, inhaler in bag",G0737,RIY-2
+S11199,Child-11 Family-06,طالبة-11 أسرة-06,1638823242,2010-06-04,F,10,A,Riyadh East,Saudi,,G0737,
+S11200,Child-01 Family-06,طالب-01 أسرة-06,1951335815,2008-02-15,M,12,B,Riyadh East,Saudi,,G0737,RIY-7
