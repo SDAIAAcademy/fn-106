@@ -67,18 +67,18 @@ Every lab is a notebook in `labs/`. Open it in Google Colab from the course page
 
 | | Session | Lab | File |
 |---|---|---|---|
-| 1.1 | Day 1 · Session 1 | Trace Wafi's personal data | [`D1_1_map_every_field.ipynb`](labs/D1_1_map_every_field.ipynb) |
-| 1.2 | Day 1 · Session 2 | Lawful basis and minimum fields | [`D1_2_set_lawful_basis.ipynb`](labs/D1_2_set_lawful_basis.ipynb) |
-| 1.3 | Day 1 · Session 3 | Pseudonymise, then attack | [`D1_3_pseudonymise_guardian_student.ipynb`](labs/D1_3_pseudonymise_guardian_student.ipynb) |
-| 1.4 | Day 1 · Session 4 | Retention and a seeded breach | [`D1_4_write_retention_rule.ipynb`](labs/D1_4_write_retention_rule.ipynb) |
-| 2.1 | Day 2 · Session 1 | Classify six data sets | [`D2_1_classify_six_data.ipynb`](labs/D2_1_classify_six_data.ipynb) |
-| 2.2 | Day 2 · Session 2 | Hosted, local or neither | [`D2_2_decide_each_data.ipynb`](labs/D2_2_decide_each_data.ipynb) |
-| 2.3 | Day 2 · Session 3 | A partner's data request | [`D2_3_assess_partner_entity.ipynb`](labs/D2_3_assess_partner_entity.ipynb) |
-| 2.4 | Day 2 · Session 4 | Licences and provenance | [`D2_4_check_licences_two.ipynb`](labs/D2_4_check_licences_two.ipynb) |
-| 3.1 | Day 3 · Session 1 | Three checks | [`D3_1_write_three_checks.ipynb`](labs/D3_1_write_three_checks.ipynb) |
-| 3.2 | Day 3 · Session 2 | Forty enquiries | [`D3_2_run_forty_scripted.ipynb`](labs/D3_2_run_forty_scripted.ipynb) |
-| 3.3 | Day 3 · Session 3 | Tier and register | [`D3_3_place_assistant_risk.ipynb`](labs/D3_3_place_assistant_risk.ipynb) |
-| 3.4 | Day 3 · Session 4 | Notice and routing rule | [`D3_4_draft_notice_parents.ipynb`](labs/D3_4_draft_notice_parents.ipynb) |
+| 1.1 | Day 1 · Session 1 | Trace Wafi's personal data | [`D1_1_map_every_field.ipynb`](labs/D1_1_map_every_field.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_1_map_every_field.ipynb) |
+| 1.2 | Day 1 · Session 2 | Lawful basis and minimum fields | [`D1_2_set_lawful_basis.ipynb`](labs/D1_2_set_lawful_basis.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_2_set_lawful_basis.ipynb) |
+| 1.3 | Day 1 · Session 3 | Pseudonymise, then attack | [`D1_3_pseudonymise_guardian_student.ipynb`](labs/D1_3_pseudonymise_guardian_student.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_3_pseudonymise_guardian_student.ipynb) |
+| 1.4 | Day 1 · Session 4 | Retention and a seeded breach | [`D1_4_write_retention_rule.ipynb`](labs/D1_4_write_retention_rule.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_4_write_retention_rule.ipynb) |
+| 2.1 | Day 2 · Session 1 | Classify six data sets | [`D2_1_classify_six_data.ipynb`](labs/D2_1_classify_six_data.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_1_classify_six_data.ipynb) |
+| 2.2 | Day 2 · Session 2 | Hosted, local or neither | [`D2_2_decide_each_data.ipynb`](labs/D2_2_decide_each_data.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_2_decide_each_data.ipynb) |
+| 2.3 | Day 2 · Session 3 | A partner's data request | [`D2_3_assess_partner_entity.ipynb`](labs/D2_3_assess_partner_entity.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_3_assess_partner_entity.ipynb) |
+| 2.4 | Day 2 · Session 4 | Licences and provenance | [`D2_4_check_licences_two.ipynb`](labs/D2_4_check_licences_two.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_4_check_licences_two.ipynb) |
+| 3.1 | Day 3 · Session 1 | Three checks | [`D3_1_write_three_checks.ipynb`](labs/D3_1_write_three_checks.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_1_write_three_checks.ipynb) |
+| 3.2 | Day 3 · Session 2 | Forty enquiries | [`D3_2_run_forty_scripted.ipynb`](labs/D3_2_run_forty_scripted.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_2_run_forty_scripted.ipynb) |
+| 3.3 | Day 3 · Session 3 | Tier and register | [`D3_3_place_assistant_risk.ipynb`](labs/D3_3_place_assistant_risk.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_3_place_assistant_risk.ipynb) |
+| 3.4 | Day 3 · Session 4 | Notice and routing rule | [`D3_4_draft_notice_parents.ipynb`](labs/D3_4_draft_notice_parents.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_4_draft_notice_parents.ipynb) |
 <!-- /academy:labs -->
 
 ## Capstone
