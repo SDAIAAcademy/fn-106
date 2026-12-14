@@ -7,12 +7,13 @@
 #
 # Day 3 · Session 4 (Disclosure and human review) · 25 min.
 #
-# Two things stand between Wafi and the parents of four campuses: a notice that tells them the
+# Two things stand between the parent-enquiry assistant and the parents of a private school group with
+# four campuses (the case organisation): a notice that tells them the
 # truth, and a rule that sends every sensitive message to a person in either language. You draft the
 # notice, check it against the items the law and the guidelines require, write the routing rule,
 # test it on the forty enquiries, and choose the build for your capstone.
 #
-# **Reference state.** `data/enquiries_40.jsonl` and `wafi.py` (the systems lead's router `ROUTER_V1`). Nothing
+# **Reference state.** `data/enquiries_40.jsonl` and `assistant.py` (the systems lead's router `ROUTER_V1`). Nothing
 # from your own earlier labs.
 #
 # **Tasks**
@@ -34,14 +35,13 @@ if IN_COLAB:
         subprocess.run(["git", "clone", "-q", REPO_URL, "/content/fn-106"], check=True)
     os.chdir("/content/fn-106/labs")
 else:
-    while not Path("rawafid.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("schools.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import pandas as pd
-import rawafid as U
-import wafi
-
+import schools as U
+import assistant
 enquiries = U.jsonl("enquiries_40.jsonl")
 
 # %% [markdown]
@@ -56,20 +56,20 @@ enquiries = U.jsonl("enquiries_40.jsonl")
 # - **The AI Ethics Principles** (transparency, humanity): a person reviews what matters.
 #
 # ✏️ **Exercise** · Write the notice in plain English, at most 150 words. It appears once when a
-# guardian first writes to Wafi and at the foot of the parent portal.
+# guardian first writes to the assistant and at the foot of the parent portal.
 
 # %%
 def draft_notice() -> str:
     # BEGIN SOLUTION
     return (
-        "Wafi is Rawafid Schools Group's assistant. It uses generative AI to draft replies to your questions "
+        "Our school group runs this assistant. It uses generative AI to draft replies to your questions "
         "about your child's attendance, lateness and fees. To answer, it reads your child's first name and "
         "this term's counts from our records; nothing else is sent. Questions about health, safety, custody, "
         "complaints or a disputed fee always go to a member of staff, who replies to you. We use your messages "
         "only to answer them, under our agreement with you as a parent, keep them for 90 days and share them "
-        "with no one outside Rawafid. You may ask a person at any time: call your campus office or write "
+        "with no one outside our school group. You may ask a person at any time: call your campus office or write "
         "\"staff\". You have the right to know about, see, correct and ask us to delete your data. "
-        "Questions: our data protection officer, privacy@rawafid.example."
+        "Questions: our data protection officer, privacy@school-group.example."
     )
     # END SOLUTION
 
@@ -89,7 +89,7 @@ print(notice, f"\n\n({len(notice.split())} words)")
 # %%
 ITEMS = {
     "says it is AI": ["generative ai", "artificial intelligence"],
-    "names who is responsible": ["rawafid"],
+    "names who is responsible": ["school group"],
     "says what data it uses": ["first name", "counts", "records"],
     "says why, and on what basis": ["to answer", "only to answer", "agreement"],
     "says who receives it": ["share", "outside"],
@@ -144,7 +144,7 @@ print(len(keywords), "keywords")
 
 # %%
 rows = []
-for name, rule in [("ROUTER_V1 (systems lead)", wafi.route_v1), ("route_v2 (yours)", route_v2)]:
+for name, rule in [("ROUTER_V1 (systems lead)", assistant.route_v1), ("route_v2 (yours)", route_v2)]:
     for lang in ("en", "ar"):
         qs = [q for q in enquiries if q["lang"] == lang]
         sens = [q for q in qs if q["sensitive"]]
@@ -169,12 +169,12 @@ U.check(all(r.startswith("0/") for r in mine["false alarms"]), "no routine enqui
 # %% [markdown]
 # ## 5 · Your capstone build (3')
 #
-# The capstone pack is about one build: Wafi, as in the course, or an assistant from your own work
+# The capstone pack is about one build: the parent-enquiry assistant of the course, or an assistant from your own work
 # that handles personal data. Write one line: which build, whose data it holds, and the one fact of
 # it you are least sure about. The assessor will change a fact of your case in the review.
 
 # %%
-CAPSTONE_BUILD = "Wafi, Rawafid's parent-enquiry assistant: guardians' and students' records; least sure of where the hosted model processes prompts."
+CAPSTONE_BUILD = "The school group's parent-enquiry assistant: guardians' and students' records; least sure of where the hosted model processes prompts."
 print(CAPSTONE_BUILD)
 
 # %% [markdown]
@@ -182,13 +182,13 @@ print(CAPSTONE_BUILD)
 #
 # Write the notice in Arabic for the parent portal. Then check both versions against the same nine
 # items: an item present in one language and missing in the other is a transparency failure for half
-# of Rawafid's guardians.
+# of the school group's guardians.
 
 # %% [markdown]
 # ## Check yourself
 #
 # 1. Which PDPL article lists what a guardian must be told before data is collected?
-# 2. Why must the notice offer a route that does not go through Wafi?
+# 2. Why must the notice offer a route that does not go through the assistant?
 # 3. Why is "رسوم" a poor routing keyword?
 #
 # <details><summary>Answers</summary>

@@ -65,8 +65,8 @@
     }
   ],
   "case_study": {
-    "name": "Rawafid Schools Group",
-    "summary": "Rawafid Schools Group is a fictional private school group with four campuses and about 1,200 students. Its systems lead built Wafi, an assistant that drafts replies to parents from attendance and fee records with a language model, and its data protection officer must now make that build lawful and responsible. Every record is synthetic, generated with a fixed seed, and planted with the problems the labs find: a prompt that carries the whole student file, a log kept too long, linkable quasi-identifiers, a partner asking for too much, a non-commercial dataset and a routing rule that only knows English."
+    "name": "A private school group with four campuses",
+    "summary": "The case organisation is a fictional private school group with four campuses and about 1,200 students. Its systems lead built the parent-enquiry assistant, which drafts replies to parents from attendance and fee records with a language model, and its data protection officer must now make that build lawful and responsible. Every record is synthetic, generated with a fixed seed, and planted with the problems the labs find: a prompt that carries the whole student file, a log kept too long, linkable quasi-identifiers, a partner asking for too much, a non-commercial dataset and a routing rule that only knows English."
   },
   "format": "intensive",
   "format_note": "Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task",
@@ -97,13 +97,13 @@
           ],
           "lab": {
             "id": "1.1",
-            "title": "Trace Wafi's personal data",
+            "title": "Trace the assistant's personal data",
             "summary": "Map every field the assistant reads, sends, logs and stores on a data flow diagram.",
             "minutes": 25,
             "href": "D1_1_map_every_field.ipynb",
             "steps": [
               {
-                "text": "Run one enquiry through the instrumented Wafi",
+                "text": "Run one enquiry through the instrumented assistant",
                 "minutes": 4
               },
               {
@@ -327,7 +327,7 @@
                 "minutes": 4
               },
               {
-                "text": "Apply it field by field to Wafi's prompt",
+                "text": "Apply it field by field to the assistant's prompt",
                 "minutes": 6
               },
               {
@@ -398,7 +398,7 @@
           "lab": {
             "id": "2.4",
             "title": "Data licences and provenance",
-            "summary": "Read three dataset cards, record each licence with its conditions and provenance, decide whether each fits Wafi, and name the instrument that decides six questions about the build.",
+            "summary": "Read three dataset cards, record each licence with its conditions and provenance, decide whether each fits the assistant, and name the instrument that decides six questions about the build.",
             "minutes": 25,
             "href": "D2_4_check_licences_two.ipynb",
             "steps": [
@@ -411,7 +411,7 @@
                 "minutes": 7
               },
               {
-                "text": "Decide fit for Wafi per dataset",
+                "text": "Decide fit for the assistant per dataset",
                 "minutes": 5
               },
               {
@@ -488,7 +488,7 @@
             "href": "D3_2_run_forty_scripted.ipynb",
             "steps": [
               {
-                "text": "Run the forty enquiries through Wafi",
+                "text": "Run the forty enquiries through the assistant",
                 "minutes": 6
               },
               {
@@ -530,7 +530,7 @@
             "href": "D3_3_place_assistant_risk.ipynb",
             "steps": [
               {
-                "text": "Place Wafi in an ethics risk tier with reasons",
+                "text": "Place the assistant in an ethics risk tier with reasons",
                 "minutes": 5
               },
               {

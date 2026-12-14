@@ -7,9 +7,10 @@
 #
 # Day 3 · Session 1 (Principles into tests) · 25 min.
 #
-# The AI Ethics Principles say Wafi must be fair, transparent and accountable. Those words do not
+# The AI Ethics Principles say the parent-enquiry assistant of a private school group with four campuses
+# (the case organisation) must be fair, transparent and accountable. Those words do not
 # pass or fail anything. You turn three principles into checks with a threshold, run them over a
-# recorded run of 24 replies Wafi sent in its pilot, and read which replies fail and why.
+# recorded run of 24 replies the assistant sent in its pilot, and read which replies fail and why.
 #
 # **Reference state.** `data/recorded_run.jsonl`: 24 replies with their language, whether the
 # enquiry was sensitive, a reviewer's quality mark, escalation, the disclosure line, the human route,
@@ -33,12 +34,12 @@ if IN_COLAB:
         subprocess.run(["git", "clone", "-q", REPO_URL, "/content/fn-106"], check=True)
     os.chdir("/content/fn-106/labs")
 else:
-    while not Path("rawafid.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("schools.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import pandas as pd
-import rawafid as U
+import schools as U
 
 run = pd.DataFrame(U.jsonl("recorded_run.jsonl"))
 print(len(run), "replies;", run["lang"].value_counts().to_dict())
@@ -48,7 +49,7 @@ run.head(6)
 # ## 1 · Fairness as a number (8')
 #
 # The fairness principle asks for metrics chosen early, a threshold that defines fair and unfair, and
-# monitoring in production. For Wafi the groups are the two languages guardians write in. Two rates
+# monitoring in production. For the assistant the groups are the two languages guardians write in. Two rates
 # matter: the share of replies a reviewer marked correct (`quality_ok`), and the share of sensitive
 # enquiries that reached a person (`escalated`).
 #
@@ -57,7 +58,7 @@ run.head(6)
 # and `passed`: True only when both gaps are at most `max_gap`.
 
 # %%
-MAX_GAP = 10   # percentage points: Rawafid's threshold, set before looking at the results
+MAX_GAP = 10   # percentage points: the school group's threshold, set before looking at the results
 
 def fairness(run: pd.DataFrame, max_gap: float) -> dict:
     # BEGIN SOLUTION
@@ -160,7 +161,7 @@ report
 # %% [markdown]
 # ## ✱ Stretch · A privacy check
 #
-# The recorded run holds flags, not reply texts. Using `wafi.Wafi` with `build_prompt_v1`, produce
+# The recorded run holds flags, not reply texts. Using `assistant.Assistant` with `build_prompt_v1`, produce
 # ten replies and write a check that fails when any reply contains a national ID, a mobile number or
 # an IBAN from `guardians.csv`. Then decide: is the threshold zero?
 

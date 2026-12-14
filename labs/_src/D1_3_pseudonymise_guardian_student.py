@@ -7,9 +7,10 @@
 #
 # Day 1 · Session 3 (Pseudonymisation and its limits) · 25 min.
 #
-# The systems lead wants to give a contractor the student records "with the names taken out" to tune Wafi. You
-# pseudonymise the records with a keyed hash, then play the attacker: Rawafid's own website
-# published sports-day results with names, campus, grade, gender and date of birth. You join the two
+# The systems lead wants to give a contractor the student records "with the names taken out" to tune the parent-enquiry assistant. You
+# pseudonymise the records with a keyed hash, then play the attacker: a private school group with four
+# campuses (the case organisation) published sports-day results on its own website, with names, campus,
+# grade, gender and date of birth. You join the two
 # on those quasi-identifiers and count how many children you can name, and what you learn about
 # them. Then you generalise and measure again.
 #
@@ -37,14 +38,14 @@ if IN_COLAB:
         subprocess.run(["git", "clone", "-q", REPO_URL, "/content/fn-106"], check=True)
     os.chdir("/content/fn-106/labs")
 else:
-    while not Path("rawafid.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("schools.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import hashlib
 import hmac
 import pandas as pd
-import rawafid as U
+import schools as U
 
 students = U.load("students.csv")
 page = U.load("public_sports_day.csv")
@@ -182,7 +183,7 @@ print((groups < 5).sum(), "of", len(groups), "groups have fewer than five childr
 #
 # ✏️ **Exercise** · Fill the record your capstone will reuse: the method, the attack, both rates, k,
 # and one sentence on what is still needed (for example, suppressing groups under five before any
-# release, and that the result is still personal data because Rawafid holds the key).
+# release, and that the result is still personal data because the school group holds the key).
 
 # %%
 def risk_record() -> dict:

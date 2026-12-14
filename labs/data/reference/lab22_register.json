@@ -13,7 +13,7 @@
   "sub_level": "B",
   "has_sensitive": false,
   "destination": "local",
-  "permitted": "A model served inside Rawafid, minimised fields only; no hosted service"
+  "permitted": "A model served inside the school group, minimised fields only; no hosted service"
  },
  {
   "name": "students",
@@ -37,7 +37,7 @@
   "sub_level": "B",
   "has_sensitive": false,
   "destination": "local",
-  "permitted": "A model served inside Rawafid, minimised fields only; no hosted service"
+  "permitted": "A model served inside the school group, minimised fields only; no hosted service"
  },
  {
   "name": "attendance_summary",
@@ -45,6 +45,6 @@
   "sub_level": "B",
   "has_sensitive": false,
   "destination": "local",
-  "permitted": "A model served inside Rawafid, minimised fields only; no hosted service"
+  "permitted": "A model served inside the school group, minimised fields only; no hosted service"
  }
 ]

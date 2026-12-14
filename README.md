@@ -38,9 +38,9 @@ Participants make one small build lawful and responsible: a parent-enquiry assis
 
 ## Case study
 
-**Rawafid Schools Group** is a fictional private school group with four campuses (Riyadh North, Riyadh East, Jeddah, Dammam) and about 1,200 students. Its systems lead built **Wafi** (وافي), an assistant that drafts replies to parents from attendance and fee records with a language model; its data protection officer must now make the build lawful and responsible.
+The case organisation is a fictional private school group with four campuses (coded City C3 North, City C3 East, City C2 and City C1) and about 1,200 students. Its systems lead built the **parent-enquiry assistant** (مساعد الرد على استفسارات أولياء الأمور), which drafts replies to parents from attendance and fee records with a language model; its data protection officer must now make the build lawful and responsible.
 
-All records are synthetic, written by `labs/prepare_data.py` with a fixed seed: 860 guardians, 1,200 students, a term of attendance events, fees, Wafi's enquiry log, a public sports-day results page, a partner's data request, licence facts for two models and one dataset, forty scripted enquiries in Arabic and English and five candidate harms. Identification numbers, mobile numbers and bank account numbers have the right shape and belong to nobody. The data is planted with the problems the labs find.
+All records are synthetic, written by `labs/prepare_data.py` with a fixed seed: 860 guardians, 1,200 students, a term of attendance events, fees, the assistant's enquiry log, a public sports-day results page, a partner's data request, licence facts for two models and one dataset, forty scripted enquiries in Arabic and English and five candidate harms. Identification numbers, mobile numbers and bank account numbers have the right shape and belong to nobody. The data is planted with the problems the labs find.
 
 Roles: the group director of schools, the data protection officer, the head of parent relations, the fees manager and the systems lead.
 
@@ -48,7 +48,7 @@ Roles: the group director of schools, the data protection officer, the head of p
 
 Three teaching days of four sessions. Each session has about 20 minutes of ideas, a checkpoint, and a 25-minute lab notebook that starts from supplied files, so no lab depends on another. Guided pre-work (a reading guide to the core instruments, ending in an entry quiz: `labs/PREWORK.md`) comes before Day 1; a follow-up task applies the build pack to a second case after the course.
 
-Labs run on a laptop processor or in Google Colab. Wafi drafts its replies with a scripted stand-in model that needs no key; with a free OpenRouter key it uses a free hosted model instead. Only synthetic data is ever sent to a hosted model.
+Labs run on a laptop processor or in Google Colab. The assistant drafts its replies with a scripted stand-in model that needs no key; with a free OpenRouter key it uses a free hosted model instead. Only synthetic data is ever sent to a hosted model.
 
 **AI policy.** AI off for the supervised scenario check and for the first classification of each data set. An assistant may tutor you through the instruments, and every answer is checked against the official text. Anything goes for drafting the build pack, provided no real personal data enters any assistant.
 
@@ -67,7 +67,7 @@ Every lab is a notebook in `labs/`. Open it in Google Colab from the course page
 
 | | Session | Lab | File |
 |---|---|---|---|
-| 1.1 | Day 1 · Session 1 | Trace Wafi's personal data | [`D1_1_map_every_field.ipynb`](labs/D1_1_map_every_field.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_1_map_every_field.ipynb) |
+| 1.1 | Day 1 · Session 1 | Trace the assistant's personal data | [`D1_1_map_every_field.ipynb`](labs/D1_1_map_every_field.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_1_map_every_field.ipynb) |
 | 1.2 | Day 1 · Session 2 | Lawful basis and minimum fields | [`D1_2_set_lawful_basis.ipynb`](labs/D1_2_set_lawful_basis.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_2_set_lawful_basis.ipynb) |
 | 1.3 | Day 1 · Session 3 | Pseudonymise, then attack | [`D1_3_pseudonymise_guardian_student.ipynb`](labs/D1_3_pseudonymise_guardian_student.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_3_pseudonymise_guardian_student.ipynb) |
 | 1.4 | Day 1 · Session 4 | Retention and a seeded breach | [`D1_4_write_retention_rule.ipynb`](labs/D1_4_write_retention_rule.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_4_write_retention_rule.ipynb) |
@@ -155,7 +155,7 @@ Each line is a capability; the examples are interchangeable.
 
 ### National references
 
-All were opened on 2026-11-15 from SDAIA's regulations and policies page and its research library. The NDMO policies are written for government entities; Rawafid, a private group, adopts them in its own data policy, while the PDPL binds it by law.
+All were opened on 2026-11-15 from SDAIA's regulations and policies page and its research library. The NDMO policies are written for government entities; the school group, a private organisation, adopts them in its own data policy, while the PDPL binds it by law.
 
 
 - Personal Data Protection Law: https://sdaia.gov.sa/en/SDAIA/about/Documents/PersonalDataProtectionLaw.pdf, and its Implementing Regulation: https://sdaia.gov.sa/en/SDAIA/about/Documents/ImplementingRegulationPersonalDataProtectionLaw.pdf

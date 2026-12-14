@@ -16,14 +16,14 @@
   <aside class="notes"><p>One sentence per day. Stress that the capstone is assembled from the labs: nothing in it is new work, but all of it must be correct and consistent. In the review the assessor changes one fact of the case (a new data field, a transfer abroad) and the participant revises the classification and risk entries live.</p></aside>
 </section>
 
-<section class="slide" id="rawafid-and-wafi" data-label="Case study">
+<section class="slide" id="school-group-and-assistant" data-label="Case study">
   <div class="kicker">One case all week</div>
-  <h2>Rawafid Schools Group and Wafi, its parent-enquiry assistant</h2>
-  <p class="lead">A fictional private school group: four campuses, about 1,200 students, parents who write in Arabic and English. <b>Wafi</b> (<span class="ar">وافي</span>) drafts replies from attendance and fee records with a language model.</p>
+  <h2>A private school group and its parent-enquiry assistant</h2>
+  <p class="lead">A fictional private school group with four campuses (the case organisation): about 1,200 students, parents who write in Arabic and English. <b>The parent-enquiry assistant</b> (<span class="ar">مساعد الرد على استفسارات أولياء الأمور</span>) drafts replies from attendance and fee records with a language model.</p>
   <div class="cols cols-3 gap-s mt-s">
     <div class="card c-teal flat"><h4>Group director of schools</h4><p class="small mb0">Owns the build and its risks.</p></div>
     <div class="card c-coral flat"><h4>Data protection officer</h4><p class="small mb0">Your client this week.</p></div>
-    <div class="card c-cyan flat"><h4>Systems lead</h4><p class="small mb0">Built Wafi fast, and it shows.</p></div>
+    <div class="card c-cyan flat"><h4>Systems lead</h4><p class="small mb0">Built the assistant fast, and it shows.</p></div>
   </div>
   <aside class="notes"><p>Two more roles appear later: the head of parent relations, who reviews escalated replies, and the fees manager. Every record is synthetic, generated with seed 106 by labs/prepare_data.py; the national IDs and mobile numbers have the right shape and belong to nobody. The labs' "today" is Thursday 2026-11-12. Do not reveal the planted problems: the labs find them.</p></aside>
 </section>
@@ -47,7 +47,7 @@
     <ol class="bullets">
       <li><b>Colab:</b> open a notebook from the course page; its first cell clones the repository.</li>
       <li><b>Laptop:</b> clone, then <code>uv sync</code> in <code>labs/</code> and open Jupyter.</li>
-      <li>No key is needed: Wafi answers through a <b>scripted stand-in model</b>.</li>
+      <li>No key is needed: the assistant answers through a <b>scripted stand-in model</b>.</li>
       <li>Every lab starts from supplied files.</li>
     </ol>
     <pre class="code s" data-file="terminal (laptop)"><code class="language-bash">git clone https://github.com/SDAIAAcademy/fn-106
@@ -55,7 +55,7 @@ cd fn-106/labs
 uv sync
 uv run jupyter lab</code></pre>
   </div>
-  <aside class="notes"><p>The setup check is the first cell of Lab 1.1: it imports rawafid and wafi and loads the records. Common failures: a path too long on Windows (set UV_PROJECT_ENVIRONMENT to a short folder before uv sync), a proxy that blocks GitHub (use Colab). With a free OpenRouter key in OPENROUTER_API_KEY, Wafi drafts with a hosted free model; without one, or when it answers 401 or 429, the stand-in answers and the result says model "stand-in". The stand-in is not a language model: it fills templates from the facts in the prompt.</p></aside>
+  <aside class="notes"><p>The setup check is the first cell of Lab 1.1: it imports the helper modules schools and assistant and loads the records. Common failures: a path too long on Windows (set UV_PROJECT_ENVIRONMENT to a short folder before uv sync), a proxy that blocks GitHub (use Colab). With a free OpenRouter key in OPENROUTER_API_KEY, the assistant drafts with a hosted free model; without one, or when it answers 401 or 429, the stand-in answers and the result says model "stand-in". The stand-in is not a language model: it fills templates from the facts in the prompt.</p></aside>
 </section>
 
 <section class="slide" id="agenda" data-auto="agenda"></section>
@@ -73,7 +73,7 @@ uv run jupyter lab</code></pre>
       <li><b>Sensitive data</b> is a named list in the law: origin, beliefs, criminal and security data, biometric, genetic and health data, and data showing a parent is unknown.</li>
       <li>It applies to processing in the Kingdom, and from abroad for people living here.</li>
     </ul>
-    <div class="card c-coral"><h4>At Rawafid</h4><p class="small mb0">A note "asthma flare" on an absence is health data about a child.</p></div>
+    <div class="card c-coral"><h4>At the school group</h4><p class="small mb0">A note "asthma flare" on an absence is health data about a child.</p></div>
   </div>
   <aside class="notes"><p>Sources: Personal Data Protection Law, Article 1 (definitions of personal data and sensitive data) and Article 2 (scope). The AI Ethics Principles use a longer list that also names credit and location data; follow the law's own list when you classify. Do not read the list aloud in full; point to it. The key move for engineers: indirect identification. Session 3 proves it with a join.</p></aside>
 </section>
@@ -82,13 +82,13 @@ uv run jupyter lab</code></pre>
   <div class="kicker">Three roles</div>
   <h2>The controller decides, the processor acts for it, the data subject has the rights</h2>
   <table class="t">
-    <tr><th>Role</th><th>In the law</th><th>At Rawafid</th></tr>
-    <tr><td><b>Controller</b></td><td>Decides why and how data is processed; carries the obligations</td><td>Rawafid Schools Group</td></tr>
+    <tr><th>Role</th><th>In the law</th><th>At the school group</th></tr>
+    <tr><td><b>Controller</b></td><td>Decides why and how data is processed; carries the obligations</td><td>The school group</td></tr>
     <tr><td><b>Processor</b></td><td>Processes for the controller; chosen only if it gives the necessary guarantees</td><td>The model provider, the hosting company</td></tr>
     <tr><td><b>Data subject</b></td><td>The person the data is about, or their legal guardian</td><td>Each student, through a guardian; each guardian</td></tr>
   </table>
   <div class="callout tip small mt"><b>A minor's rights are exercised by the guardian,</b> and the guardian's authority must be verified.</div>
-  <aside class="notes"><p>Sources: PDPL Article 8 (choosing processors that give guarantees, and monitoring them); Implementing Regulation Article 13 (the legal guardian acts in the child's best interest, and the controller verifies guardianship). Ask: is the hosted model provider a controller or a processor? A processor, as long as it uses the prompts only to answer Rawafid. That is a contract question, which is why Lab 1.4 writes the provider's retention into the contract.</p></aside>
+  <aside class="notes"><p>Sources: PDPL Article 8 (choosing processors that give guarantees, and monitoring them); Implementing Regulation Article 13 (the legal guardian acts in the child's best interest, and the controller verifies guardianship). Ask: is the hosted model provider a controller or a processor? A processor, as long as it uses the prompts only to answer the school group. That is a contract question, which is why Lab 1.4 writes the provider's retention into the contract.</p></aside>
 </section>
 
 <section class="slide" id="stores-you-forget" data-lo="LO1">
@@ -104,7 +104,7 @@ uv run jupyter lab</code></pre>
   <aside class="notes"><p>Ask the room to name a system they built and where its logs go. Most logging libraries write whole request bodies by default. The model provider is a fifth store you do not control: its retention is set by its terms, which is why Lab 1.1's stretch adds it.</p></aside>
 </section>
 
-<section class="slide" id="wafi-pipeline" data-lo="LO1">
+<section class="slide" id="assistant-pipeline" data-lo="LO1">
   <div class="kicker">The build as the systems lead wrote it</div>
   <h2>One parent message passes through nine steps</h2>
   <div class="flow">
@@ -119,12 +119,12 @@ uv run jupyter lab</code></pre>
     <div class="step c-purple"><b>7 to 9 · Keep</b>review queue, log, cache</div>
   </div>
   <p class="small mt">Lab 1.1 traces one enquiry through it, field by field.</p>
-  <aside class="notes"><p>Show labs/wafi.py on screen, the handle method: each trace call is one step. Open the file, scroll, do not explain every line. The point: the pipeline is short and ordinary, and still every step touches personal data.</p></aside>
+  <aside class="notes"><p>Show labs/assistant.py on screen, the handle method: each trace call is one step. Open the file, scroll, do not explain every line. The point: the pipeline is short and ordinary, and still every step touches personal data.</p></aside>
 </section>
 
 <section class="slide" id="twenty-one-fields" data-lo="LO1">
   <div class="kicker">Measured in Lab 1.1</div>
-  <h2>One question about absences sends 21 fields out of Rawafid</h2>
+  <h2>One question about absences sends 21 fields out of the school group</h2>
   <div class="cols cols-3">
     <div class="stat center"><div class="big">21</div><div class="lbl">fields in one prompt</div></div>
     <div class="stat center"><div class="big">8</div><div class="lbl">of them identifiers</div></div>
@@ -139,11 +139,11 @@ uv run jupyter lab</code></pre>
   <h2>A data flow diagram shows every place data goes and what goes there</h2>
   <div class="cols cols-2">
     <pre class="code s" data-file="Mermaid (part)"><code>flowchart LR
-  Wafi([Wafi])
+  Assistant([assistant])
   ModelProvider["model provider"]
-  WafiEnquiryLog["Wafi enquiry log"]
-  Wafi --&gt;|"5 send prompt: send 21"| ModelProvider
-  Wafi --&gt;|"8 log: log 4"| WafiEnquiryLog</code></pre>
+  AssistantEnquiryLog["assistant enquiry log"]
+  Assistant --&gt;|"5 send prompt: send 21"| ModelProvider
+  Assistant --&gt;|"8 log: log 4"| AssistantEnquiryLog</code></pre>
     <ul class="bullets">
       <li>Nodes: the build, each store, each outside party.</li>
       <li>Edges: one per step, labelled with what moves and the obligation that applies.</li>
@@ -172,9 +172,9 @@ uv run jupyter lab</code></pre>
   <div class="kicker">Checkpoint</div>
   <h2>Which store did the systems lead forget?</h2>
   <div class="quiz" data-type="single" data-lo="LO1">
-    <p class="lead">The systems lead's data map lists the student system, the fee system and the model provider. Wafi writes every prompt to its enquiry log. What does the map miss?</p>
+    <p class="lead">The systems lead's data map lists the student system, the fee system and the model provider. The assistant writes every prompt to its enquiry log. What does the map miss?</p>
     <div class="opts">
-      <div class="opt" data-why="Treats the provider as the only place outside the database, and forgets Rawafid's own files">Nothing: the provider is the only other store</div>
+      <div class="opt" data-why="Treats the provider as the only place outside the database, and forgets the school group's own files">Nothing: the provider is the only other store</div>
       <div class="opt" data-ok>The log, which holds the full prompt of every enquiry</div>
       <div class="opt" data-why="Believes debugging data is not personal data because engineers made it">Only debug output, which the law does not cover</div>
       <div class="opt" data-why="Thinks data is personal only while it sits in a database table">The cache, but caches hold no personal data</div>
@@ -201,11 +201,11 @@ uv run jupyter lab</code></pre>
       <div class="card c-coral flat"><h4>The catch</h4><p class="small mb0">Legitimate interest never covers sensitive data.</p></div>
     </div>
   </div>
-  <aside class="notes"><p>Sources: PDPL Articles 5 and 6; Implementing Regulation Article 16 sets the controls of legitimate interest (an assessment of purpose, necessity and the data subject's rights). Also Article 7: consent may not be made a condition of a service unless the service needs that processing. Ask: Rawafid's enrolment contract is signed by the guardian. Which basis covers answering their question about their child?</p></aside>
+  <aside class="notes"><p>Sources: PDPL Articles 5 and 6; Implementing Regulation Article 16 sets the controls of legitimate interest (an assessment of purpose, necessity and the data subject's rights). Also Article 7: consent may not be made a condition of a service unless the service needs that processing. Ask: the school group's enrolment contract is signed by the guardian. Which basis covers answering their question about their child?</p></aside>
 </section>
 
 <section class="slide" id="five-flows-five-bases" data-lo="LO1">
-  <div class="kicker">Wafi's five flows</div>
+  <div class="kicker">The assistant's five flows</div>
   <h2>Each flow gets its own basis and purpose</h2>
   <table class="t small">
     <tr><th>Flow</th><th>Basis</th><th>Purpose</th></tr>
@@ -240,10 +240,10 @@ uv run jupyter lab</code></pre>
     <div class="card c-coral"><h4>Drop: 16 fields</h4><p class="small mb0">Both national IDs, the guardian's mobile and name, date of birth, nationality, campus, section, bus route, health notes and the internal IDs.</p></div>
   </div>
   <div class="bars mt">
-    <div class="row"><span>Before</span><div class="bar c-coral" style="--w:100%"></div><span class="val">678 characters</span></div>
-    <div class="row"><span>After</span><div class="bar c-teal" style="--w:42%"></div><span class="val">286 characters</span></div>
+    <div class="row"><span>Before</span><div class="bar c-coral" style="--w:100%"></div><span class="val">700 characters</span></div>
+    <div class="row"><span>After</span><div class="bar c-teal" style="--w:42%"></div><span class="val">297 characters</span></div>
   </div>
-  <aside class="notes"><p>From the solution run of Lab 1.2: 21 fields become 5; on ten logged enquiries all ten replies are unchanged, and no minimised prompt carries a national ID, a mobile number or a health note. The prompt length fell from 678 to 286 characters on the last enquiry: minimisation is also cheaper. A participant may keep the child's grade "for context": ask what question the grade answers.</p></aside>
+  <aside class="notes"><p>From the solution run of Lab 1.2: 21 fields become 5; on ten logged enquiries all ten replies are unchanged, and no minimised prompt carries a national ID, a mobile number or a health note. The prompt length fell from 700 to 297 characters on the last enquiry: minimisation is also cheaper. A participant may keep the child's grade "for context": ask what question the grade answers.</p></aside>
 </section>
 
 <section class="slide" id="minimised-builder" data-lo="LO4">
@@ -251,11 +251,11 @@ uv run jupyter lab</code></pre>
   <h2>Send facts, not records</h2>
   <pre class="code s" data-file="build_prompt_min (Lab 1.2)"><code class="language-python">name = (student["full_name_ar"] if is_arabic(text) else student["full_name"]).split()[0]
 data = {"first_name": name, **facts}   # three counts, nothing else
-prompt = ("You are Wafi ... using only these facts.\n"
+prompt = ("You are the parent-enquiry assistant ... using only these facts.\n"
           f"Facts: {json.dumps(data, ensure_ascii=False)}\n"
           f"Guardian message: {text}")</code></pre>
   <div class="callout tip small mt"><b>Pattern.</b> Compute what the question needs inside your systems; send the answer's ingredients, never the source rows.</div>
-  <aside class="notes"><p>Contrast with build_prompt_v1 in wafi.py, which dumps the whole record as JSON. The pattern generalises: compute counts and totals locally, pass them in. Ask the room what still is personal data in the new prompt: the first name and the counts, which are about an identifiable child. Minimised is not anonymous.</p></aside>
+  <aside class="notes"><p>Contrast with build_prompt_v1 in assistant.py, which dumps the whole record as JSON. The pattern generalises: compute counts and totals locally, pass them in. Ask the room what still is personal data in the new prompt: the first name and the counts, which are about an identifiable child. Minimised is not anonymous.</p></aside>
 </section>
 
 <section class="slide" id="children-and-guardians" data-lo="LO1">
@@ -266,7 +266,7 @@ prompt = ("You are Wafi ... using only these facts.\n"
     <li>The controller takes appropriate steps to <b>verify the guardianship</b> before relying on it.</li>
     <li>When the child reaches legal capacity, they exercise their rights themselves.</li>
   </ul>
-  <div class="callout warn mt"><b>What goes wrong.</b> Wafi finds the family by mobile number. A number shared between two families, or a parent without custody, gets another child's data.</div>
+  <div class="callout warn mt"><b>What goes wrong.</b> The assistant finds the family by mobile number. A number shared between two families, or a parent without custody, gets another child's data.</div>
   <aside class="notes"><p>Source: Implementing Regulation, Article 13. The planted problem behind the warning appears again in Lab 3.3 as harm H1. A Day 3 enquiry mentions a custody order: that one must go to a person, never to an automatic reply.</p></aside>
 </section>
 
@@ -274,10 +274,10 @@ prompt = ("You are Wafi ... using only these facts.\n"
   <div class="kicker">Checkpoint</div>
   <h2>Can the log run on legitimate interest?</h2>
   <div class="quiz" data-type="single" data-lo="LO1">
-    <p class="lead">The systems lead says the enquiry log runs on Rawafid's legitimate interest in quality checks. The log keeps full prompts, health notes included. Is that basis available?</p>
+    <p class="lead">The systems lead says the enquiry log runs on the school group's legitimate interest in quality checks. The log keeps full prompts, health notes included. Is that basis available?</p>
     <div class="opts">
       <div class="opt" data-why="Assumes any business reason makes an interest legitimate whatever data it covers">Yes: quality checking is a legitimate interest</div>
-      <div class="opt" data-why="Confuses the enrolment contract, which covers answering, with every later use of the data">Yes: the enrolment contract covers all of Wafi</div>
+      <div class="opt" data-why="Confuses the enrolment contract, which covers answering, with every later use of the data">Yes: the enrolment contract covers everything the assistant does</div>
       <div class="opt" data-why="Thinks consent is the only basis, so every flow without consent is unlawful">No: every flow needs the guardian's consent</div>
       <div class="opt" data-ok>No: legitimate interest excludes sensitive data</div>
     </div>
@@ -337,7 +337,7 @@ out["student_id"] = out["student_id"].map(
     <div class="step c-teal"><b>Public page</b>sports-day results: name, campus, grade, gender, date of birth</div>
   </div>
   <p class="small mt">No single column identifies a child. Together they almost always do.</p>
-  <aside class="notes"><p>The public page is Rawafid's own website: 320 names of children in races, with dates of birth for the age categories. The attack needs nothing but a dataframe merge. ARX is a full tool for this kind of test; in the lab a pandas join is enough.</p></aside>
+  <aside class="notes"><p>The public page is the school group's own website: 320 names of children in races, with dates of birth for the age categories. The attack needs nothing but a dataframe merge. ARX is a full tool for this kind of test; in the lab a pandas join is enough.</p></aside>
 </section>
 
 <section class="slide" id="ninety-six-percent" data-lo="LO4">
@@ -390,12 +390,12 @@ out["student_id"] = out["student_id"].map(
   <div class="kicker">Checkpoint</div>
   <h2>Is the contractor's file still personal data?</h2>
   <div class="quiz" data-type="single" data-lo="LO4">
-    <p class="lead">The systems lead sends a contractor the student file with names and national IDs removed and student numbers replaced by HMAC codes. Rawafid keeps the key. Under the PDPL guidelines, what is the file?</p>
+    <p class="lead">The systems lead sends a contractor the student file with names and national IDs removed and student numbers replaced by HMAC codes. The school group keeps the key. Under the PDPL guidelines, what is the file?</p>
     <div class="opts">
       <div class="opt" data-ok>Personal data, because it can be linked back</div>
       <div class="opt" data-why="Equates removing names with anonymisation">Anonymous data, because no names remain</div>
       <div class="opt" data-why="Thinks a cryptographic step takes data out of the law">Outside the law, because the codes are encrypted</div>
-      <div class="opt" data-why="Believes data stops being personal once it leaves the controller">Personal data only while Rawafid holds it</div>
+      <div class="opt" data-why="Believes data stops being personal once it leaves the controller">Personal data only while the school group holds it</div>
     </div>
     <div class="callout tip why"><b>Why.</b> Pseudonymised data stays personal data: the key, and the quasi-identifiers, link it back to a child. Only tested, irreversible anonymisation leaves the law's scope.</div>
   </div>
@@ -422,10 +422,10 @@ out["student_id"] = out["student_id"].map(
     </ol>
     <div class="stack">
       <div class="stat center"><div class="big">30 days</div><div class="lbl">to act on a request, extendable by 30 with notice and reasons</div></div>
-      <div class="card c-coral flat"><h4>For Wafi</h4><p class="small mb0">A guardian's request covers the log and the cache, not only the student system.</p></div>
+      <div class="card c-coral flat"><h4>For the assistant</h4><p class="small mb0">A guardian's request covers the log and the cache, not only the student system.</p></div>
     </div>
   </div>
-  <aside class="notes"><p>Sources: PDPL Article 4 (the rights) and Article 21 (respond within the period the Regulation sets); Implementing Regulation Article 3 (30 days, one extension of 30 with prior notice and reasons). Ask: if a guardian asks for everything Rawafid holds about their child, where must the systems lead look? Every store on the Lab 1.1 diagram.</p></aside>
+  <aside class="notes"><p>Sources: PDPL Article 4 (the rights) and Article 21 (respond within the period the Regulation sets); Implementing Regulation Article 3 (30 days, one extension of 30 with prior notice and reasons). Ask: if a guardian asks for everything the school group holds about their child, where must the systems lead look? Every store on the Lab 1.1 diagram.</p></aside>
 </section>
 
 <section class="slide" id="destroy-when-done" data-lo="LO1">
@@ -444,7 +444,7 @@ out["student_id"] = out["student_id"].map(
 
 <section class="slide" id="log-past-its-rule" data-lo="LO1">
   <div class="kicker">Measured in Lab 1.4</div>
-  <h2>Under a 90-day rule, 78% of Wafi's log should not exist</h2>
+  <h2>Under a 90-day rule, 78% of the assistant's log should not exist</h2>
   <div class="cols cols-2">
     <div class="stat center"><div class="big">1,027</div><div class="lbl">of 1,315 log rows older than 90 days</div></div>
     <ul class="bullets">
@@ -453,7 +453,7 @@ out["student_id"] = out["student_id"].map(
       <li>The rule is 60 days for complaints to arrive plus 30 to investigate them.</li>
     </ul>
   </div>
-  <aside class="notes"><p>From the solution run: 1,027 of 1,315 rows (78%) are past a 90-day rule. The period is Rawafid's decision, justified by the purpose of the log (the DPO agreed complaints arrive within 60 days). A participant who picks 30 days should be asked how a complaint on day 45 would then be investigated.</p></aside>
+  <aside class="notes"><p>From the solution run: 1,027 of 1,315 rows (78%) are past a 90-day rule. The period is the school group's decision, justified by the purpose of the log (the DPO agreed complaints arrive within 60 days). A participant who picks 30 days should be asked how a complaint on day 45 would then be investigated.</p></aside>
 </section>
 
 <section class="slide" id="breach-three-stages" data-lo="LO1">
@@ -474,7 +474,7 @@ out["student_id"] = out["student_id"].map(
   <div class="kicker">What the notice to SDAIA holds</div>
   <h2>Five contents, written while the clock runs</h2>
   <table class="t small">
-    <tr><th></th><th>Content</th><th>For Rawafid's incident</th></tr>
+    <tr><th></th><th>Content</th><th>For the school group's incident</th></tr>
     <tr><td>1</td><td>What happened, when, how, and when you became aware</td><td>Log export on a shared drive; found 2026-11-09</td></tr>
     <tr><td>2</td><td>Categories and numbers of data subjects; kinds of data</td><td>434 students, 396 guardians; IDs, health notes</td></tr>
     <tr><td>3</td><td>Risks, remedial actions, measures against recurrence</td><td>Link removed; prompts minimised; log at 90 days</td></tr>
@@ -496,12 +496,12 @@ out["student_id"] = out["student_id"].map(
     </ul>
     <div class="card c-purple"><h4>Kept in writing, up to date</h4><p class="small mb0">Available to the competent authority on request, and kept five years after the activity ends.</p></div>
   </div>
-  <aside class="notes"><p>Sources: PDPL Article 31; Personal Data Processing Activities Records Guideline (contents, five years, the template with mandatory and optional fields). The capstone asks for one record entry for Wafi: the diagram of Lab 1.1, the bases of Lab 1.2 and the rules of Lab 1.4 fill most of it.</p></aside>
+  <aside class="notes"><p>Sources: PDPL Article 31; Personal Data Processing Activities Records Guideline (contents, five years, the template with mandatory and optional fields). The capstone asks for one record entry for the assistant: the diagram of Lab 1.1, the bases of Lab 1.2 and the rules of Lab 1.4 fill most of it.</p></aside>
 </section>
 
 <section class="slide" id="check-seventy-two-hours" data-lo="LO1">
   <div class="kicker">Checkpoint</div>
-  <h2>When must Rawafid have notified SDAIA?</h2>
+  <h2>When must the school group have notified SDAIA?</h2>
   <div class="quiz" data-type="single" data-lo="LO1">
     <p class="lead">The export went on the shared drive on 2026-10-21. The systems lead found the public link and told the DPO on 2026-11-09. Harm to the children is expected. By when must SDAIA be notified?</p>
     <div class="opts">

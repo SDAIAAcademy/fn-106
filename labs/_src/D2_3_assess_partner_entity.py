@@ -7,9 +7,10 @@
 #
 # Day 2 · Session 3 (Sharing with another entity) · 25 min.
 #
-# A university research centre asks Rawafid for attendance data to study commute distance and
+# A university research centre asks a private school group with four campuses (the case organisation)
+# for attendance data to study commute distance and
 # absence. You read the request against the eight principles of the Data Sharing Policy (adopted
-# by Rawafid's own policy) and the PDPL's rules on disclosure and research, cut the request to what
+# by the school group's own policy) and the PDPL's rules on disclosure and research, cut the request to what
 # the purpose needs, draft the conditions, build the extract, and check it for small groups.
 #
 # **Reference state.** `data/partner_request.json`, `data/students.csv`, `data/guardians.csv`,
@@ -34,7 +35,7 @@ if IN_COLAB:
         subprocess.run(["git", "clone", "-q", REPO_URL, "/content/fn-106"], check=True)
     os.chdir("/content/fn-106/labs")
 else:
-    while not Path("rawafid.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("schools.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
@@ -42,7 +43,7 @@ import hashlib
 import hmac
 import json
 import pandas as pd
-import rawafid as U
+import schools as U
 
 request = U.json("partner_request.json")
 print(json.dumps(request, indent=1, ensure_ascii=False))
@@ -69,7 +70,7 @@ def assess(request: dict) -> dict[str, dict]:
     # BEGIN SOLUTION
     return {
         "sharing culture": {"status": "met", "reason": "Research on absence serves the public interest; sharing is the default when the conditions hold."},
-        "single source of truth": {"status": "met", "reason": "Rawafid is the source of its own attendance records."},
+        "single source of truth": {"status": "met", "reason": "The school group is the source of its own attendance records."},
         "legitimate purpose": {"status": "met with conditions", "reason": "The study is legitimate, but names, IDs, employer and health notes go beyond it; onward sharing would change the purpose."},
         "authorised access": {"status": "not met", "reason": "No named researchers; 'research partners when needed' is open-ended."},
         "transparency": {"status": "met with conditions", "reason": "Classification, storage, protection and destruction must be stated; today storage is abroad and retention indefinite."},
@@ -115,7 +116,7 @@ U.check({"full_name", "national_id", "health_notes", "guardian_employer"} <= set
 # %% [markdown]
 # ## 3 · The conditions (6')
 #
-# ✏️ **Exercise** · Write the conditions Rawafid sets before it shares, one per line. Cover: the
+# ✏️ **Exercise** · Write the conditions the school group sets before it shares, one per line. Cover: the
 # purpose and no other use, the fields and their form, the classification label (Restricted) on the
 # data, storage in the Kingdom or a lawful transfer, named authorised users, no onward sharing,
 # destruction at the end of the study with a confirmation, and a signed agreement.
@@ -127,11 +128,11 @@ def conditions() -> list[str]:
         "Used only for the stated study of commute distance and absence; any other use needs a new request.",
         "Pseudonymised extract: birth year, gender, grade band, campus, district, monthly absence counts for grades 1 to 9.",
         "Labelled Restricted, with the classification in the metadata, and protected as Restricted data.",
-        "Stored in the Kingdom; no transfer abroad unless the PDPL transfer conditions are met and Rawafid agrees in writing.",
+        "Stored in the Kingdom; no transfer abroad unless the PDPL transfer conditions are met and the school group agrees in writing.",
         "Accessed only by the named researchers listed in the agreement.",
         "No onward sharing with any party.",
         "Destroyed at the end of the study, within a set date, with a signed destruction confirmation.",
-        "Sent through a secure channel agreed with Rawafid, not by email.",
+        "Sent through a secure channel agreed with the school group, not by email.",
         "A data-sharing agreement signed before any data moves, naming each side's responsibilities.",
     ]
     # END SOLUTION
@@ -159,7 +160,7 @@ U.check(all(w in text for w in ("study", "restricted", "kingdom", "onward", "des
 students = U.load("students.csv")
 guardians = U.load("guardians.csv")
 attendance = U.load("attendance.csv")
-PROJECT_KEY = "al-mizan-study-2026-lab-key"
+PROJECT_KEY = "research-centre-study-2026-lab-key"
 MONTHS = ["2026-08", "2026-09", "2026-10", "2026-11"]
 
 def band(g):
@@ -206,7 +207,7 @@ print(f"without the district: {(coarse < 5).sum()} of {len(coarse)} groups under
 # %% [markdown]
 # **Look at** the trade-off: the district is the study's whole point (commute distance), yet it
 # makes the small groups. One answer is to share the district, and suppress or merge groups under
-# five before the file leaves; another is to compute commute bands inside Rawafid and share those.
+# five before the file leaves; another is to compute commute bands inside the school group and share those.
 # Write your choice into the conditions.
 
 # %% [markdown]
@@ -219,14 +220,14 @@ print(f"without the district: {(coarse < 5).sum()} of {len(coarse)} groups under
 # ## Check yourself
 #
 # 1. Which principle does "kept indefinitely for future studies" break?
-# 2. Under which PDPL article may Rawafid share for research without the guardians' consent, and on what condition?
+# 2. Under which PDPL article may the school group share for research without the guardians' consent, and on what condition?
 # 3. Why a project-specific key for the pseudonyms?
 #
 # <details><summary>Answers</summary>
 #
 # 1. Transparency about destruction, and the legitimate purpose: data is used only for the stated purpose.
 # 2. Article 27: when the data does not specifically identify the child, or identity evidence is destroyed before disclosure and the data is not sensitive.
-# 3. So the centre's codes cannot be joined with any other file Rawafid shares, and the key never leaves Rawafid.
+# 3. So the centre's codes cannot be joined with any other file the school group shares, and the key never leaves the school group.
 # </details>
 #
 # **Carry forward.** The assessment and conditions are the "sharing" part of the capstone's classification and sharing criterion.

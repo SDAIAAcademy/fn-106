@@ -7,19 +7,19 @@
 #
 # Day 2 · Session 2 (What may reach an external model) · 25 min.
 #
-# A classification level is only useful when it decides something. Here it decides where data may
-# go: to a **hosted** model service, to a model **served locally** on Rawafid's own machines in the
+# A classification level is only useful when it decides something. Here it decides where the data of a
+# private school group with four campuses (the case organisation) may go: to a **hosted** model service, to a model **served locally** on the school group's own machines in the
 # Kingdom, or **neither**. You write the rule as a function, apply it to the six data sets and to
-# each field of Wafi's minimised prompt, and check whether the hosted endpoint makes the prompt a
+# each field of the parent-enquiry assistant's minimised prompt, and check whether the hosted endpoint makes the prompt a
 # transfer outside the Kingdom.
 #
 # **Reference state.** The reference classification register of Lab 2.1
-# (`data/reference/lab21_register.json`) and `wafi.py`. You do not need your own Lab 2.1 result.
+# (`data/reference/lab21_register.json`) and `assistant.py`. You do not need your own Lab 2.1 result.
 #
 # **Tasks**
 # - [ ] 1 · Write the destination rule as a function (7')
 # - [ ] 2 · Apply it to the six data sets (4')
-# - [ ] 3 · Apply it field by field to Wafi's prompt (6')
+# - [ ] 3 · Apply it field by field to the assistant's prompt (6')
 # - [ ] 4 · Check the hosted endpoint's location as a transfer (4')
 # - [ ] 5 · Record the permitted destinations (4')
 # - [ ] ✱ Stretch · Write the rule for the synthetic class data and say why it differs
@@ -35,15 +35,14 @@ if IN_COLAB:
         subprocess.run(["git", "clone", "-q", REPO_URL, "/content/fn-106"], check=True)
     os.chdir("/content/fn-106/labs")
 else:
-    while not Path("rawafid.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("schools.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import json
 import pandas as pd
-import rawafid as U
-import wafi
-
+import schools as U
+import assistant
 register = pd.DataFrame(json.loads((U.REF / "lab21_register.json").read_text(encoding="utf-8")))
 register[["name", "level", "sub_level", "reason"]]
 
@@ -52,10 +51,10 @@ register[["name", "level", "sub_level", "reason"]]
 #
 # What the instruments say, in short:
 # - The Generative AI Guidelines for Government: do not enter data classified **Restricted or
-#   higher** into generative AI tools; limit their use to **Public** data. Rawafid's policy adopts this
+#   higher** into generative AI tools; limit their use to **Public** data. The school group's policy adopts this
 #   for hosted services it does not control.
 # - Pseudonymised data is still personal data (Day 1), so it keeps its Restricted level.
-# - A locally served model on Rawafid's own machines keeps the data inside Rawafid: Restricted data
+# - A locally served model on the school group's own machines keeps the data inside the school group: Restricted data
 #   may go there, **minimised**, under the same access rules as the source system.
 # - Sensitive data (health) that the purpose does not need goes nowhere: minimisation decides
 #   before any model does.
@@ -100,18 +99,18 @@ U.check(dict(zip(dest["name"], dest["destination"])) == {
     "fees": "local", "attendance_summary": "local"}, "one destination per set")
 
 # %% [markdown]
-# ## 3 · Field by field, Wafi's prompt (6')
+# ## 3 · Field by field, the assistant's prompt (6')
 #
 # Data sets are not what a prompt sends: fields are. A count of absences derived from the attendance
 # set carries no note, so it is not sensitive, but it is still a child's personal data.
 #
 # ✏️ **Exercise** · Write `field_level(field)` returning the level of each field of the minimised
-# prompt (`wafi.build_prompt_min`), then apply `destination`.
+# prompt (`assistant.build_prompt_min`), then apply `destination`.
 
 # %%
-records = wafi.Records()
+records = assistant.Records()
 s0 = records.students[0]
-min_fields = wafi.build_prompt_min("x", s0, records.guardians[s0["guardian_id"]], records.facts(s0["student_id"]))["fields"]
+min_fields = assistant.build_prompt_min("x", s0, records.guardians[s0["guardian_id"]], records.facts(s0["student_id"]))["fields"]
 
 def field_level(field: str) -> str:
     # BEGIN SOLUTION
@@ -127,8 +126,8 @@ print(field_dest)
 U.check(set(field_dest.values()) == {"local"}, "even the minimised prompt may only go to a locally served model")
 
 # %% [markdown]
-# **Look at** what this means for Wafi in production: minimisation made the prompt small, not
-# Public. With real records Wafi needs a model served inside Rawafid, or a hosted service only for
+# **Look at** what this means for the assistant in production: minimisation made the prompt small, not
+# Public. With real records the assistant needs a model served inside the school group, or a hosted service only for
 # questions that carry no personal data (term dates, the published fee schedule).
 
 # %% [markdown]
@@ -144,8 +143,8 @@ U.check(set(field_dest.values()) == {"local"}, "even the minimised prompt may on
 # %%
 ENDPOINTS = [
     {"name": "free hosted model used in class", "operator": "an international model router", "location": "unknown"},
-    {"name": "model served on Rawafid's own server", "operator": "Rawafid", "location": "Kingdom"},
-    {"name": "a cloud region in Riyadh under contract", "operator": "a cloud provider", "location": "Kingdom"},
+    {"name": "model served on the school group's own server", "operator": "the school group", "location": "Kingdom"},
+    {"name": "a cloud region in the Kingdom under contract", "operator": "a cloud provider", "location": "Kingdom"},
 ]
 
 def is_transfer(endpoint: dict) -> bool:
@@ -173,7 +172,7 @@ def permitted(row) -> str:
     if row["destination"] == "hosted":
         return "Any model service, hosted or local"
     if row["destination"] == "local":
-        return "A model served inside Rawafid, minimised fields only; no hosted service"
+        return "A model served inside the school group, minimised fields only; no hosted service"
     return "No model; derived counts without notes may go to a local model"
     # END SOLUTION
 
@@ -187,20 +186,20 @@ dest
 # %% [markdown]
 # ## ✱ Stretch · Synthetic class data
 #
-# Every record in `data/` is invented. Write the rule that lets the class send Wafi's prompts to the
-# free hosted model, and the one check that must hold before anyone points Wafi at real records.
+# Every record in `data/` is invented. Write the rule that lets the class send the assistant's prompts to the
+# free hosted model, and the one check that must hold before anyone points the assistant at real records.
 
 # %% [markdown]
 # ## Check yourself
 #
 # 1. Does pseudonymising the student file let it go to a hosted model?
 # 2. Why is "location unknown" treated as a transfer?
-# 3. What is the only kind of Wafi question a hosted service could answer with real data?
+# 3. What is the only kind of question to the assistant that a hosted service could answer with real data?
 #
 # <details><summary>Answers</summary>
 #
 # 1. No: pseudonymised data is still personal data and keeps its Restricted level.
-# 2. Because Rawafid must be able to show where the data is processed; if it cannot, it cannot show that Article 29's conditions are met.
+# 2. Because the school group must be able to show where the data is processed; if it cannot, it cannot show that Article 29's conditions are met.
 # 3. Questions that carry no personal data, answered from Public sets such as the fee schedule or term dates.
 # </details>
 #

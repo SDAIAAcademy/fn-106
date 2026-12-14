@@ -7,12 +7,13 @@
 #
 # Day 1 · Session 4 (Rights, retention and breaches) · 25 min.
 #
-# Wafi's six stores keep data with no end date. You write a retention rule for each, count what the
+# The parent-enquiry assistant of a private school group with four campuses (the case organisation) keeps
+# data in six stores, with no end date. You write a retention rule for each, count what the
 # enquiry log holds past its rule, then handle an incident the systems lead reported this week: an export of the
 # log on a shared drive whose link reached a public forum. You size the breach from the log itself
 # and draft the notice to SDAIA under the Personal Data Breach Incidents Procedural Guide.
 #
-# **Reference state.** `data/stores.json`, `data/wafi_log.jsonl`, `data/incident_note.md`. The labs'
+# **Reference state.** `data/stores.json`, `data/assistant_log.jsonl`, `data/incident_note.md`. The labs'
 # "today" is Thursday 2026-11-12. Nothing from another lab.
 #
 # **Tasks**
@@ -34,7 +35,7 @@ if IN_COLAB:
         subprocess.run(["git", "clone", "-q", REPO_URL, "/content/fn-106"], check=True)
     os.chdir("/content/fn-106/labs")
 else:
-    while not Path("rawafid.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("schools.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
@@ -42,10 +43,10 @@ import json
 import re
 from datetime import date, timedelta
 import pandas as pd
-import rawafid as U
+import schools as U
 
 stores = U.json("stores.json")
-log = pd.DataFrame(U.jsonl("wafi_log.jsonl"))
+log = pd.DataFrame(U.jsonl("assistant_log.jsonl"))
 log["date"] = pd.to_datetime(log["date"]).dt.date
 print(len(log), "log rows from", log["date"].min(), "to", log["date"].max())
 U.table(stores)
@@ -58,23 +59,23 @@ U.table(stores)
 # **event that starts it**, and the **method** of destruction (the Destruction Guideline lists
 # secure erasure and overwriting, among others).
 #
-# ✏️ **Exercise** · Return one rule per store. Use a number of days where Rawafid decides the period
+# ✏️ **Exercise** · Return one rule per store. Use a number of days where the school group decides the period
 # itself; where another law or the provider's contract decides it, say who confirms the period.
-# Rawafid's data protection officer has agreed that complaints about a reply arrive within 60 days.
+# The school group's data protection officer has agreed that complaints about a reply arrive within 60 days.
 
 # %%
 def retention_rules() -> dict[str, dict]:
     # BEGIN SOLUTION
     return {
-        "student information system": {"days": None, "starts": "the student leaves Rawafid",
+        "student information system": {"days": None, "starts": "the student leaves the school group",
                                        "period": "the period the applicable education records rules require, confirmed by the DPO",
                                        "method": "secure erasure, then confirm with the system's audit report"},
         "fee system": {"days": None, "starts": "the end of the financial year of the last invoice",
                        "period": "the period the applicable financial records rules require, confirmed by the fees manager",
                        "method": "secure erasure; card digits removed at once when no longer needed"},
-        "Wafi enquiry log": {"days": 90, "starts": "the date of the enquiry",
+        "assistant enquiry log": {"days": 90, "starts": "the date of the enquiry",
                              "period": "60 days for complaints plus 30 days to investigate", "method": "scheduled deletion of rows and backups"},
-        "Wafi reply cache": {"days": 7, "starts": "the date the reply was cached", "period": "a week of repeated questions",
+        "assistant reply cache": {"days": 7, "starts": "the date the reply was cached", "period": "a week of repeated questions",
                              "method": "automatic expiry"},
         "staff review queue": {"days": 90, "starts": "the case is closed", "period": "the same as the log",
                                "method": "scheduled deletion"},
@@ -89,7 +90,7 @@ try:
 except NotImplementedError:
     rules = U.reference("lab14_rules")
 U.check(set(rules) == {s["store"] for s in stores}, "one rule per store")
-U.check(rules["Wafi enquiry log"]["days"] is not None and rules["Wafi enquiry log"]["days"] <= 90,
+U.check(rules["assistant enquiry log"]["days"] is not None and rules["assistant enquiry log"]["days"] <= 90,
         "the log has a period of at most 90 days")
 U.table([{"store": k, **v} for k, v in rules.items()])
 
@@ -105,7 +106,7 @@ def past_rule(log: pd.DataFrame, days: int) -> pd.DataFrame:
     # END SOLUTION
 
 # %%
-days = rules["Wafi enquiry log"]["days"]
+days = rules["assistant enquiry log"]["days"]
 try:
     old = past_rule(log, days)
 except NotImplementedError:
@@ -151,7 +152,7 @@ U.check(size["students"] > 100 and size["rows_with_health_notes"] > 0, "the expo
 #
 # The guide: notify SDAIA **within 72 hours of becoming aware** when the breach is expected to harm
 # the data or the data subjects, through the national data governance platform, with five
-# contents: (1) a description with the date, how it happened and when Rawafid became aware;
+# contents: (1) a description with the date, how it happened and when the school group became aware;
 # (2) the categories of data subjects, their numbers and the kinds of data; (3) the risks, the
 # remedial actions taken and the measures to stop it happening again; (4) whether the data subjects
 # have been or will be notified; (5) the contact details of the controller or its data protection
@@ -167,16 +168,16 @@ def notice_to_sdaia(size: dict) -> dict:
     # BEGIN SOLUTION
     aware = date(2026, 11, 9)
     return {
-        "description": "An export of Wafi's enquiry log (rows dated 2026-05-01 to 2026-10-20) was placed on 2026-10-21 in a "
+        "description": "An export of the assistant's enquiry log (rows dated 2026-05-01 to 2026-10-20) was placed on 2026-10-21 in a "
                        "shared drive folder open to anyone with the link; the link was found in a public forum on "
-                       "2026-11-09, the day Rawafid became aware, with views from outside accounts.",
+                       "2026-11-09, the day the school group became aware, with views from outside accounts.",
         "subjects_and_data": f"{size['students']} students (minors) and {size['guardians']} guardians: names, national IDs, "
                              f"dates of birth, mobile numbers, enquiry texts and {size['rows_with_health_notes']} records with health notes.",
         "risks_and_actions": "Risks: identity misuse, exposure of children's health conditions, targeted fraud against guardians. "
                              "Done: link removed and folder locked on 2026-11-09. Next: prompts minimised, log kept 90 days, "
                              "exports to contractors stopped.",
         "data_subjects_notified": "Guardians will be notified without undue delay (task 5).",
-        "contact": "Data protection officer, Rawafid Schools Group",
+        "contact": "Data protection officer of the school group",
         "deadline": str(aware + timedelta(days=3)),
     }
     # END SOLUTION
@@ -205,8 +206,8 @@ def notice_to_guardians() -> dict:
     return {"notify": True,
             "why": "National IDs and children's health notes were open to the public: harm to the children and guardians is expected.",
             "contents": ["What happened and which of your data was in the file",
-                         "The risks, and what Rawafid has done and will do",
-                         "How to reach Rawafid and its data protection officer",
+                         "The risks, and what the school group has done and will do",
+                         "How to reach the school group and its data protection officer",
                          "Advice: watch for messages that quote your child's details, never share verification codes"]}
     # END SOLUTION
 
@@ -228,11 +229,11 @@ U.check(g_notice["notify"] is True and len(g_notice["contents"]) == 4, "guardian
 #
 # 1. From which moment do the 72 hours run?
 # 2. Why would a 90-day log rule have made this breach smaller?
-# 3. A guardian asks for a copy of the data Rawafid holds on their child. Within how long, at most?
+# 3. A guardian asks for a copy of the data the school group holds on their child. Within how long, at most?
 #
 # <details><summary>Answers</summary>
 #
-# 1. From the moment Rawafid became aware of the incident, not from the day it happened.
+# 1. From the moment the school group became aware of the incident, not from the day it happened.
 # 2. The export reached back to May: with a 90-day rule most of those rows would already have been destroyed.
 # 3. Thirty days, extendable by thirty more with notice and reasons (Implementing Regulation, Article 3).
 # </details>

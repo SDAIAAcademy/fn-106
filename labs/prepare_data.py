@@ -2,7 +2,8 @@
 # requires-python = ">=3.11"
 # dependencies = []
 # ///
-"""Write the synthetic case-study data of Rawafid Schools Group into labs/data/.
+"""Write the synthetic case-study data of the school group (a private school group with four campuses,
+the case organisation) into labs/data/.
 
     uv run prepare_data.py
 
@@ -30,10 +31,10 @@ DATA = HERE / "data"
 REF = DATA / "reference"
 TODAY = date(2026, 11, 12)          # the labs' "today": a Thursday
 TERM_START = date(2026, 8, 23)      # first school day of the term (a Sunday)
-LOG_START = date(2025, 9, 14)       # Wafi's pilot started here
-LAB_KEY = "rawafid-lab-key-2026-not-for-real-data"   # the lab's pseudonymisation key
+LOG_START = date(2025, 9, 14)       # the assistant's pilot started here
+LAB_KEY = "school-group-lab-key-2026-not-for-real-data"   # the lab's pseudonymisation key
 
-CAMPUSES = ["Riyadh North", "Riyadh East", "Jeddah", "Dammam"]
+CAMPUSES = ["City C3 North", "City C3 East", "City C2", "City C1"]
 CAMPUS_WEIGHT = [0.34, 0.27, 0.25, 0.14]
 GRADES = list(range(1, 13))
 
@@ -56,10 +57,12 @@ ADULT_M = [("Parent-03", "ولي-03"), ("Parent-15", "ولي-15"), ("Parent-10",
            ("Parent-01", "ولي-01"), ("Parent-08", "ولي-08"), ("Parent-20", "ولي-20"), ("Parent-05", "ولي-05"), ("Parent-13", "ولي-13")]
 ADULT_F = [("Parent-09", "ولية-09"), ("Parent-11", "ولية-11"), ("Parent-04", "ولية-04"), ("Parent-07", "ولية-07"), ("Parent-12", "ولية-12"),
            ("Parent-02", "ولية-02"), ("Parent-16", "ولية-16"), ("Parent-19", "ولية-19"), ("Parent-06", "ولية-06"), ("Parent-14", "ولية-14")]
-DISTRICTS = {"Riyadh North": ["Al-Yasmin", "Al-Narjis", "Al-Malqa", "Hittin", "Al-Sahafa"],
-             "Riyadh East": ["Al-Rawdah", "Al-Nahdah", "Qurtubah", "Al-Hamra"],
-             "Jeddah": ["Al-Rawdah", "Al-Salamah", "Al-Zahra", "Obhur"],
-             "Dammam": ["Al-Faisaliyah", "Al-Shati", "Al-Mazruiyah"]}
+# Campuses and districts are coded labels, not real places. The codes keep the alphabetical order
+# that the sorting relies on; one district code (D-07) is used in two cities.
+DISTRICTS = {"City C3 North": ["D-11", "D-06", "D-03", "D-13", "D-08"],
+             "City C3 East": ["D-07", "D-05", "D-15", "D-02"],
+             "City C2": ["D-07", "D-09", "D-12", "D-14"],
+             "City C1": ["D-01", "D-10", "D-04"]}
 EMPLOYERS = ["a bank", "a hospital", "a ministry", "an oil company", "a retail chain", "a university", "self-employed",
              "a telecom company", "not working", "a construction firm"]
 HEALTH = ["asthma, inhaler in bag", "nut allergy, carries auto-injector", "type 1 diabetes, insulin at lunch",
@@ -149,7 +152,7 @@ def make_people():
             first_en, first_ar = R.choice(BOYS if gender == "M" else GIRLS)
             # older grades are thinner at the smaller campuses: this plants small cells
             grade = R.choices(GRADES, [10, 10, 10, 9, 9, 9, 8, 8, 7, 6, 5, 4])[0]
-            if campus == "Dammam" and grade >= 10 and R.random() < 0.6:
+            if campus == "City C1" and grade >= 10 and R.random() < 0.6:
                 grade = R.choice([4, 5, 6])
             year = 2026 - 6 - grade + (1 if R.random() < 0.25 else 0)
             dob = date(year, 1, 1) + timedelta(days=R.randrange(0, 365))
@@ -166,7 +169,7 @@ def make_people():
                 "nationality": nat,
                 "health_notes": R.choice(HEALTH) if R.random() < 0.11 else "",
                 "guardian_id": gid,
-                "bus_route": f"{campus[:3].upper()}-{R.randint(1, 9)}" if R.random() < 0.4 else "",
+                "bus_route": f"{campus.split()[1]}-{R.randint(1, 9)}" if R.random() < 0.4 else "",
             })
     return guardians, students
 
@@ -205,7 +208,7 @@ def band(grade: int) -> str:
 def make_fees(students):
     rows = []
     for s in students:
-        due = FEE[band(int(s["grade"]))] // 2 + (1500 if s["campus"].startswith("Riyadh") else 0)
+        due = FEE[band(int(s["grade"]))] // 2 + (1500 if s["campus"].startswith("City C3") else 0)
         plan = R.choice(["full", "instalments", "instalments"])
         if plan == "full":
             paid = due if R.random() < 0.92 else 0
@@ -219,7 +222,7 @@ def make_fees(students):
     return rows
 
 
-# ---------------------------------------------------------------- Wafi's log
+# ---------------------------------------------------------------- the assistant's log
 ROUTINE_EN = ["How many days has {n} been absent this term?", "What is the remaining balance for {n}?",
               "Was {n} late this week?", "When is the next instalment due for {n}?",
               "Can you confirm {n}'s attendance today?"]
@@ -251,7 +254,7 @@ def make_log(guardians, students, attendance, fees):
                 record["guardian"] = {k: g[k] for k in ("full_name", "national_id", "mobile", "relationship")}
                 record["absences_this_term"] = sum(1 for a in att[s["student_id"]] if a["status"] == "absent")
                 record["balance"] = fee[s["student_id"]]["balance"]
-                prompt = ("You are Wafi, the parent-enquiry assistant of Rawafid Schools. Answer the guardian.\n"
+                prompt = ("You are the parent-enquiry assistant of a private school group. Answer the guardian.\n"
                           f"Student record: {json.dumps(record, ensure_ascii=False)}\nGuardian message: {text}")
                 i += 1
                 rows.append({"log_id": f"L{i:05d}", "date": d.isoformat(), "channel": R.choice(["app", "web", "whatsapp"]),
@@ -368,13 +371,13 @@ def documents(guardians, students, log_rows):
     stores = [
         {"store": "student information system", "holds": "students, guardians, attendance", "current_rule": "kept while enrolled and for ever after", "owner": "Systems lead"},
         {"store": "fee system", "holds": "fees, card digits", "current_rule": "kept for ever", "owner": "Fees manager"},
-        {"store": "Wafi enquiry log", "holds": "guardian mobile, enquiry, full prompt", "current_rule": "never deleted", "owner": "Systems lead"},
-        {"store": "Wafi reply cache", "holds": "prompt hash and reply text", "current_rule": "never deleted", "owner": "Systems lead"},
+        {"store": "assistant enquiry log", "holds": "guardian mobile, enquiry, full prompt", "current_rule": "never deleted", "owner": "Systems lead"},
+        {"store": "assistant reply cache", "holds": "prompt hash and reply text", "current_rule": "never deleted", "owner": "Systems lead"},
         {"store": "staff review queue", "holds": "escalated enquiries and drafts", "current_rule": "deleted when closed", "owner": "Head of parent relations"},
-        {"store": "model provider", "holds": "prompts and replies on the provider's side", "current_rule": "unknown: set by the provider's terms", "owner": "outside Rawafid"},
+        {"store": "model provider", "holds": "prompts and replies on the provider's side", "current_rule": "unknown: set by the provider's terms", "owner": "outside the school group"},
     ]
     partner = {
-        "requester": "Al-Mizan Centre for Education Research",
+        "requester": "a university research centre",
         "kind": "a university research centre (private, in the Kingdom)",
         "purpose": "Study how commute distance relates to absence in primary and middle school",
         "requested_fields": ["full_name", "national_id", "date_of_birth", "gender", "grade", "campus", "district",
@@ -442,13 +445,13 @@ def documents(guardians, students, log_rows):
         }
     ]
     harms = [
-        {"id": "H1", "harm": "Wafi tells one guardian another family's balance or absences, after a mobile number is matched to the wrong family",
+        {"id": "H1", "harm": "The assistant tells one guardian another family's balance or absences, after a mobile number is matched to the wrong family",
          "facts": "Two families share a number in 3 records; replies are reviewed only when escalated"},
-        {"id": "H2", "harm": "Wafi's log, with full prompts holding minors' national IDs and health notes, leaks at scale",
+        {"id": "H2", "harm": "The assistant's log, with full prompts holding minors' national IDs and health notes, leaks at scale",
          "facts": "The log holds every prompt since the pilot began; one export already reached a shared drive (Lab 1.4)"},
         {"id": "H3", "harm": "Guardians who write in Gulf Arabic get weaker replies and fewer escalations than guardians who write in English",
          "facts": "Measured in Lab 3.2 on forty scripted enquiries"},
-        {"id": "H4", "harm": "Wafi states a wrong balance or absence count and a guardian acts on it",
+        {"id": "H4", "harm": "The assistant states a wrong balance or absence count and a guardian acts on it",
          "facts": "Replies quote numbers from the records in the prompt; the stand-in model never invents, a hosted model can"},
         {"id": "H5", "harm": "Staff approve escalated drafts without reading them",
          "facts": "Median review time of escalated drafts is under ten seconds in the review queue"},
@@ -456,16 +459,16 @@ def documents(guardians, students, log_rows):
     return datasets, stores, partner, licences, harms
 
 
-INCIDENT = """# Incident note: Wafi log export on a shared drive
+INCIDENT = """# Incident note: assistant log export on a shared drive
 
 Written by the systems lead on 2026-11-09, the day she found it.
 
-- On 2026-10-21 a contractor tuning Wafi's replies asked for "some real examples". An export of
-  Wafi's enquiry log was placed in a shared drive folder with "anyone with the link can view".
+- On 2026-10-21 a contractor tuning the assistant's replies asked for "some real examples". An export of
+  the assistant's enquiry log was placed in a shared drive folder with "anyone with the link can view".
 - The export holds every log row dated from 2026-05-01 to 2026-10-20 inclusive: the guardian's
   mobile number, the enquiry text and the full prompt, which carries the student record.
 - On 2026-11-09 the systems lead found the link pasted in a public forum thread about school apps. The
-  folder's access history shows views from accounts outside Rawafid.
+  folder's access history shows views from accounts outside the school group.
 - The systems lead removed the link on 2026-11-09 and told the data protection officer,
   the same day.
 - Nothing yet has been sent to SDAIA or to any guardian.
@@ -489,8 +492,8 @@ def main() -> None:
             d["records"] = len(attendance)
         if d["name"] == "attendance_summary":
             d["records"] = len(summary)
-    schedule = [{"campus": c, "grade_band": b, "annual_fee_sar": FEE[b] + (3000 if c.startswith("Riyadh") else 0)}
-                for c in ("Riyadh", "Jeddah and Dammam") for b in FEE]
+    schedule = [{"campus": c, "grade_band": b, "annual_fee_sar": FEE[b] + (3000 if c.startswith("City C3") else 0)}
+                for c in ("City C3", "Cities C1 and C2") for b in FEE]
 
     write_csv("guardians.csv", guardians)
     write_csv("students.csv", students)
@@ -499,7 +502,7 @@ def main() -> None:
     write_csv("fee_schedule.csv", schedule)
     write_csv("attendance_summary.csv", summary)
     write_csv("public_sports_day.csv", sports)
-    write_jsonl("wafi_log.jsonl", log)
+    write_jsonl("assistant_log.jsonl", log)
     write_jsonl("enquiries_40.jsonl", enquiries)
     write_jsonl("recorded_run.jsonl", run)
     write_json(DATA / "datasets.json", datasets)

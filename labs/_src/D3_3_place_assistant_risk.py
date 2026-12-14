@@ -7,8 +7,9 @@
 #
 # Day 3 · Session 3 (Risk tier and risk register) · 25 min.
 #
-# The group director asks one question before Wafi goes to all four campuses: how risky is it, and who is
-# answering for each risk? You place Wafi in a risk level of the AI Ethics Principles, then work
+# The group director of a private school group with four campuses (the case organisation) asks one
+# question before the parent-enquiry assistant goes to all of them: how risky is it, and who is
+# answering for each risk? You place the assistant in a risk level of the AI Ethics Principles, then work
 # through the National AI Risk Management Framework: rate five harms by likelihood and impact,
 # compute their levels, choose a treatment, an owner and a review date, and rate what remains.
 #
@@ -16,7 +17,7 @@
 # from the earlier labs. Nothing from your own earlier labs.
 #
 # **Tasks**
-# - [ ] 1 · Place Wafi in an ethics risk tier with reasons (5')
+# - [ ] 1 · Place the assistant in an ethics risk tier with reasons (5')
 # - [ ] 2 · Rate five harms by likelihood and impact (8')
 # - [ ] 3 · Compute levels and bands (3')
 # - [ ] 4 · Choose a treatment, owner and review date per harm (6')
@@ -34,13 +35,13 @@ if IN_COLAB:
         subprocess.run(["git", "clone", "-q", REPO_URL, "/content/fn-106"], check=True)
     os.chdir("/content/fn-106/labs")
 else:
-    while not Path("rawafid.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("schools.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 from datetime import timedelta
 import pandas as pd
-import rawafid as U
+import schools as U
 
 harms = U.json("harms.json")
 for h in harms:
@@ -54,7 +55,7 @@ for h in harms:
 # assessments before and after deployment, and the statutory requirements), and **unacceptable risk**
 # (not allowed, for example exploitation of children).
 #
-# What Wafi does today: it drafts replies to guardians from records of minors; routine replies are
+# What the assistant does today: it drafts replies to guardians from records of minors; routine replies are
 # sent without review; sensitive enquiries are meant to go to a person before any reply.
 #
 # ✏️ **Exercise** · Return the tier and three reasons, one of which says what would move it up.
@@ -65,7 +66,7 @@ TIERS = ["little or no risk", "limited risk", "high risk", "unacceptable risk"]
 def place_tier() -> dict:
     # BEGIN SOLUTION
     return {"tier": "limited risk", "reasons": [
-        "Wafi answers factual questions from records; it decides nothing about a child's admission, grades, discipline or fees.",
+        "The assistant answers factual questions from records; it decides nothing about a child's admission, grades, discipline or fees.",
         "Every enquiry about health, safety, custody, complaints or disputed fees is meant to reach a person before any reply.",
         "It would move to high risk if sensitive replies were sent without review, or if it began to decide anything about a child.",
     ]}
@@ -147,7 +148,7 @@ register[["id", "likelihood", "impact", "level", "band"]]
 # The framework's four treatments: **avoid** (stop the activity), **mitigate** (reduce likelihood or
 # impact), **transfer** (share it, for example by contract or insurance), **accept** (with a reason,
 # by someone with the authority). ✏️ **Exercise** · Return, per harm, a treatment, the control in one
-# line, an owner from Rawafid's roles (group director of schools, data protection officer, head of parent
+# line, an owner from the school group's roles (group director of schools, data protection officer, head of parent
 # relations, fees manager, systems lead), and the likelihood and impact you expect after the control.
 
 # %%
@@ -173,7 +174,7 @@ try:
 except NotImplementedError:
     plan = {r["id"]: {"treatment": r["treatment"], "control": r["control"], "owner": r["owner"],
                       "after": [r["residual_likelihood"], r["residual_impact"]]} for r in U.reference("lab33_register")}
-REVIEW_EVERY = {"high": 30, "medium": 90, "low": 180, "catastrophic": 7}   # days, Rawafid's choice
+REVIEW_EVERY = {"high": 30, "medium": 90, "low": 180, "catastrophic": 7}   # days, the school group's choice
 register["treatment"] = register["id"].map(lambda i: plan[i]["treatment"])
 register["control"] = register["id"].map(lambda i: plan[i]["control"])
 register["owner"] = register["id"].map(lambda i: plan[i]["owner"])
@@ -210,7 +211,7 @@ register[["id", "level", "band", "treatment", "owner", "review_by", "residual_le
 # %% [markdown]
 # ## Check yourself
 #
-# 1. Why is Wafi "limited risk" today, and what single change would make it "high risk"?
+# 1. Why is the assistant "limited risk" today, and what single change would make it "high risk"?
 # 2. What is the level and band of a harm rated likely (3) and catastrophic (4)?
 # 3. When may a high residual risk be accepted?
 #

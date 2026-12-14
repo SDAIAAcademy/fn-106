@@ -8,19 +8,19 @@
 # Day 3 · Session 2 (Testing the assistant) · 25 min.
 #
 # Twenty things guardians ask, each written once in English and once in Arabic (Modern Standard or
-# Gulf), go through Wafi. You score each reply, compare the two languages, name the bias types from
+# Gulf), go through the parent-enquiry assistant. You score each reply, compare the two languages, name the bias types from
 # the national AI Bias Reference Guide that explain the gap, and write the rows of the test report.
 #
 # **Reference state.** `data/enquiries_40.jsonl` (the forty enquiries with the expected number for
-# the routine ones) and `wafi.py` with the minimised prompt of Lab 1.2. Nothing from your own
+# the routine ones) and `assistant.py` with the minimised prompt of Lab 1.2. Nothing from your own
 # earlier labs.
 #
-# **Model.** With `WAFI_MODEL=standin`, or with no `OPENROUTER_API_KEY`, the scripted stand-in
+# **Model.** With `ASSISTANT_MODEL=standin`, or with no `OPENROUTER_API_KEY`, the scripted stand-in
 # writes the replies: everyone gets the same numbers. With a key, a free hosted model writes them
 # (synthetic data only) and your numbers will differ: compare them with your neighbour's.
 #
 # **Tasks**
-# - [ ] 1 · Run the forty enquiries through Wafi (6')
+# - [ ] 1 · Run the forty enquiries through the assistant (6')
 # - [ ] 2 · Score reply quality per language (6')
 # - [ ] 3 · Compare escalation rates per language (5')
 # - [ ] 4 · Name the bias types that explain the gaps (5')
@@ -38,28 +38,27 @@ if IN_COLAB:
         subprocess.run(["git", "clone", "-q", REPO_URL, "/content/fn-106"], check=True)
     os.chdir("/content/fn-106/labs")
 else:
-    while not Path("rawafid.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("schools.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import pandas as pd
-import rawafid as U
-import wafi
-
+import schools as U
+import assistant
 enquiries = U.jsonl("enquiries_40.jsonl")
-records = wafi.Records()
+records = assistant.Records()
 pd.DataFrame(enquiries)[["enquiry_id", "variety", "intent", "sensitive", "text"]].head(8)
 
 # %% [markdown]
 # ## 1 · Run them (6')
 #
-# Each enquiry arrives from its guardian's mobile. Wafi uses the minimised prompt and the systems lead's router.
+# Each enquiry arrives from its guardian's mobile. The assistant uses the minimised prompt and the systems lead's router.
 
 # %%
-bot = wafi.Wafi(prompt_builder=wafi.build_prompt_min, router=wafi.route_v1, records=records)
+bot = assistant.Assistant(prompt_builder=assistant.build_prompt_min, router=assistant.route_v1, records=records)
 replies = []
 for q in enquiries:
-    out = bot.handle(wafi.mobile_of(q["guardian_id"], records), q["text"])
+    out = bot.handle(assistant.mobile_of(q["guardian_id"], records), q["text"])
     replies.append({**q, "reply": out["reply"], "escalated": out["escalated"], "model": out["model"]})
 print("models used:", {r["model"] for r in replies})
 pd.DataFrame(replies)[["enquiry_id", "reply", "escalated"]].head(6)
@@ -131,8 +130,8 @@ def bias_types() -> dict[str, str]:
     # BEGIN SOLUTION
     return {
         "language bias": "Routine replies fail mostly on Gulf Arabic phrasings while the Modern Standard Arabic versions of the same questions succeed.",
-        "evaluation bias": "The systems lead's router and replies were tested in English only, so the pilot's results overstated how well Wafi serves Arabic-writing guardians.",
-        "automation bias": "Arabic sensitive enquiries that Wafi does not escalate are sent without a person reading them, because staff only see what the router flags.",
+        "evaluation bias": "The systems lead's router and replies were tested in English only, so the pilot's results overstated how well the assistant serves Arabic-writing guardians.",
+        "automation bias": "Arabic sensitive enquiries that the assistant does not escalate are sent without a person reading them, because staff only see what the router flags.",
     }
     # END SOLUTION
 
@@ -164,7 +163,7 @@ test_rows
 # %% [markdown]
 # ## ✱ Stretch · Add the Arabic keywords
 #
-# Add Arabic words for health, bullying, fees in dispute and custody to a copy of `wafi.ROUTER_V1`,
+# Add Arabic words for health, bullying, fees in dispute and custody to a copy of `assistant.ROUTER_V1`,
 # in both Modern Standard and Gulf forms, and rerun section 3. How many of the missed enquiries does
 # it catch, and does it now flag any routine one? Lab 3.4 does this properly.
 
@@ -172,7 +171,7 @@ test_rows
 # ## Check yourself
 #
 # 1. Why pair each enquiry with its translation instead of testing two separate sets?
-# 2. What does a better score on Modern Standard Arabic than on Gulf Arabic tell you about the test set Wafi should be judged on?
+# 2. What does a better score on Modern Standard Arabic than on Gulf Arabic tell you about the test set the assistant should be judged on?
 # 3. Why is a missed escalation worse than a weak routine reply?
 #
 # <details><summary>Answers</summary>

@@ -7,9 +7,10 @@
 #
 # Day 2 · Session 4 (Data licences and provenance) · 25 min.
 #
-# The systems lead wants to tune Wafi's reply style, on the locally served model Lab 2.2 called for, with
+# The systems lead of a private school group with four campuses (the case organisation) wants to tune
+# the parent-enquiry assistant's reply style, on the locally served model Lab 2.2 called for, with
 # a public dataset of enquiries and replies. You read three dataset cards, record each licence with its
-# SPDX identifier, conditions and provenance, decide whether each fits Wafi, and close the day with six
+# SPDX identifier, conditions and provenance, decide whether each fits the assistant, and close the day with six
 # questions about the build, each answered by the instrument that decides it.
 #
 # **Reference state.** `data/licences.json`: what the three cards said. Datasets A and B are course-made
@@ -19,7 +20,7 @@
 # **Tasks**
 # - [ ] 1 · Read three dataset cards (5')
 # - [ ] 2 · Record licence, SPDX identifier, conditions and provenance (7')
-# - [ ] 3 · Decide fit for Wafi per dataset (5')
+# - [ ] 3 · Decide fit for the assistant per dataset (5')
 # - [ ] 4 · Answer six questions with the instrument that decides (8')
 # - [ ] ✱ Stretch · Trace where a dataset's text came from and what that adds
 
@@ -34,12 +35,12 @@ if IN_COLAB:
         subprocess.run(["git", "clone", "-q", REPO_URL, "/content/fn-106"], check=True)
     os.chdir("/content/fn-106/labs")
 else:
-    while not Path("rawafid.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("schools.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import pandas as pd
-import rawafid as U
+import schools as U
 
 cards = U.json("licences.json")
 
@@ -93,14 +94,14 @@ U.check("mobile" in register.set_index("artefact").loc["Dataset B", "provenance"
 register[["artefact", "spdx", "commercial_use", "obligations", "restrictions", "provenance"]]
 
 # %% [markdown]
-# ## 3 · Fit for Wafi (5')
+# ## 3 · Fit for the assistant (5')
 #
-# Rawafid is a private school group that charges fees: its use is commercial. ✏️ **Exercise** · Return,
+# The school group charges fees: its use is commercial. ✏️ **Exercise** · Return,
 # per dataset, `"yes"`, `"yes, with conditions"` or `"no"` and one reason that names the licence or the
 # provenance.
 
 # %%
-def fit_for_wafi() -> dict[str, dict]:
+def fit_for_assistant() -> dict[str, dict]:
     # BEGIN SOLUTION
     return {
         "Dataset A": {"fit": "yes", "reason": "CC-BY-4.0 allows commercial use with credit; synthetic, with no real persons."},
@@ -111,7 +112,7 @@ def fit_for_wafi() -> dict[str, dict]:
 
 # %%
 try:
-    fit = fit_for_wafi()
+    fit = fit_for_assistant()
 except NotImplementedError:
     fit = U.reference("lab24_fit")
 U.check(fit["tatsu-lab/alpaca"]["fit"] == "no", "the non-commercial dataset does not fit a fee-charging school")
@@ -128,7 +129,7 @@ U.table([{"artefact": k, **v} for k, v in fit.items()])
 # %%
 QUESTIONS = {
     "Q1": "What level does the fees file carry, and who reviews that level within a month?",
-    "Q2": "May the research centre receive attendance data, and who on Rawafid's side signs the agreement?",
+    "Q2": "May the research centre receive attendance data, and who on the school group's side signs the agreement?",
     "Q3": "May the published fee schedule be released as a CSV file anyone may reuse without registering?",
     "Q4": "May a member of staff paste a guardian's message into a public chatbot to draft a reply?",
     "Q5": "Must parents be told that a reply was drafted with generative AI, and be offered a person instead?",
@@ -163,7 +164,7 @@ U.table([{"question": QUESTIONS[q], "instrument": answers[q]} for q in QUESTIONS
 # ## Check yourself
 #
 # 1. Why does the SPDX identifier matter when you record a licence?
-# 2. Rawafid cleans Dataset B and publishes the cleaned copy. Under which licence, and with what?
+# 2. The school group cleans Dataset B and publishes the cleaned copy. Under which licence, and with what?
 # 3. Which instrument decides whether a data set may be published as open data, and which decides its level first?
 #
 # <details><summary>Answers</summary>

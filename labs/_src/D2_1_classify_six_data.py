@@ -7,8 +7,9 @@
 #
 # Day 2 · Session 1 (Data classification levels) · 25 min.
 #
-# Rawafid's data policy adopts the NDMO Data Classification Policy. You classify the six data sets
-# Wafi touches or Rawafid publishes: assess the impact of their disclosure by category and level,
+# A private school group with four campuses (the case organisation) adopts the NDMO Data Classification
+# Policy in its own data policy. You classify the six data sets the parent-enquiry assistant touches or
+# the school group publishes: assess the impact of their disclosure by category and level,
 # map the impact to a classification level and sub-level, catch an aggregate table that still
 # reveals children, and write the classification register with a reason for each set.
 #
@@ -37,13 +38,13 @@ if IN_COLAB:
         subprocess.run(["git", "clone", "-q", REPO_URL, "/content/fn-106"], check=True)
     os.chdir("/content/fn-106/labs")
 else:
-    while not Path("rawafid.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("schools.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 from datetime import timedelta
 import pandas as pd
-import rawafid as U
+import schools as U
 
 inventory = U.json("datasets.json")
 U.table(inventory, ["name", "description", "records", "individuals", "owner"])
@@ -193,7 +194,7 @@ register
 # ## ✱ Stretch · Suppress and classify again
 #
 # Replace the rate of every cell under five with an empty value (or merge it into its grade band)
-# and run the assessment again. What level does the suppressed table get, and what may Rawafid then
+# and run the assessment again. What level does the suppressed table get, and what may the school group then
 # do with it under the Open Data Policy?
 
 # %% [markdown]
@@ -201,13 +202,13 @@ register
 #
 # 1. Why does the policy send a Low impact through two more steps instead of straight to Restricted?
 # 2. Which principle decides the level of a file that joins the fee schedule with the fees file?
-# 3. Rawafid is a private group. Why does it use this policy at all?
+# 3. The school group is private. Why does it use this policy at all?
 #
 # <details><summary>Answers</summary>
 #
 # 1. Open by default: a low-impact set may still be Public when no law forbids disclosure and the benefits outweigh the harm.
 # 2. Highest level of protection: combined data takes the highest level of its parts, so Restricted.
-# 3. The policy is written for public entities; Rawafid's own data policy adopts it, and the PDPL binds Rawafid by law in any case.
+# 3. The policy is written for public entities; the school group's own data policy adopts it, and the PDPL binds the school group by law in any case.
 # </details>
 #
 # **Carry forward.** Lab 2.2 starts from the reference register in `data/reference/lab21_register.json`.

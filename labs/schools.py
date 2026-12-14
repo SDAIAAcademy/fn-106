@@ -1,6 +1,7 @@
-"""Shared helpers for the FN-106 labs (Rawafid Schools Group, synthetic data).
+"""Shared helpers for the FN-106 labs (a private school group with four campuses, the case
+organisation; synthetic data).
 
-    import rawafid as U
+    import schools as U
 
 U.DATA          the data folder (labs/data)
 U.TODAY         the labs' "today", 2026-11-12

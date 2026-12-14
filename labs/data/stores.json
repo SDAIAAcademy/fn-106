@@ -12,13 +12,13 @@
   "owner": "Fees manager"
  },
  {
-  "store": "Wafi enquiry log",
+  "store": "assistant enquiry log",
   "holds": "guardian mobile, enquiry, full prompt",
   "current_rule": "never deleted",
   "owner": "Systems lead"
  },
  {
-  "store": "Wafi reply cache",
+  "store": "assistant reply cache",
   "holds": "prompt hash and reply text",
   "current_rule": "never deleted",
   "owner": "Systems lead"
@@ -33,6 +33,6 @@
   "store": "model provider",
   "holds": "prompts and replies on the provider's side",
   "current_rule": "unknown: set by the provider's terms",
-  "owner": "outside Rawafid"
+  "owner": "outside the school group"
  }
 ]

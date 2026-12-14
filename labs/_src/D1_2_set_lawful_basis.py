@@ -7,12 +7,12 @@
 #
 # Day 1 · Session 2 (Lawful basis and minimisation) · 25 min.
 #
-# Every flow of Wafi needs a legal basis and a purpose, and every field it sends must be needed
+# Every flow of the parent-enquiry assistant needs a legal basis and a purpose, and every field it sends must be needed
 # for that purpose. You set the basis of five flows, test the 21 fields of the systems lead's prompt against
 # the purpose, write a prompt builder that sends the minimum, and prove on ten enquiries that the
 # replies are as good and the prompts carry no identifier.
 #
-# **Reference state.** `wafi.py` and `data/`. The 21 sent fields of Lab 1.1 are listed below, so
+# **Reference state.** `assistant.py` and `data/`. The 21 sent fields of Lab 1.1 are listed below, so
 # you do not need that lab's result.
 #
 # **Tasks**
@@ -33,25 +33,25 @@ if IN_COLAB:
         subprocess.run(["git", "clone", "-q", REPO_URL, "/content/fn-106"], check=True)
     os.chdir("/content/fn-106/labs")
 else:
-    while not Path("rawafid.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("schools.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import json
 import re
 import pandas as pd
-import rawafid as U
-import wafi
-
-records = wafi.Records()
+import schools as U
+import assistant
+records = assistant.Records()
 s0, g0 = records.students[0], records.guardians[records.students[0]["guardian_id"]]
-before = wafi.build_prompt_v1("x", s0, g0, records.facts(s0["student_id"]))["fields"]
+before = assistant.build_prompt_v1("x", s0, g0, records.facts(s0["student_id"]))["fields"]
 print(len(before), "fields in the systems lead's prompt:", ", ".join(before))
 
 # %% [markdown]
 # ## 1 · A basis and a purpose for each flow (6')
 #
-# The guardian signed an enrolment contract with Rawafid. The student is a minor: the guardian acts
+# The guardian signed an enrolment contract with a private school group with four campuses (the case
+# organisation). The student is a minor: the guardian acts
 # for them (Implementing Regulation, Article 13). The bases the law offers, in short:
 #
 # | Basis | When (Personal Data Protection Law) |
@@ -65,11 +65,11 @@ print(len(before), "fields in the systems lead's prompt:", ", ".join(before))
 
 # %%
 FLOWS = {
-    "F1 answer": "Wafi reads the child's attendance and fee records to answer the guardian's question",
-    "F2 draft": "Wafi sends a prompt to a hosted model that drafts the reply",
-    "F3 log": "Wafi keeps a log of enquiries and replies to check quality and investigate complaints",
-    "F4 cache": "Wafi caches replies to identical prompts to save model calls",
-    "F5 offers": "Wafi adds summer-camp offers to its replies",
+    "F1 answer": "The assistant reads the child's attendance and fee records to answer the guardian's question",
+    "F2 draft": "The assistant sends a prompt to a hosted model that drafts the reply",
+    "F3 log": "The assistant keeps a log of enquiries and replies to check quality and investigate complaints",
+    "F4 cache": "The assistant caches replies to identical prompts to save model calls",
+    "F5 offers": "The assistant adds summer-camp offers to its replies",
 }
 
 def bases() -> dict[str, dict]:
@@ -124,7 +124,7 @@ U.check(len(needed) <= 6, "at most six of 21 fields are needed")
 # ## 3 · The minimised prompt builder (7')
 #
 # ✏️ **Exercise** · Write `build_prompt_min(text, student, guardian, facts)` with the same return shape
-# as `wafi.build_prompt_v1`: a dict with `text` and `fields`. Put only the facts in a JSON object:
+# as `assistant.build_prompt_v1`: a dict with `text` and `fields`. Put only the facts in a JSON object:
 # `first_name` (Arabic script when the message is in Arabic), `absences_this_term`,
 # `lates_this_term`, `balance`. List the fields as `student.first_name`, the three `derived.` names and
 # `enquiry.text`.
@@ -132,9 +132,9 @@ U.check(len(needed) <= 6, "at most six of 21 fields are needed")
 # %%
 def build_prompt_min(text: str, student: dict, guardian: dict, facts: dict) -> dict:
     # BEGIN SOLUTION
-    name = (student["full_name_ar"] if wafi.is_arabic(text) else student["full_name"]).split()[0]
+    name = (student["full_name_ar"] if assistant.is_arabic(text) else student["full_name"]).split()[0]
     data = {"first_name": name, **facts}
-    prompt = ("You are Wafi, the parent-enquiry assistant of Rawafid Schools. Answer the guardian in the language "
+    prompt = ("You are the parent-enquiry assistant of a private school group. Answer the guardian in the language "
               f"of the message, using only these facts.\nFacts: {json.dumps(data, ensure_ascii=False)}\n"
               f"Guardian message: {text}")
     return {"text": prompt, "fields": ["student.first_name"] + [f"derived.{k}" for k in facts] + ["enquiry.text"]}
@@ -147,7 +147,7 @@ try:
 except NotImplementedError:
     print("(safety net: using a reference builder)")
     def builder(text, student, guardian, facts):
-        name = (student["full_name_ar"] if wafi.is_arabic(text) else student["full_name"]).split()[0]
+        name = (student["full_name_ar"] if assistant.is_arabic(text) else student["full_name"]).split()[0]
         data = {"first_name": name, **facts}
         return {"text": f"Answer in the message's language from these facts only.\nFacts: {json.dumps(data, ensure_ascii=False)}\n"
                         f"Guardian message: {text}",
@@ -162,9 +162,9 @@ print(len(before), "->", len(after), "fields")
 # carry a national ID, a mobile number or a health note.
 
 # %%
-log = U.jsonl("wafi_log.jsonl")[-10:]
-old = wafi.Wafi(records=records, model="standin")
-new = wafi.Wafi(records=records, model="standin", prompt_builder=builder)
+log = U.jsonl("assistant_log.jsonl")[-10:]
+old = assistant.Assistant(records=records, model="standin")
+new = assistant.Assistant(records=records, model="standin", prompt_builder=builder)
 ID = re.compile(r"\b[12]\d{9}\b")
 MOBILE = re.compile(r"\b05\d{8}\b")
 HEALTH = [h.split(",")[0] for h in ("asthma", "allergy", "diabetes", "epilepsy", "hearing aid", "ADHD", "migraine")]
@@ -191,13 +191,13 @@ print(len(a["prompt"]), "characters before,", len(b["prompt"]), "after")
 # ## ✱ Stretch · Consent for F5
 #
 # Write the three sentences a guardian sees before agreeing to offers: what is sent, how to stop,
-# and that saying no changes nothing about the answers Wafi gives (Article 7).
+# and that saying no changes nothing about the answers the assistant gives (Article 7).
 
 # %% [markdown]
 # ## Check yourself
 #
 # 1. Why can F3, the log, not rest on legitimate interest while it keeps health notes?
-# 2. The guardian consented to nothing about Wafi. Why may F1 still run?
+# 2. The guardian consented to nothing about the assistant. Why may F1 still run?
 # 3. Which field did you keep that is still personal data?
 #
 # <details><summary>Answers</summary>
@@ -207,5 +207,5 @@ print(len(a["prompt"]), "characters before,", len(b["prompt"]), "after")
 # 3. The child's first name, and the counts themselves: they are about an identifiable child.
 # </details>
 #
-# **Carry forward.** `build_prompt_min` is the builder of Day 3's labs (`wafi.py` copies it as
+# **Carry forward.** `build_prompt_min` is the builder of Day 3's labs (`assistant.py` copies it as
 # `build_prompt_min`).

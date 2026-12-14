@@ -1,7 +1,7 @@
 [
  {
   "id": "H1",
-  "harm": "Wafi tells one guardian another family's balance or absences, after a mobile number is matched to the wrong family",
+  "harm": "The assistant tells one guardian another family's balance or absences, after a mobile number is matched to the wrong family",
   "likelihood": 2,
   "impact": 3,
   "level": 6,
@@ -18,7 +18,7 @@
  },
  {
   "id": "H2",
-  "harm": "Wafi's log, with full prompts holding minors' national IDs and health notes, leaks at scale",
+  "harm": "The assistant's log, with full prompts holding minors' national IDs and health notes, leaks at scale",
   "likelihood": 2,
   "impact": 4,
   "level": 8,
@@ -52,7 +52,7 @@
  },
  {
   "id": "H4",
-  "harm": "Wafi states a wrong balance or absence count and a guardian acts on it",
+  "harm": "The assistant states a wrong balance or absence count and a guardian acts on it",
   "likelihood": 3,
   "impact": 2,
   "level": 6,
