@@ -211,7 +211,7 @@ Lab 1.1 · 25 min
 
 Map every field the assistant reads, sends, logs and stores on a data flow diagram.
 
-[D1_1_map_every_field.ipynb](https://sdaiaacademy.github.io/fn-106/labs/D1_1_map_every_field.ipynb)
+[D1_1_map_every_field.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_1_map_every_field.ipynb)
 
 - [ ] Run one enquiry through the instrumented Wafi (4 min)
 - [ ] List every field read, sent, logged and stored (7 min)
@@ -317,7 +317,7 @@ Lab 1.2 · 25 min
 
 Set a lawful basis and purpose for each flow and remove the fields the purpose does not need.
 
-[D1_2_set_lawful_basis.ipynb](https://sdaiaacademy.github.io/fn-106/labs/D1_2_set_lawful_basis.ipynb)
+[D1_2_set_lawful_basis.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_2_set_lawful_basis.ipynb)
 
 - [ ] Set a basis and purpose for each of the five flows (6 min)
 - [ ] Test each prompt field against the purpose (6 min)
@@ -426,7 +426,7 @@ Lab 1.3 · 25 min
 
 Pseudonymise the guardian and student records and attempt to re-identify them by linkage.
 
-[D1_3_pseudonymise_guardian_student.ipynb](https://sdaiaacademy.github.io/fn-106/labs/D1_3_pseudonymise_guardian_student.ipynb)
+[D1_3_pseudonymise_guardian_student.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_3_pseudonymise_guardian_student.ipynb)
 
 - [ ] Replace identifiers with keyed pseudonyms (6 min)
 - [ ] Join with the sports-day page on quasi-identifiers (6 min)
@@ -530,7 +530,7 @@ Lab 1.4 · 25 min
 
 Write a retention rule per store and walk a seeded breach through the PDPL breach guideline.
 
-[D1_4_write_retention_rule.ipynb](https://sdaiaacademy.github.io/fn-106/labs/D1_4_write_retention_rule.ipynb)
+[D1_4_write_retention_rule.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_4_write_retention_rule.ipynb)
 
 - [ ] Write a retention rule per store (6 min)
 - [ ] Count log rows past the rule (4 min)
@@ -689,7 +689,7 @@ Lab 2.1 · 25 min
 
 Classify the six data sets with the policy's impact categories and record the reasons.
 
-[D2_1_classify_six_data.ipynb](https://sdaiaacademy.github.io/fn-106/labs/D2_1_classify_six_data.ipynb)
+[D2_1_classify_six_data.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_1_classify_six_data.ipynb)
 
 - [ ] Read the inventory and the impact categories (4 min)
 - [ ] Assess impact category and level per set (8 min)
@@ -791,7 +791,7 @@ Lab 2.2 · 25 min
 
 Decide for each data set whether it may go to a hosted model, a locally served model or neither.
 
-[D2_2_decide_each_data.ipynb](https://sdaiaacademy.github.io/fn-106/labs/D2_2_decide_each_data.ipynb)
+[D2_2_decide_each_data.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_2_decide_each_data.ipynb)
 
 - [ ] Write the destination rule as a function (7 min)
 - [ ] Apply it to the six data sets (4 min)
@@ -897,7 +897,7 @@ Lab 2.3 · 25 min
 
 Assess a partner entity's request for attendance data against the Data Sharing Policy and draft the conditions.
 
-[D2_3_assess_partner_entity.ipynb](https://sdaiaacademy.github.io/fn-106/labs/D2_3_assess_partner_entity.ipynb)
+[D2_3_assess_partner_entity.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_3_assess_partner_entity.ipynb)
 
 - [ ] Read the request against the eight principles (6 min)
 - [ ] Mark each requested field needed or not (5 min)
@@ -999,7 +999,7 @@ Lab 2.4 · 25 min
 
 Check the licences of two candidate open-weight models and one dataset and record the use restrictions.
 
-[D2_4_check_licences_two.ipynb](https://sdaiaacademy.github.io/fn-106/labs/D2_4_check_licences_two.ipynb)
+[D2_4_check_licences_two.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_4_check_licences_two.ipynb)
 
 - [ ] Read two model cards and one dataset card (5 min)
 - [ ] Record licence, SPDX identifier and obligations (7 min)
@@ -1136,7 +1136,7 @@ Lab 3.1 · 25 min
 
 Write three checks that turn fairness, transparency and accountability into pass or fail results.
 
-[D3_1_write_three_checks.ipynb](https://sdaiaacademy.github.io/fn-106/labs/D3_1_write_three_checks.ipynb)
+[D3_1_write_three_checks.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_1_write_three_checks.ipynb)
 
 - [ ] Turn fairness into a measurable check with a threshold (8 min)
 - [ ] Turn transparency into a check on every reply (6 min)
@@ -1218,7 +1218,7 @@ Lab 3.2 · 25 min
 
 Run forty scripted enquiries in Arabic and English, compare reply quality and escalation rates, and name the bias types from the national guide that explain any gap.
 
-[D3_2_run_forty_scripted.ipynb](https://sdaiaacademy.github.io/fn-106/labs/D3_2_run_forty_scripted.ipynb)
+[D3_2_run_forty_scripted.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_2_run_forty_scripted.ipynb)
 
 - [ ] Run the forty enquiries through Wafi (6 min)
 - [ ] Score reply quality per language (6 min)
@@ -1324,7 +1324,7 @@ Lab 3.3 · 25 min
 
 Place the assistant in a risk tier and rate five harms by likelihood and impact.
 
-[D3_3_place_assistant_risk.ipynb](https://sdaiaacademy.github.io/fn-106/labs/D3_3_place_assistant_risk.ipynb)
+[D3_3_place_assistant_risk.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_3_place_assistant_risk.ipynb)
 
 - [ ] Place Wafi in an ethics risk tier with reasons (5 min)
 - [ ] Rate five harms by likelihood and impact (8 min)
@@ -1416,7 +1416,7 @@ Lab 3.4 · 25 min
 
 Draft the notice parents see and the rule that sends sensitive replies to staff.
 
-[D3_4_draft_notice_parents.ipynb](https://sdaiaacademy.github.io/fn-106/labs/D3_4_draft_notice_parents.ipynb)
+[D3_4_draft_notice_parents.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_4_draft_notice_parents.ipynb)
 
 - [ ] Draft the notice parents see (7 min)
 - [ ] Check it against the required items (4 min)
