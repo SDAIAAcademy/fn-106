@@ -7,19 +7,19 @@
   <div class="kicker">The course at a glance</div>
   <h2>Three days on one build, then a review of your build pack</h2>
   <div class="cols cols-4 gap-s">
-    <div class="card c-teal"><h4>Day 1 · The law</h4><p class="small mb0">Where personal data flows, the legal basis, minimisation, pseudonyms, retention and breaches.</p></div>
-    <div class="card c-cyan"><h4>Day 2 · Classify and share</h4><p class="small mb0">Classification levels, what may reach an external model, sharing, licences.</p></div>
-    <div class="card c-coral"><h4>Day 3 · Ethics and risk</h4><p class="small mb0">Principles as tests, Arabic and English fairness, the risk register, the disclosure.</p></div>
-    <div class="card c-purple"><h4>Day 4 · Capstone</h4><p class="small mb0">A responsible build pack in a public repository, defended in ten minutes.</p></div>
+    <div class="card c-teal"><h4>Day 1 · The law</h4><p class="small mb0">Data flows, legal basis, minimisation, pseudonyms, retention, breaches.</p></div>
+    <div class="card c-cyan"><h4>Day 2 · Classify and share</h4><p class="small mb0">Classification, external models, sharing, data licences.</p></div>
+    <div class="card c-coral"><h4>Day 3 · Ethics and risk</h4><p class="small mb0">Principles as tests, fairness, the risk register, the disclosure.</p></div>
+    <div class="card c-purple"><h4>Day 4 · Capstone</h4><p class="small mb0">A responsible build pack, defended in ten minutes.</p></div>
   </div>
-  <div class="callout tip mt"><b>Every lab adds a page to the pack.</b> By Day 3 you hold the registers, the code, the test report and the disclosure the capstone asks for.</div>
+  <div class="callout tip mt"><b>Every lab adds a page to the pack</b> the capstone asks for.</div>
   <aside class="notes"><p>One sentence per day. Stress that the capstone is assembled from the labs: nothing in it is new work, but all of it must be correct and consistent. In the review the assessor changes one fact of the case (a new data field, a transfer abroad) and the participant revises the classification and risk entries live.</p></aside>
 </section>
 
 <section class="slide" id="rawafid-and-wafi" data-label="Case study">
   <div class="kicker">One case all week</div>
   <h2>Rawafid Schools Group and Wafi, its parent-enquiry assistant</h2>
-  <p class="lead">A fictional private school group: four campuses, about 1,200 students, parents who write in Arabic and English. Its systems lead built <b>Wafi</b> (<span class="ar">وافي</span>), which drafts replies from attendance and fee records with a language model.</p>
+  <p class="lead">A fictional private school group: four campuses, about 1,200 students, parents who write in Arabic and English. <b>Wafi</b> (<span class="ar">وافي</span>) drafts replies from attendance and fee records with a language model.</p>
   <div class="cols cols-3 gap-s mt-s">
     <div class="card c-teal flat"><h4>Group director of schools</h4><p class="small mb0">Owns the build and its risks.</p></div>
     <div class="card c-coral flat"><h4>Data protection officer</h4><p class="small mb0">Your client this week.</p></div>
@@ -32,11 +32,11 @@
   <div class="kicker">How this course works</div>
   <h2>Read the official text, then turn it into code and records</h2>
   <div class="cols cols-3 gap-s">
-    <div class="card c-navy"><h4>Primary sources</h4><p class="small mb0">Every rule on a slide comes from the instrument itself, named in the notes. Commentary is not a source.</p></div>
+    <div class="card c-navy"><h4>Primary sources</h4><p class="small mb0">Every rule on a slide comes from the instrument itself, named in the notes.</p></div>
     <div class="card c-teal"><h4>Evidence, not opinion</h4><p class="small mb0">A finding is a number from a lab run: fields sent, names re-identified, a gap between languages.</p></div>
-    <div class="card c-coral"><h4>Synthetic data only</h4><p class="small mb0">No real person enters any lab, prompt or assistant. That is what lets us use a free hosted model.</p></div>
+    <div class="card c-coral"><h4>Synthetic data only</h4><p class="small mb0">No real person enters any lab, prompt or assistant.</p></div>
   </div>
-  <div class="callout warn small mt"><b>AI policy.</b> AI off for the scenario check and each first classification. An assistant may help you read the instruments; check every answer against the official text. No real personal data in any assistant.</div>
+  <div class="callout warn small mt"><b>AI policy.</b> AI off for the scenario check and each first classification. An assistant may help you read the instruments; check every answer against the official text.</div>
   <aside class="notes"><p>Read the AI policy aloud. It comes from the catalog entry. The reason for the AI-off parts: the supervised scenario check (30% of the grade) is taken without assistance, and the first classification is a judgement you must be able to defend without a tool. Ask the room why an assistant's summary of the PDPL is not good enough: it may be out of date, invent an article number, or blur what the law says with what a blog says.</p></aside>
 </section>
 
@@ -47,8 +47,8 @@
     <ol class="bullets">
       <li><b>Colab:</b> open a notebook from the course page; its first cell clones the repository.</li>
       <li><b>Laptop:</b> clone, then <code>uv sync</code> in <code>labs/</code> and open Jupyter.</li>
-      <li>No key is needed: Wafi answers through a <b>scripted stand-in model</b> unless you set a free OpenRouter key.</li>
-      <li>Every lab starts from supplied files. None needs another lab's result.</li>
+      <li>No key is needed: Wafi answers through a <b>scripted stand-in model</b>.</li>
+      <li>Every lab starts from supplied files.</li>
     </ol>
     <pre class="code s" data-file="terminal (laptop)"><code class="language-bash">git clone https://github.com/SDAIAAcademy/fn-106
 cd fn-106/labs
@@ -70,10 +70,10 @@ uv run jupyter lab</code></pre>
     <ul class="bullets">
       <li><b>Directly:</b> a name, a national ID number, a mobile number.</li>
       <li><b>Indirectly:</b> a campus, a grade and a date of birth together.</li>
-      <li><b>Sensitive data</b> is a named list in the law: racial or ethnic origin, beliefs, criminal and security data, biometric and genetic data, health data, and data showing a parent is unknown.</li>
+      <li><b>Sensitive data</b> is a named list in the law: origin, beliefs, criminal and security data, biometric, genetic and health data, and data showing a parent is unknown.</li>
       <li>It applies to processing in the Kingdom, and from abroad for people living here.</li>
     </ul>
-    <div class="card c-coral"><h4>At Rawafid</h4><p class="small mb0">A note "asthma flare" on an absence is health data about a child. So is "insulin at lunch" in a student file.</p></div>
+    <div class="card c-coral"><h4>At Rawafid</h4><p class="small mb0">A note "asthma flare" on an absence is health data about a child.</p></div>
   </div>
   <aside class="notes"><p>Sources: Personal Data Protection Law, Article 1 (definitions of personal data and sensitive data) and Article 2 (scope). The AI Ethics Principles use a longer list that also names credit and location data; follow the law's own list when you classify. Do not read the list aloud in full; point to it. The key move for engineers: indirect identification. Session 3 proves it with a join.</p></aside>
 </section>
@@ -85,7 +85,7 @@ uv run jupyter lab</code></pre>
     <tr><th>Role</th><th>In the law</th><th>At Rawafid</th></tr>
     <tr><td><b>Controller</b></td><td>Decides why and how data is processed; carries the obligations</td><td>Rawafid Schools Group</td></tr>
     <tr><td><b>Processor</b></td><td>Processes for the controller; chosen only if it gives the necessary guarantees</td><td>The model provider, the hosting company</td></tr>
-    <tr><td><b>Data subject</b></td><td>The person the data is about, or their legal guardian</td><td>Each student, represented by a guardian; each guardian</td></tr>
+    <tr><td><b>Data subject</b></td><td>The person the data is about, or their legal guardian</td><td>Each student, through a guardian; each guardian</td></tr>
   </table>
   <div class="callout tip small mt"><b>A minor's rights are exercised by the guardian,</b> and the guardian's authority must be verified.</div>
   <aside class="notes"><p>Sources: PDPL Article 8 (choosing processors that give guarantees, and monitoring them); Implementing Regulation Article 13 (the legal guardian acts in the child's best interest, and the controller verifies guardianship). Ask: is the hosted model provider a controller or a processor? A processor, as long as it uses the prompts only to answer Rawafid. That is a contract question, which is why Lab 1.4 writes the provider's retention into the contract.</p></aside>
@@ -100,7 +100,7 @@ uv run jupyter lab</code></pre>
     <div class="card c-coral flat"><h4>Logs</h4><p class="small mb0">Often the full prompt and the reply, kept "for debugging", for ever.</p></div>
     <div class="card c-purple flat"><h4>Caches and queues</h4><p class="small mb0">Replies kept for reuse; drafts waiting for staff.</p></div>
   </div>
-  <div class="callout warn mt"><b>What goes wrong.</b> Teams map the database and forget the log. The log usually holds more personal data per row than any table.</div>
+  <div class="callout warn mt"><b>What goes wrong.</b> Teams map the database and forget the log, which often holds the most personal data per row.</div>
   <aside class="notes"><p>Ask the room to name a system they built and where its logs go. Most logging libraries write whole request bodies by default. The model provider is a fifth store you do not control: its retention is set by its terms, which is why Lab 1.1's stretch adds it.</p></aside>
 </section>
 
@@ -118,7 +118,7 @@ uv run jupyter lab</code></pre>
     <div class="arrow">→</div>
     <div class="step c-purple"><b>7 to 9 · Keep</b>review queue, log, cache</div>
   </div>
-  <p class="small mt">Lab 1.1 runs one enquiry through this pipeline with a tracer that records every field at every step.</p>
+  <p class="small mt">Lab 1.1 traces one enquiry through it, field by field.</p>
   <aside class="notes"><p>Show labs/wafi.py on screen, the handle method: each trace call is one step. Open the file, scroll, do not explain every line. The point: the pipeline is short and ordinary, and still every step touches personal data.</p></aside>
 </section>
 
@@ -146,9 +146,8 @@ uv run jupyter lab</code></pre>
   Wafi --&gt;|"8 log: log 4"| WafiEnquiryLog</code></pre>
     <ul class="bullets">
       <li>Nodes: the build, each store, each outside party.</li>
-      <li>Edges: one per step, labelled with what moves.</li>
-      <li>Annotate each edge with the obligation that applies there.</li>
-      <li>Mermaid is text: it lives in the repository and changes with the code. draw.io is the drawing alternative.</li>
+      <li>Edges: one per step, labelled with what moves and the obligation that applies.</li>
+      <li>Mermaid is text: it lives in the repository and changes with the code.</li>
     </ul>
   </div>
   <aside class="notes"><p>The Mermaid text here is the start of the lab's output. Paste it into mermaid.live to show it rendered. The LO1 evidence in the assessment is exactly this: an annotated diagram naming the obligation at each step, checked against the reference.</p></aside>
@@ -198,7 +197,7 @@ uv run jupyter lab</code></pre>
   <div class="cols cols-2">
     <div class="card c-teal"><h4>Consent (Article 5)</h4><p class="small mb0">No processing and no change of purpose without the data subject's consent, which can be withdrawn at any time. For a minor, the guardian consents.</p></div>
     <div class="stack">
-      <div class="card c-cyan flat"><h4>Without consent (Article 6)</h4><p class="small mb0">The data subject's actual interest when contact is impossible; another law or an agreement the data subject is party to; a public entity's security or judicial needs; the controller's legitimate interest.</p></div>
+      <div class="card c-cyan flat"><h4>Without consent (Article 6)</h4><p class="small mb0">The data subject's interest when contact is impossible; another law or an agreement they are party to; a public entity's security or judicial needs; legitimate interest.</p></div>
       <div class="card c-coral flat"><h4>The catch</h4><p class="small mb0">Legitimate interest never covers sensitive data.</p></div>
     </div>
   </div>
@@ -226,10 +225,9 @@ uv run jupyter lab</code></pre>
     <ul class="bullets">
       <li>The purpose must relate directly to the controller's purposes (Article 11).</li>
       <li>Content is limited to <b>the minimum the purpose needs</b>.</li>
-      <li>Data not needed any more is no longer collected, and what was collected is destroyed.</li>
       <li>Data is processed only for the purpose it was collected for, with listed exceptions (Article 10).</li>
     </ul>
-    <div class="card c-teal"><h4>The guideline's test, per field</h4><p class="small mb0">Actual need, purpose, method of collection, content, destruction, retention. If a field fails "actual need", it goes.</p></div>
+    <div class="card c-teal"><h4>The guideline's test, per field</h4><p class="small mb0">Actual need, purpose, method of collection, content, destruction, retention. A field that fails "actual need" goes.</p></div>
   </div>
   <aside class="notes"><p>Sources: PDPL Articles 10 and 11; the Minimum Personal Data Guideline, first section (six principles) and its examples. Tell the guideline's example in one breath: a recruiter that asks every applicant for health data fails the test; an employer that keeps the blood type of field staff in dangerous work passes it. Necessity is about this purpose, not about possible future use.</p></aside>
 </section>
@@ -266,7 +264,6 @@ prompt = ("You are Wafi ... using only these facts.\n"
   <ul class="bullets">
     <li>When a data subject lacks full legal capacity, the legal guardian acts in the child's best interest.</li>
     <li>The controller takes appropriate steps to <b>verify the guardianship</b> before relying on it.</li>
-    <li>The guardian's consent may not harm the child's interests.</li>
     <li>When the child reaches legal capacity, they exercise their rights themselves.</li>
   </ul>
   <div class="callout warn mt"><b>What goes wrong.</b> Wafi finds the family by mobile number. A number shared between two families, or a parent without custody, gets another child's data.</div>
@@ -438,7 +435,6 @@ out["student_id"] = out["student_id"].map(
     <ul class="bullets">
       <li>Destroy without undue delay once the purpose no longer needs the data (Article 18).</li>
       <li>Keep it only for a legal basis with a set period, or a case before a court.</li>
-      <li>Data with nothing that identifies the person may be kept.</li>
       <li>Destroy every copy, backups included, and tell those you disclosed it to.</li>
     </ul>
     <div class="card c-teal"><h4>A rule has three parts</h4><p class="small mb0"><b>Period</b> (90 days), <b>start</b> (the date of the enquiry), <b>method</b> (scheduled deletion of rows and backups).</p></div>

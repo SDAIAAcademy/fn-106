@@ -14,7 +14,7 @@
 | Day 2 | Session 1 · Data classification levels | [`D2_1_classify_six_data.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_1_classify_six_data.ipynb) |
 | Day 2 | Session 2 · What may reach an external model | [`D2_2_decide_each_data.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_2_decide_each_data.ipynb) |
 | Day 2 | Session 3 · Sharing with another entity | [`D2_3_assess_partner_entity.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_3_assess_partner_entity.ipynb) |
-| Day 2 | Session 4 · Licences and provenance | [`D2_4_check_licences_two.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_4_check_licences_two.ipynb) |
+| Day 2 | Session 4 · Data licences and provenance | [`D2_4_check_licences_two.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_4_check_licences_two.ipynb) |
 | Day 3 | Session 1 · Principles into tests | [`D3_1_write_three_checks.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_1_write_three_checks.ipynb) |
 | Day 3 | Session 2 · Testing the assistant | [`D3_2_run_forty_scripted.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_2_run_forty_scripted.ipynb) |
 | Day 3 | Session 3 · Risk tier and risk register | [`D3_3_place_assistant_risk.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_3_place_assistant_risk.ipynb) |

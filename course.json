@@ -3,7 +3,7 @@
   "engine": "1",
   "id": "fn-106",
   "code": "FN-106",
-  "version": "2027.1.0",
+  "version": "2027.2.0",
   "lang": "en",
   "title": {
     "en": "Responsible Data and AI Practice in the Kingdom",
@@ -386,10 +386,10 @@
           "summary": "A request to share data is judged on purpose, minimum data, access, transparency and destruction"
         },
         {
-          "title": "Licences and provenance",
+          "title": "Data licences and provenance",
           "outcomes": [
-            "Read the licence of a model and of a dataset from its card",
-            "Record use restrictions and obligations in a licence register",
+            "Read the licence and the provenance of a dataset from its card",
+            "Record conditions, obligations and provenance in a licence register",
             "Name the national instrument that decides a given question"
           ],
           "lo": [
@@ -397,21 +397,21 @@
           ],
           "lab": {
             "id": "2.4",
-            "title": "Licences and provenance",
-            "summary": "Check the licences of two candidate open-weight models and one dataset and record the use restrictions.",
+            "title": "Data licences and provenance",
+            "summary": "Read three dataset cards, record each licence with its conditions and provenance, decide whether each fits Wafi, and name the instrument that decides six questions about the build.",
             "minutes": 25,
             "href": "D2_4_check_licences_two.ipynb",
             "steps": [
               {
-                "text": "Read two model cards and one dataset card",
+                "text": "Read three dataset cards",
                 "minutes": 5
               },
               {
-                "text": "Record licence, SPDX identifier and obligations",
+                "text": "Record licence, SPDX identifier, conditions and provenance",
                 "minutes": 7
               },
               {
-                "text": "Decide fit for Wafi per artefact",
+                "text": "Decide fit for Wafi per dataset",
                 "minutes": 5
               },
               {
@@ -419,9 +419,9 @@
                 "minutes": 8
               }
             ],
-            "stretch": "Trace where the dataset's text came from and what that adds"
+            "stretch": "Trace where a dataset's text came from and what that adds"
           },
-          "summary": "Weights, code and data each carry terms, and each instrument decides a different question"
+          "summary": "Data carries terms and a history: the Creative Commons conditions, where a dataset came from, and the instrument that decides each question"
         }
       ],
       "subtitle": "Classify each data set, decide where it may go, and check what you reuse"
@@ -435,8 +435,8 @@
         {
           "title": "Principles into tests",
           "outcomes": [
-            "Translate an ethics principle into a measurable check",
-            "Set a threshold and a pass rule for each check",
+            "Map each of the seven AI Ethics Principles to what the build must do",
+            "Translate an ethics principle into a measurable check with a threshold and a pass rule",
             "Run checks over a recorded run and read the failures"
           ],
           "lo": [
@@ -666,7 +666,7 @@
       "slot": "Licence references",
       "examples": [
         "the SPDX licence list",
-        "model and dataset cards"
+        "dataset cards"
       ]
     },
     {
@@ -769,16 +769,8 @@
           "url": "https://spdx.org/licenses/"
         },
         {
-          "title": "Qwen3-4B model card and licence (Hugging Face)",
-          "url": "https://huggingface.co/Qwen/Qwen3-4B"
-        },
-        {
-          "title": "Gemma Terms of Use (Google)",
-          "url": "https://ai.google.dev/gemma/terms"
-        },
-        {
-          "title": "Gemma 3 4B instruction-tuned model card (Hugging Face)",
-          "url": "https://huggingface.co/google/gemma-3-4b-it"
+          "title": "Creative Commons Attribution-ShareAlike 4.0 International, licence deed",
+          "url": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
           "title": "Alpaca dataset card (Hugging Face)",

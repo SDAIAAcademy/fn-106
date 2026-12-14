@@ -31,7 +31,7 @@ Participants make one small build lawful and responsible: a parent-enquiry assis
 | Unit | Title | Sessions | Slides |
 |---|---|---|---|
 | Day 1 | Personal data and the law | Where personal data flows in a build; Lawful basis and minimisation; Pseudonymisation and its limits; Rights, retention and breaches | [`slides/day1.html`](slides/day1.html) |
-| Day 2 | Classify, share and send | Data classification levels; What may reach an external model; Sharing with another entity; Licences and provenance | [`slides/day2.html`](slides/day2.html) |
+| Day 2 | Classify, share and send | Data classification levels; What may reach an external model; Sharing with another entity; Data licences and provenance | [`slides/day2.html`](slides/day2.html) |
 | Day 3 | Ethics and risk in practice | Principles into tests; Testing the assistant; Risk tier and risk register; Disclosure and human review | [`slides/day3.html`](slides/day3.html) |
 | Capstone | Capstone: the responsible build pack |  | [`slides/capstone.html`](slides/capstone.html) |
 <!-- /academy:units -->
@@ -74,7 +74,7 @@ Every lab is a notebook in `labs/`. Open it in Google Colab from the course page
 | 2.1 | Day 2 · Session 1 | Classify six data sets | [`D2_1_classify_six_data.ipynb`](labs/D2_1_classify_six_data.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_1_classify_six_data.ipynb) |
 | 2.2 | Day 2 · Session 2 | Hosted, local or neither | [`D2_2_decide_each_data.ipynb`](labs/D2_2_decide_each_data.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_2_decide_each_data.ipynb) |
 | 2.3 | Day 2 · Session 3 | A partner's data request | [`D2_3_assess_partner_entity.ipynb`](labs/D2_3_assess_partner_entity.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_3_assess_partner_entity.ipynb) |
-| 2.4 | Day 2 · Session 4 | Licences and provenance | [`D2_4_check_licences_two.ipynb`](labs/D2_4_check_licences_two.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_4_check_licences_two.ipynb) |
+| 2.4 | Day 2 · Session 4 | Data licences and provenance | [`D2_4_check_licences_two.ipynb`](labs/D2_4_check_licences_two.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_4_check_licences_two.ipynb) |
 | 3.1 | Day 3 · Session 1 | Three checks | [`D3_1_write_three_checks.ipynb`](labs/D3_1_write_three_checks.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_1_write_three_checks.ipynb) |
 | 3.2 | Day 3 · Session 2 | Forty enquiries | [`D3_2_run_forty_scripted.ipynb`](labs/D3_2_run_forty_scripted.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_2_run_forty_scripted.ipynb) |
 | 3.3 | Day 3 · Session 3 | Tier and register | [`D3_3_place_assistant_risk.ipynb`](labs/D3_3_place_assistant_risk.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_3_place_assistant_risk.ipynb) |
@@ -109,7 +109,7 @@ Each line is a capability; the examples are interchangeable.
 - **Language model for the build:** a free hosted endpoint used only with synthetic data (an OpenRouter free model), a scripted stand-in model that runs without a key, a small open-weight model served locally, for real data (not used in the labs)
 - **Personal data detection:** regular-expression rules, Presidio
 - **De-identification and linkage testing:** dataframe joins on quasi-identifiers (pandas), ARX
-- **Licence references:** the SPDX licence list, model and dataset cards
+- **Licence references:** the SPDX licence list, dataset cards
 - **Diagramming:** Mermaid, draw.io
 <!-- /academy:tools -->
 
@@ -145,9 +145,7 @@ Each line is a capability; the examples are interchangeable.
 ### Licences, cards and tools
 
 - [SPDX License List](https://spdx.org/licenses/)
-- [Qwen3-4B model card and licence (Hugging Face)](https://huggingface.co/Qwen/Qwen3-4B)
-- [Gemma Terms of Use (Google)](https://ai.google.dev/gemma/terms)
-- [Gemma 3 4B instruction-tuned model card (Hugging Face)](https://huggingface.co/google/gemma-3-4b-it)
+- [Creative Commons Attribution-ShareAlike 4.0 International, licence deed](https://creativecommons.org/licenses/by-sa/4.0/)
 - [Alpaca dataset card (Hugging Face)](https://huggingface.co/datasets/tatsu-lab/alpaca)
 - [OpenRouter models list](https://openrouter.ai/models)
 - [Presidio, personal data detection and anonymisation framework](https://presidio.dataprivacystack.org/)
