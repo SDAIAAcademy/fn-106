@@ -35,22 +35,22 @@ Slides: https://sdaiaacademy.github.io/fn-106/slides/day1.md
   - Identify the personal and sensitive data a build reads, sends, logs and stores
   - Draw a data flow diagram of an AI assistant with every store and external party
   - Name the PDPL obligation that applies at each step of the flow
-  - [Lab 1.1: Trace the assistant's personal data (25 min)](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_1_map_every_field.ipynb)
+  - [Lab 1.1: Trace the assistant's personal data](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_1_map_every_field.ipynb)
 - **Session 2: Lawful basis and minimisation**
   - Choose a legal basis and a purpose for each flow of a build
   - Test each field against the purpose and remove what it does not need
   - Rewrite a prompt builder so it sends the minimum
-  - [Lab 1.2: Lawful basis and minimum fields (25 min)](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_2_set_lawful_basis.ipynb)
+  - [Lab 1.2: Lawful basis and minimum fields](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_2_set_lawful_basis.ipynb)
 - **Session 3: Pseudonymisation and its limits**
   - Pseudonymise identifiers with a keyed hash and keep the key apart
   - Attempt re-identification by joining on quasi-identifiers
   - Generalise quasi-identifiers and measure the remaining risk
-  - [Lab 1.3: Pseudonymise, then attack (25 min)](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_3_pseudonymise_guardian_student.ipynb)
+  - [Lab 1.3: Pseudonymise, then attack](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_3_pseudonymise_guardian_student.ipynb)
 - **Session 4: Rights, retention and breaches**
   - Explain the data subject's rights and who exercises them for a minor
   - Write a retention rule per store and find what is kept too long
   - Walk a breach through notice, containment and documentation
-  - [Lab 1.4: Retention and a seeded breach (25 min)](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_4_write_retention_rule.ipynb)
+  - [Lab 1.4: Retention and a seeded breach](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_4_write_retention_rule.ipynb)
 
 ### Day 2: Classify, share and send
 
@@ -60,22 +60,22 @@ Slides: https://sdaiaacademy.github.io/fn-106/slides/day2.md
   - Assess the impact category and level of a data set's disclosure
   - Assign a classification level with an evidence-based reason
   - Spot aggregates that still reveal individuals
-  - [Lab 2.1: Classify six data sets (25 min)](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_1_classify_six_data.ipynb)
+  - [Lab 2.1: Classify six data sets](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_1_classify_six_data.ipynb)
 - **Session 2: What may reach an external model**
   - Derive a destination rule from the classification level and the data's nature
   - Apply the rule to data sets and to the fields of a prompt
   - Recognise a hosted endpoint abroad as a transfer outside the Kingdom
-  - [Lab 2.2: Hosted, local or neither (25 min)](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_2_decide_each_data.ipynb)
+  - [Lab 2.2: Hosted, local or neither](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_2_decide_each_data.ipynb)
 - **Session 3: Sharing with another entity**
   - Assess a data request against the Data Sharing Policy principles
   - Cut a request down to the minimum data its purpose needs
   - Draft the conditions under which data may be shared
-  - [Lab 2.3: A partner's data request (25 min)](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_3_assess_partner_entity.ipynb)
+  - [Lab 2.3: A partner's data request](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_3_assess_partner_entity.ipynb)
 - **Session 4: Data licences and provenance**
   - Read the licence and the provenance of a dataset from its card
   - Record conditions, obligations and provenance in a licence register
   - Name the national instrument that decides a given question
-  - [Lab 2.4: Data licences and provenance (25 min)](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_4_check_licences_two.ipynb)
+  - [Lab 2.4: Data licences and provenance](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_4_check_licences_two.ipynb)
 
 ### Day 3: Ethics and risk in practice
 
@@ -85,22 +85,22 @@ Slides: https://sdaiaacademy.github.io/fn-106/slides/day3.md
   - Map each of the seven AI Ethics Principles to what the build must do
   - Translate an ethics principle into a measurable check with a threshold and a pass rule
   - Run checks over a recorded run and read the failures
-  - [Lab 3.1: Three checks (25 min)](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_1_write_three_checks.ipynb)
+  - [Lab 3.1: Three checks](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_1_write_three_checks.ipynb)
 - **Session 2: Testing the assistant**
   - Run a scripted test set through an assistant
   - Compare reply quality and escalation rates per language
   - Name the bias types that explain a measured gap
-  - [Lab 3.2: Forty enquiries (25 min)](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_2_run_forty_scripted.ipynb)
+  - [Lab 3.2: Forty enquiries](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_2_run_forty_scripted.ipynb)
 - **Session 3: Risk tier and risk register**
   - Place an AI system in an ethics risk tier with reasons
   - Rate harms by likelihood and impact and compute the risk level
   - Write a register entry with treatment, owner and review date
-  - [Lab 3.3: Tier and register (25 min)](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_3_place_assistant_risk.ipynb)
+  - [Lab 3.3: Tier and register](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_3_place_assistant_risk.ipynb)
 - **Session 4: Disclosure and human review**
   - Draft a disclosure that names the assistant, the data and the human route
   - Write a rule that sends sensitive replies to staff
   - Test the rule for recall in both languages
-  - [Lab 3.4: Notice and routing rule (25 min)](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_4_draft_notice_parents.ipynb)
+  - [Lab 3.4: Notice and routing rule](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_4_draft_notice_parents.ipynb)
 
 ### Capstone: Capstone: the responsible build pack
 
@@ -185,4 +185,4 @@ A responsible build pack for the assistant or the participant's own build (regis
 
 SDAIA Academy · Data & AI Foundations Track · Responsible Data and AI Practice in the Kingdom
 
-Course version 2027.2.0 · engine 1.0.4 · built 2026-12-15 · commit cc4675a
+Course version 2027.2.0 · engine 1.0.5 · built 2026-12-15 · commit cc4675a

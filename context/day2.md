@@ -145,7 +145,7 @@ Lab 2.1 · 25 min
 
 Classify the six data sets with the policy's impact categories and record the reasons.
 
-[D2_1_classify_six_data.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_1_classify_six_data.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_1_classify_six_data.ipynb)
 
 - [ ] Read the inventory and the impact categories (4 min)
 - [ ] Assess impact category and level per set (8 min)
@@ -247,7 +247,7 @@ Lab 2.2 · 25 min
 
 Decide for each data set whether it may go to a hosted model, a locally served model or neither.
 
-[D2_2_decide_each_data.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_2_decide_each_data.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_2_decide_each_data.ipynb)
 
 - [ ] Write the destination rule as a function (7 min)
 - [ ] Apply it to the six data sets (4 min)
@@ -353,7 +353,7 @@ Lab 2.3 · 25 min
 
 Assess a partner entity's request for attendance data against the Data Sharing Policy and draft the conditions.
 
-[D2_3_assess_partner_entity.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_3_assess_partner_entity.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_3_assess_partner_entity.ipynb)
 
 - [ ] Read the request against the eight principles (6 min)
 - [ ] Mark each requested field needed or not (5 min)
@@ -469,7 +469,7 @@ Lab 2.4 · 25 min
 
 Read three dataset cards, record each licence with its conditions and provenance, decide whether each fits the assistant, and name the instrument that decides six questions about the build.
 
-[D2_4_check_licences_two.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_4_check_licences_two.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_4_check_licences_two.ipynb)
 
 - [ ] Read three dataset cards (5 min)
 - [ ] Record licence, SPDX identifier, conditions and provenance (7 min)

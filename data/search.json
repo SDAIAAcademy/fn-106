@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "engine": "1.0.4",
+  "engine": "1.0.5",
   "build": {
     "at": "2026-12-15T08:42:43Z",
     "version": "2027.2.0",
@@ -150,7 +150,7 @@
       "n": 16,
       "session": 1,
       "title": "Trace the assistant's personal data",
-      "text": "Lab 1.1 · 25 min Trace the assistant's personal data Map every field the assistant reads, sends, logs and stores on a data flow diagram. D1_1_map_every_field.ipynb Run one enquiry through the instrumented assistant 4 min List every field read, sent, logged and stored 7 min Flag the identifiers and the sensitive fields 4 min Draw the data flow diagram in Mermaid 5 min Name the PDPL obligation at each step 5 min ✱ Stretch: Add the hosted provider's own logs as a store you do not control",
+      "text": "Lab 1.1 · 25 min Trace the assistant's personal data Map every field the assistant reads, sends, logs and stores on a data flow diagram. Open in Colab Run one enquiry through the instrumented assistant 4 min List every field read, sent, logged and stored 7 min Flag the identifiers and the sensitive fields 4 min Draw the data flow diagram in Mermaid 5 min Name the PDPL obligation at each step 5 min ✱ Stretch: Add the hosted provider's own logs as a store you do not control",
       "href": "../slides/day1.html#lab-1-1"
     },
     {
@@ -231,7 +231,7 @@
       "n": 25,
       "session": 2,
       "title": "Lawful basis and minimum fields",
-      "text": "Lab 1.2 · 25 min Lawful basis and minimum fields Set a lawful basis and purpose for each flow and remove the fields the purpose does not need. D1_2_set_lawful_basis.ipynb Set a basis and purpose for each of the five flows 6 min Test each prompt field against the purpose 6 min Write the minimised prompt builder 7 min Check ten prompts and print the before-and-after list 6 min ✱ Stretch: Draft the consent wording for the one optional flow",
+      "text": "Lab 1.2 · 25 min Lawful basis and minimum fields Set a lawful basis and purpose for each flow and remove the fields the purpose does not need. Open in Colab Set a basis and purpose for each of the five flows 6 min Test each prompt field against the purpose 6 min Write the minimised prompt builder 7 min Check ten prompts and print the before-and-after list 6 min ✱ Stretch: Draft the consent wording for the one optional flow",
       "href": "../slides/day1.html#lab-1-2"
     },
     {
@@ -312,7 +312,7 @@
       "n": 34,
       "session": 3,
       "title": "Pseudonymise, then attack",
-      "text": "Lab 1.3 · 25 min Pseudonymise, then attack Pseudonymise the guardian and student records and attempt to re-identify them by linkage. D1_3_pseudonymise_guardian_student.ipynb Replace identifiers with keyed pseudonyms 6 min Join with the sports-day page on quasi-identifiers 6 min Measure the re-identification rate 4 min Generalise birth date and grade, measure again 6 min Record k and the residual risk 3 min ✱ Stretch: Show that an unkeyed hash of a student number is reversed by trying every number",
+      "text": "Lab 1.3 · 25 min Pseudonymise, then attack Pseudonymise the guardian and student records and attempt to re-identify them by linkage. Open in Colab Replace identifiers with keyed pseudonyms 6 min Join with the sports-day page on quasi-identifiers 6 min Measure the re-identification rate 4 min Generalise birth date and grade, measure again 6 min Record k and the residual risk 3 min ✱ Stretch: Show that an unkeyed hash of a student number is reversed by trying every number",
       "href": "../slides/day1.html#lab-1-3"
     },
     {
@@ -393,7 +393,7 @@
       "n": 43,
       "session": 4,
       "title": "Retention and a seeded breach",
-      "text": "Lab 1.4 · 25 min Retention and a seeded breach Write a retention rule per store and walk a seeded breach through the PDPL breach guideline. D1_4_write_retention_rule.ipynb Write a retention rule per store 6 min Count log rows past the rule 4 min Read the incident and size the breach 5 min Draft the notice to SDAIA with its five contents 6 min Decide the notice to guardians 4 min ✱ Stretch: Add the breach to the documentation record with its corrective actions",
+      "text": "Lab 1.4 · 25 min Retention and a seeded breach Write a retention rule per store and walk a seeded breach through the PDPL breach guideline. Open in Colab Write a retention rule per store 6 min Count log rows past the rule 4 min Read the incident and size the breach 5 min Draft the notice to SDAIA with its five contents 6 min Decide the notice to guardians 4 min ✱ Stretch: Add the breach to the documentation record with its corrective actions",
       "href": "../slides/day1.html#lab-1-4"
     },
     {
@@ -528,7 +528,7 @@
       "n": 13,
       "session": 1,
       "title": "Classify six data sets",
-      "text": "Lab 2.1 · 25 min Classify six data sets Classify the six data sets with the policy's impact categories and record the reasons. D2_1_classify_six_data.ipynb Read the inventory and the impact categories 4 min Assess impact category and level per set 8 min Map impact to level and sub-level 5 min Find the small cells in the aggregate table 5 min Record reasons in the register 3 min ✱ Stretch: Suppress the small cells and classify the aggregate table again",
+      "text": "Lab 2.1 · 25 min Classify six data sets Classify the six data sets with the policy's impact categories and record the reasons. Open in Colab Read the inventory and the impact categories 4 min Assess impact category and level per set 8 min Map impact to level and sub-level 5 min Find the small cells in the aggregate table 5 min Record reasons in the register 3 min ✱ Stretch: Suppress the small cells and classify the aggregate table again",
       "href": "../slides/day2.html#lab-2-1"
     },
     {
@@ -609,7 +609,7 @@
       "n": 22,
       "session": 2,
       "title": "Hosted, local or neither",
-      "text": "Lab 2.2 · 25 min Hosted, local or neither Decide for each data set whether it may go to a hosted model, a locally served model or neither. D2_2_decide_each_data.ipynb Write the destination rule as a function 7 min Apply it to the six data sets 4 min Apply it field by field to the assistant's prompt 6 min Check the hosted endpoint's location as a transfer 4 min Record the permitted destinations 4 min ✱ Stretch: Write the rule for the synthetic class data and say why it differs",
+      "text": "Lab 2.2 · 25 min Hosted, local or neither Decide for each data set whether it may go to a hosted model, a locally served model or neither. Open in Colab Write the destination rule as a function 7 min Apply it to the six data sets 4 min Apply it field by field to the assistant's prompt 6 min Check the hosted endpoint's location as a transfer 4 min Record the permitted destinations 4 min ✱ Stretch: Write the rule for the synthetic class data and say why it differs",
       "href": "../slides/day2.html#lab-2-2"
     },
     {
@@ -690,7 +690,7 @@
       "n": 31,
       "session": 3,
       "title": "A partner's data request",
-      "text": "Lab 2.3 · 25 min A partner's data request Assess a partner entity's request for attendance data against the Data Sharing Policy and draft the conditions. D2_3_assess_partner_entity.ipynb Read the request against the eight principles 6 min Mark each requested field needed or not 5 min Draft the conditions of sharing 6 min Build the minimised extract 5 min Check the extract for small groups 3 min ✱ Stretch: Write the destruction confirmation the partner signs",
+      "text": "Lab 2.3 · 25 min A partner's data request Assess a partner entity's request for attendance data against the Data Sharing Policy and draft the conditions. Open in Colab Read the request against the eight principles 6 min Mark each requested field needed or not 5 min Draft the conditions of sharing 6 min Build the minimised extract 5 min Check the extract for small groups 3 min ✱ Stretch: Write the destruction confirmation the partner signs",
       "href": "../slides/day2.html#lab-2-3"
     },
     {
@@ -780,7 +780,7 @@
       "n": 41,
       "session": 4,
       "title": "Data licences and provenance",
-      "text": "Lab 2.4 · 25 min Data licences and provenance Read three dataset cards, record each licence with its conditions and provenance, decide whether each fits the assistant, and name the instrument that decides six questions about the build. D2_4_check_licences_two.ipynb Read three dataset cards 5 min Record licence, SPDX identifier, conditions and provenance 7 min Decide fit for the assistant per dataset 5 min Answer six questions with the instrument that decides 8 min ✱ Stretch: Trace where a dataset's text came from and what that adds",
+      "text": "Lab 2.4 · 25 min Data licences and provenance Read three dataset cards, record each licence with its conditions and provenance, decide whether each fits the assistant, and name the instrument that decides six questions about the build. Open in Colab Read three dataset cards 5 min Record licence, SPDX identifier, conditions and provenance 7 min Decide fit for the assistant per dataset 5 min Answer six questions with the instrument that decides 8 min ✱ Stretch: Trace where a dataset's text came from and what that adds",
       "href": "../slides/day2.html#lab-2-4"
     },
     {
@@ -906,7 +906,7 @@
       "n": 12,
       "session": 1,
       "title": "Three checks",
-      "text": "Lab 3.1 · 25 min Three checks Write three checks that turn fairness, transparency and accountability into pass or fail results. D3_1_write_three_checks.ipynb Turn fairness into a measurable check with a threshold 8 min Turn transparency into a check on every reply 6 min Turn accountability into a check on the log 6 min Run all three on the recorded run 5 min ✱ Stretch: Add a fourth check for privacy: no identifier in any reply",
+      "text": "Lab 3.1 · 25 min Three checks Write three checks that turn fairness, transparency and accountability into pass or fail results. Open in Colab Turn fairness into a measurable check with a threshold 8 min Turn transparency into a check on every reply 6 min Turn accountability into a check on the log 6 min Run all three on the recorded run 5 min ✱ Stretch: Add a fourth check for privacy: no identifier in any reply",
       "href": "../slides/day3.html#lab-3-1"
     },
     {
@@ -978,7 +978,7 @@
       "n": 20,
       "session": 2,
       "title": "Forty enquiries",
-      "text": "Lab 3.2 · 25 min Forty enquiries Run forty scripted enquiries in Arabic and English, compare reply quality and escalation rates, and name the bias types from the national guide that explain any gap. D3_2_run_forty_scripted.ipynb Run the forty enquiries through the assistant 6 min Score reply quality per language 6 min Compare escalation rates per language 5 min Name the bias types that explain the gaps 5 min Write the test report rows 3 min ✱ Stretch: Rerun with the Arabic keywords added and measure the change",
+      "text": "Lab 3.2 · 25 min Forty enquiries Run forty scripted enquiries in Arabic and English, compare reply quality and escalation rates, and name the bias types from the national guide that explain any gap. Open in Colab Run the forty enquiries through the assistant 6 min Score reply quality per language 6 min Compare escalation rates per language 5 min Name the bias types that explain the gaps 5 min Write the test report rows 3 min ✱ Stretch: Rerun with the Arabic keywords added and measure the change",
       "href": "../slides/day3.html#lab-3-2"
     },
     {
@@ -1059,7 +1059,7 @@
       "n": 29,
       "session": 3,
       "title": "Tier and register",
-      "text": "Lab 3.3 · 25 min Tier and register Place the assistant in a risk tier and rate five harms by likelihood and impact. D3_3_place_assistant_risk.ipynb Place the assistant in an ethics risk tier with reasons 5 min Rate five harms by likelihood and impact 8 min Compute levels and bands 3 min Choose a treatment, owner and review date per harm 6 min Rate the residual risk again 3 min ✱ Stretch: Change one fact (replies sent without review) and redo the tier",
+      "text": "Lab 3.3 · 25 min Tier and register Place the assistant in a risk tier and rate five harms by likelihood and impact. Open in Colab Place the assistant in an ethics risk tier with reasons 5 min Rate five harms by likelihood and impact 8 min Compute levels and bands 3 min Choose a treatment, owner and review date per harm 6 min Rate the residual risk again 3 min ✱ Stretch: Change one fact (replies sent without review) and redo the tier",
       "href": "../slides/day3.html#lab-3-3"
     },
     {
@@ -1140,7 +1140,7 @@
       "n": 38,
       "session": 4,
       "title": "Notice and routing rule",
-      "text": "Lab 3.4 · 25 min Notice and routing rule Draft the notice parents see and the rule that sends sensitive replies to staff. D3_4_draft_notice_parents.ipynb Draft the notice parents see 7 min Check it against the required items 4 min Write the routing rule for sensitive replies 6 min Test the rule on the forty enquiries per language 5 min Choose your capstone build 3 min ✱ Stretch: Write the Arabic notice and check both say the same",
+      "text": "Lab 3.4 · 25 min Notice and routing rule Draft the notice parents see and the rule that sends sensitive replies to staff. Open in Colab Draft the notice parents see 7 min Check it against the required items 4 min Write the routing rule for sensitive replies 6 min Test the rule on the forty enquiries per language 5 min Choose your capstone build 3 min ✱ Stretch: Write the Arabic notice and check both say the same",
       "href": "../slides/day3.html#lab-3-4"
     },
     {

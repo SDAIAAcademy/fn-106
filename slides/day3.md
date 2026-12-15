@@ -140,7 +140,7 @@ Lab 3.1 · 25 min
 
 Write three checks that turn fairness, transparency and accountability into pass or fail results.
 
-[D3_1_write_three_checks.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_1_write_three_checks.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_1_write_three_checks.ipynb)
 
 - [ ] Turn fairness into a measurable check with a threshold (8 min)
 - [ ] Turn transparency into a check on every reply (6 min)
@@ -228,7 +228,7 @@ Lab 3.2 · 25 min
 
 Run forty scripted enquiries in Arabic and English, compare reply quality and escalation rates, and name the bias types from the national guide that explain any gap.
 
-[D3_2_run_forty_scripted.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_2_run_forty_scripted.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_2_run_forty_scripted.ipynb)
 
 - [ ] Run the forty enquiries through the assistant (6 min)
 - [ ] Score reply quality per language (6 min)
@@ -340,7 +340,7 @@ Lab 3.3 · 25 min
 
 Place the assistant in a risk tier and rate five harms by likelihood and impact.
 
-[D3_3_place_assistant_risk.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_3_place_assistant_risk.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_3_place_assistant_risk.ipynb)
 
 - [ ] Place the assistant in an ethics risk tier with reasons (5 min)
 - [ ] Rate five harms by likelihood and impact (8 min)
@@ -432,7 +432,7 @@ Lab 3.4 · 25 min
 
 Draft the notice parents see and the rule that sends sensitive replies to staff.
 
-[D3_4_draft_notice_parents.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_4_draft_notice_parents.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_4_draft_notice_parents.ipynb)
 
 - [ ] Draft the notice parents see (7 min)
 - [ ] Check it against the required items (4 min)

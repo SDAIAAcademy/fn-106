@@ -194,7 +194,7 @@ Lab 1.1 · 25 min
 
 Map every field the assistant reads, sends, logs and stores on a data flow diagram.
 
-[D1_1_map_every_field.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_1_map_every_field.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_1_map_every_field.ipynb)
 
 - [ ] Run one enquiry through the instrumented assistant (4 min)
 - [ ] List every field read, sent, logged and stored (7 min)
@@ -298,7 +298,7 @@ Lab 1.2 · 25 min
 
 Set a lawful basis and purpose for each flow and remove the fields the purpose does not need.
 
-[D1_2_set_lawful_basis.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_2_set_lawful_basis.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_2_set_lawful_basis.ipynb)
 
 - [ ] Set a basis and purpose for each of the five flows (6 min)
 - [ ] Test each prompt field against the purpose (6 min)
@@ -407,7 +407,7 @@ Lab 1.3 · 25 min
 
 Pseudonymise the guardian and student records and attempt to re-identify them by linkage.
 
-[D1_3_pseudonymise_guardian_student.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_3_pseudonymise_guardian_student.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_3_pseudonymise_guardian_student.ipynb)
 
 - [ ] Replace identifiers with keyed pseudonyms (6 min)
 - [ ] Join with the sports-day page on quasi-identifiers (6 min)
@@ -510,7 +510,7 @@ Lab 1.4 · 25 min
 
 Write a retention rule per store and walk a seeded breach through the PDPL breach guideline.
 
-[D1_4_write_retention_rule.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_4_write_retention_rule.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_4_write_retention_rule.ipynb)
 
 - [ ] Write a retention rule per store (6 min)
 - [ ] Count log rows past the rule (4 min)
