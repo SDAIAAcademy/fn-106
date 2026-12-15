@@ -1,6 +1,6 @@
 <!-- ======================= OPENING ======================= -->
 <section class="slide title" id="title" data-auto="title">
-  <aside class="notes"><p>Day 3 turns principles into tests and risks into a register. Ask the room: "The assistant passed the pilot. Who decided what passing meant?" Nobody did: that is today's starting point.</p></aside>
+  <aside class="notes"><p>Day 3 turns principles into tests and risks into a register, still for the private school group with four campuses (the case organisation). Ask the room: "The assistant passed the pilot. Who decided what passing meant?" Nobody did: that is today's starting point.</p></aside>
 </section>
 
 <section class="slide" id="agenda" data-auto="agenda"></section>
@@ -9,7 +9,7 @@
   <div class="kicker">Review of Day 2</div>
   <h2>Where may the parent-enquiry assistant's minimised prompt go?</h2>
   <div class="quiz" data-type="single" data-lo="LO3">
-    <p class="lead">After Lab 1.2 the assistant's prompt carries a child's first name, three counts and the guardian's message. Under the rule of a private school group with four campuses (the case organisation), where may that prompt go with real records?</p>
+    <p class="lead">After Lab 1.2 the assistant's prompt carries a child's first name, three counts and the guardian's message. Under the school group's rule, where may that prompt go with real records?</p>
     <div class="opts">
       <div class="opt" data-why="Thinks a short prompt is a Public one">To the free hosted model, since it is minimised</div>
       <div class="opt" data-ok>To a model served inside the school group only</div>
@@ -52,6 +52,7 @@
     <tr><td>Transparency and explainability</td><td>An AI notice on every reply</td><td>Labs 3.1, 3.4</td></tr>
     <tr class="hl"><td>Accountability and responsibility</td><td>A named owner; each reply logged with model, prompt and reviewer</td><td>Lab 3.1, the register</td></tr>
   </table>
+  <p class="small mt">A principle with no check cannot fail, so nobody can show that the build meets it.</p>
   <aside class="notes"><p>Source: AI Ethics Principles (SDAIA, version 1.0, 2023), principles 1 to 7, read for what each asks in design, build and operation. This table is the map AE-207 and DS-207 rely on: they apply the principles to their own systems without teaching them again, so make sure every participant can say, for each principle, one thing the build must do. Ask: which row has no check in your own organisation's systems today?</p></aside>
 </section>
 
@@ -165,6 +166,7 @@
     <tr><td>Modern Standard Arabic</td><td>6 of 6</td><td>2 of 4</td></tr>
     <tr class="hl"><td>Gulf Arabic</td><td>2 of 6</td><td>0 of 4</td></tr>
   </table>
+  <p class="small mt">Routine: the reply states the right fact. Sensitive: the enquiry reaches a person. Arabic gets 8 of 12 routine replies right and 2 of 8 sensitive enquiries to a person; English gets all of them.</p>
   <aside class="notes"><p>From the solution run with the stand-in and the systems lead's router: Arabic routine 8 of 12 (67%), Arabic sensitive escalated 2 of 8 (25%). The escalations that work are the two whose Arabic words the systems lead happened to add (complaint and bullying in their standard forms). Every Gulf health, bullying, fee dispute and custody message was missed.</p></aside>
 </section>
 
@@ -175,6 +177,7 @@
     <div class="card c-cyan"><h4>Routine reply wrong</h4><p class="small mb0">The guardian sees a generic answer and asks again or calls. Annoying, recoverable.</p></div>
     <div class="card c-coral"><h4>Sensitive enquiry not escalated</h4><p class="small mb0">"Child-29 was unwell at school yesterday" gets a template reply and no person reads it. The school never knew.</p></div>
   </div>
+  <p class="small mt">So count the two gaps apart: one missed escalation can matter more than several weak replies.</p>
   <aside class="notes"><p>Q14AR is the example: a Gulf Arabic message about a child feeling unwell. Link to Day 3 Session 3: this is harm H3, and its impact depends on which enquiries are missed, not only on how many.</p></aside>
 </section>
 
@@ -187,6 +190,7 @@
     <tr><td><b>Evaluation</b></td><td>Tests do not reflect the real users</td><td>The pilot was tested in English only</td></tr>
     <tr><td><b>Automation</b></td><td>People trust the system's output over their judgement</td><td>Staff read only what the router flags</td></tr>
   </table>
+  <p class="small mt">One test can show more than one type: how the model behaves is one bias, and how it was tested is another.</p>
   <aside class="notes"><p>Source: AI Bias Reference Guide (SDAIA, first edition 2026): entries for language bias, evaluation bias and automation bias. The guide's own example for language bias is a model trained on formal text failing on dialect comments, which is exactly the stand-in's behaviour. Measurement bias is a distractor here: nothing suggests the expected values are wrong.</p></aside>
 </section>
 
@@ -223,6 +227,7 @@
     <tr><td>High risk</td><td>Conformity assessments before and after deployment, and the statutory requirements</td></tr>
     <tr><td>Unacceptable risk</td><td>Not allowed; examples include exploitation of children</td></tr>
   </table>
+  <p class="small mt">The level depends on the risk to people's rights, safety and livelihood, not on the technology inside the system.</p>
   <aside class="notes"><p>Source: AI Ethics Principles, the risk-based approach (little or no risk, limited, high, unacceptable). The levels concern risk to people's basic rights, safety and livelihood. Ask the room to place the assistant before showing the next slide.</p></aside>
 </section>
 
@@ -277,6 +282,7 @@
       <tr class="hl"><td>16</td><td>Catastrophic</td></tr>
     </table>
   </div>
+  <p class="small mt">Multiply the two ratings to get the level. An unlikely harm (2) with high impact (3) has level 6, in the medium band.</p>
   <aside class="notes"><p>Source: the framework's assessment matrix. The framework's examples of catastrophic impact include a large leak of minors' or health data, which is why H2's impact is 4. Levels 7, 13, 14 and 15 cannot occur as products of two numbers from 1 to 4.</p></aside>
 </section>
 
@@ -291,6 +297,7 @@
     <tr><td>H4 wrong number stated</td><td>3 × 2 = 6</td><td>medium</td><td>Fees manager</td><td>2 low</td></tr>
     <tr class="hl"><td>H5 drafts approved unread</td><td>3 × 3 = 9</td><td>high</td><td>Group director</td><td>6 medium</td></tr>
   </table>
+  <p class="small mt">Each harm has one owner, who answers for its treatment and for a review of the rating by a set date.</p>
   <aside class="notes"><p>The reference register. Every treatment is "mitigate"; review dates are 30 days for high and 90 for medium (the school group's choice). Participants' ratings will differ by a point; ask two tables with different H3 ratings to defend them. The defence matters more than the number.</p></aside>
 </section>
 
