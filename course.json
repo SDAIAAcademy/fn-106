@@ -794,5 +794,25 @@
         }
       ]
     }
+  ],
+  "terms": [
+    "language model",
+    "prompt",
+    "personal data",
+    "sensitive data",
+    "controller",
+    "processor",
+    "data subject",
+    "legal basis",
+    "legitimate interest",
+    "minimisation",
+    "pseudonymisation",
+    "anonymisation",
+    "quasi-identifier",
+    "re-identification",
+    "k-anonymity",
+    "retention rule",
+    "breach",
+    "record of processing"
   ]
 }
