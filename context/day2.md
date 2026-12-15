@@ -1,7 +1,7 @@
 ---
 course: "Responsible Data and AI Practice in the Kingdom"
 code: "FN-106"
-version: "2027.1.0"
+version: "2027.2.0"
 deck: "day2"
 day: 2
 language: "en"
@@ -30,13 +30,13 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 - **Session 1 · Data classification levels**: Classification follows the impact of disclosure: four levels, and sub-levels inside Restricted
 - **Session 2 · What may reach an external model**: The classification level decides whether data may go to a hosted model, a locally served one, or neither
 - **Session 3 · Sharing with another entity**: A request to share data is judged on purpose, minimum data, access, transparency and destruction
-- **Session 4 · Licences and provenance**: Weights, code and data each carry terms, and each instrument decides a different question
+- **Session 4 · Data licences and provenance**: Data carries terms and a history: the Creative Commons conditions, where a dataset came from, and the instrument that decides each question
 
-#### [day2#review-day1] Which change does the most for Wafi's log?
+#### [day2#review-day1] Which change does the most for the parent-enquiry assistant's log?
 
 *Review of Day 1*
 
-**Question:** Wafi's log keeps every full prompt since the pilot began. The data protection officer can make one change this week. Which one reduces the exposure the most?
+**Question:** The assistant's log keeps every full prompt since the pilot began. The data protection officer can make one change this week. Which one reduces the exposure the most?
 
 - A. Encrypt the log file on disk
 - B. Remove the names from old rows
@@ -62,7 +62,7 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 - Data not yet classified is treated as **Restricted** until it is.
 - The level is reviewed within a month of the first classification.
 
-- **Whose policy?** The NDMO Data Classification Policy is written for public entities. Rawafid, a private group, adopts it in its own data policy; the PDPL binds it by law.
+- **Whose policy?** The NDMO Data Classification Policy is written for public entities. A private school group with four campuses (the case organisation) adopts it in its own data policy; the PDPL binds it by law.
 
 #### [day2#four-levels] The level follows the impact of unauthorised disclosure
 
@@ -103,7 +103,7 @@ The level weighs the duration of the damage, the time to recover and its scale. 
 *Combining data*
 
 - **Principle 4 · highest level of protection.** If a data set integrates parts with different levels, the highest level applies.
-- **At Rawafid.** The fee schedule (Public) joined with each family's balance (Restricted) is Restricted. So is a prompt that carries one Restricted field.
+- **At the school group.** The fee schedule (Public) joined with each family's balance (Restricted) is Restricted. So is a prompt that carries one Restricted field.
 
 #### [day2#small-cells] An aggregate table can still describe one child
 
@@ -180,7 +180,7 @@ Classify the six data sets with the policy's impact categories and record the re
 - Limit their use to data classified **Public**; check the tool's privacy, disclosure and sharing terms.
 - Data analysis with generative AI is limited to Public or open data sets.
 
-- **Rawafid's reading.** The rule covers hosted services Rawafid does not control. A model Rawafid runs itself, under the source system's access rules, may see minimised Restricted fields.
+- **The school group's reading.** The rule covers hosted services the school group does not control. A model the school group runs itself, under the source system's access rules, may see minimised Restricted fields.
 
 #### [day2#destination-rule-code] Three lines turn a level into a destination
 
@@ -234,10 +234,10 @@ Field by field, all five fields of the minimised prompt are Restricted: **local 
 
 *Checkpoint*
 
-**Question:** The systems lead pseudonymises attendance counts with a keyed hash and asks to send them to the free hosted model for a monthly summary. Under Rawafid's rule, where may they go?
+**Question:** The systems lead pseudonymises attendance counts with a keyed hash and asks to send them to the free hosted model for a monthly summary. Under the school group's rule, where may they go?
 
 - A. To the hosted model, now that they are pseudonymised
-- B. To the hosted model, because Rawafid keeps the key
+- B. To the hosted model, because the school group keeps the key
 - C. Nowhere: attendance data can never reach a model
 - D. To a locally served model only
 
@@ -251,7 +251,7 @@ Decide for each data set whether it may go to a hosted model, a locally served m
 
 - [ ] Write the destination rule as a function (7 min)
 - [ ] Apply it to the six data sets (4 min)
-- [ ] Apply it field by field to Wafi's prompt (6 min)
+- [ ] Apply it field by field to the assistant's prompt (6 min)
 - [ ] Check the hosted endpoint's location as a transfer (4 min)
 - [ ] Record the permitted destinations (4 min)
 - [ ] ✱ Stretch: Write the rule for the synthetic class data and say why it differs
@@ -319,7 +319,7 @@ Decide for each data set whether it may go to a hosted model, a locally served m
 - **k = 11** without it: no group under five
 
 - Share the district and suppress or merge the small groups before release.
-- Or compute commute bands inside Rawafid and share those instead of the district.
+- Or compute commute bands inside the school group and share those instead of the district.
 - Either way, write the choice into the conditions.
 
 #### [day2#conditions-of-sharing] Yes, on nine conditions
@@ -362,14 +362,14 @@ Assess a partner entity's request for attendance data against the Data Sharing P
 - [ ] Check the extract for small groups (3 min)
 - [ ] ✱ Stretch: Write the destruction confirmation the partner signs
 
-### Session 4: Licences and provenance
+### Session 4: Data licences and provenance
 
-#### [day2#s4] Licences and provenance
+#### [day2#s4] Data licences and provenance
 
 *Session 4*
 
-- Read the licence of a model and of a dataset from its card
-- Record use restrictions and obligations in a licence register
+- Read the licence and the provenance of a dataset from its card
+- Record conditions, obligations and provenance in a licence register
 - Name the national instrument that decides a given question
 
 #### [day2#three-things-licensed] Weights, code and data each carry their own terms
@@ -388,23 +388,37 @@ Assess a partner entity's request for attendance data against the Data Sharing P
 
 | Licence | SPDX identifier |
 | --- | --- |
-| Apache License 2.0 | `Apache-2.0` |
+| Creative Commons Attribution 4.0 | `CC-BY-4.0` |
+| Creative Commons Attribution Share Alike 4.0 | `CC-BY-SA-4.0` |
 | Creative Commons Attribution Non Commercial 4.0 | `CC-BY-NC-4.0` |
-| A vendor's own terms | `LicenseRef-` and a name |
+| Terms outside the list | `LicenseRef-` and a name |
 
 - A register, a scanner and a lawyer then mean the same thing.
-- Cards on model hubs carry a licence tag; read the licence file it points to.
+- Dataset cards carry a licence tag; read the licence it points to.
 - Record the date you checked: terms change.
 
-#### [day2#three-cards] Two models and one dataset, three different answers
+#### [day2#cc-conditions] Four conditions decide what the school group may do with a dataset
+
+*Creative Commons, in four letters*
+
+| Condition | Means | For the assistant's tuning data |
+| --- | --- | --- |
+| **BY** | Credit the makers, link the licence, say what you changed | Always possible |
+| **SA** | An adapted version you share carries the same licence | Binds a cleaned copy the school group publishes |
+| **NC** | No use aimed at commercial gain or payment | Use in a fee-charging service: no |
+| **ND** | No adapted version may be shared | No shared translation or cleaned copy |
+
+> **A licence is not a lawful basis.** It grants rights in the text; personal data inside it still falls under the PDPL.
+
+#### [day2#three-datasets] Three dataset cards, three different answers
 
 *Read in Lab 2.4*
 
-| Artefact | Licence | For Wafi |
-| --- | --- | --- |
-| Qwen3-4B (weights) | Apache-2.0 | **Yes**: keep the licence and notices |
-| Gemma 3 4B IT (weights) | Gemma Terms of Use | **Yes, with conditions**: use policy, notice file, pass restrictions on |
-| Alpaca (dataset) | CC-BY-NC-4.0 | **No**: non-commercial, English only, generated by another company's model |
+| Dataset | Licence | Provenance | For the assistant |
+| --- | --- | --- | --- |
+| A · synthetic Gulf Arabic enquiries | CC-BY-4.0 | Written from templates; no real persons | **Yes**: credit it, note changes |
+| B · bilingual school FAQ | CC-BY-SA-4.0 | Collected from school web pages; staff mobile numbers in 140 answers | **Yes, with conditions**: remove the personal data; SA on a shared copy |
+| Alpaca | CC-BY-NC-4.0 | English only; generated by another company's model | **No**: non-commercial |
 
 #### [day2#provenance] Provenance asks where the content came from, and what came with it
 
@@ -424,7 +438,7 @@ Assess a partner entity's request for attendance data against the Data Sharing P
 - Machine-readable (CSV, JSON), free of charge, no registration.
 - Released under a licence that states the conditions of reuse.
 
-- **At Rawafid.** The fee schedule can be published today. The attendance summary only after its small cells are suppressed and it is classified again. The sports-day page was published with dates of birth: Lab 1.3 showed what that cost.
+- **At the school group.** The fee schedule can be published today. The attendance summary only after its small cells are suppressed and it is classified again. The sports-day page was published with dates of birth: Lab 1.3 showed what that cost.
 
 #### [day2#which-instrument] Each instrument decides its own question
 
@@ -438,30 +452,30 @@ Assess a partner entity's request for attendance data against the Data Sharing P
 | Generative AI Guidelines | What may enter a generative AI tool, and what users are told |
 | Personal Data Protection Law | Everything about personal data, whichever policy also applies |
 
-#### [day2#check-licence] Can Rawafid tune Wafi on the dataset?
+#### [day2#check-licence] Can the school group tune the assistant on the dataset?
 
 *Checkpoint*
 
-**Question:** The systems lead finds a public instruction dataset under CC-BY-NC-4.0 and wants to tune Wafi's replies with it. Rawafid is a fee-charging private school group. What does the licence allow?
+**Question:** The systems lead finds a public instruction dataset under CC-BY-NC-4.0 and wants to tune the assistant's replies with it. The school group is private and charges fees. What does the licence allow?
 
 - A. Any use, since it is public on the hub
 - B. Any use, with attribution
-- C. No use in Rawafid's commercial service
+- C. No use in the school group's commercial service
 - D. Use only after classifying it as Public
 
-#### [day2#lab-2-4] Licences and provenance
+#### [day2#lab-2-4] Data licences and provenance
 
 Lab 2.4 · 25 min
 
-Check the licences of two candidate open-weight models and one dataset and record the use restrictions.
+Read three dataset cards, record each licence with its conditions and provenance, decide whether each fits the assistant, and name the instrument that decides six questions about the build.
 
 [D2_4_check_licences_two.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_4_check_licences_two.ipynb)
 
-- [ ] Read two model cards and one dataset card (5 min)
-- [ ] Record licence, SPDX identifier and obligations (7 min)
-- [ ] Decide fit for Wafi per artefact (5 min)
+- [ ] Read three dataset cards (5 min)
+- [ ] Record licence, SPDX identifier, conditions and provenance (7 min)
+- [ ] Decide fit for the assistant per dataset (5 min)
 - [ ] Answer six questions with the instrument that decides (8 min)
-- [ ] ✱ Stretch: Trace where the dataset's text came from and what that adds
+- [ ] ✱ Stretch: Trace where a dataset's text came from and what that adds
 
 #### [day2#wrap-up] The level decides where data may go; the purpose decides what goes
 

@@ -1,7 +1,7 @@
 ---
 course: "Responsible Data and AI Practice in the Kingdom"
 code: "FN-106"
-version: "2027.1.0"
+version: "2027.2.0"
 deck: "day1"
 day: 1
 language: "en"
@@ -27,32 +27,32 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 
 *The course at a glance*
 
-- **Day 1 · The law.** Where personal data flows, the legal basis, minimisation, pseudonyms, retention and breaches.
-- **Day 2 · Classify and share.** Classification levels, what may reach an external model, sharing, licences.
-- **Day 3 · Ethics and risk.** Principles as tests, Arabic and English fairness, the risk register, the disclosure.
-- **Day 4 · Capstone.** A responsible build pack in a public repository, defended in ten minutes.
+- **Day 1 · The law.** Data flows, legal basis, minimisation, pseudonyms, retention, breaches.
+- **Day 2 · Classify and share.** Classification, external models, sharing, data licences.
+- **Day 3 · Ethics and risk.** Principles as tests, fairness, the risk register, the disclosure.
+- **Day 4 · Capstone.** A responsible build pack, defended in ten minutes.
 
-> **Every lab adds a page to the pack.** By Day 3 you hold the registers, the code, the test report and the disclosure the capstone asks for.
+> **Every lab adds a page to the pack** the capstone asks for.
 
-#### [day1#rawafid-and-wafi] Rawafid Schools Group and Wafi, its parent-enquiry assistant
+#### [day1#school-group-and-assistant] A private school group and its parent-enquiry assistant
 
 *One case all week*
 
-A fictional private school group: four campuses, about 1,200 students, parents who write in Arabic and English. Its systems lead built **Wafi** (وافي), which drafts replies from attendance and fee records with a language model.
+A fictional private school group with four campuses (the case organisation): about 1,200 students, parents who write in Arabic and English. **The parent-enquiry assistant** (مساعد الرد على استفسارات أولياء الأمور) drafts replies from attendance and fee records with a language model.
 
 - **Group director of schools.** Owns the build and its risks.
 - **Data protection officer.** Your client this week.
-- **Systems lead.** Built Wafi fast, and it shows.
+- **Systems lead.** Built the assistant fast, and it shows.
 
 #### [day1#how-this-course-works] Read the official text, then turn it into code and records
 
 *How this course works*
 
-- **Primary sources.** Every rule on a slide comes from the instrument itself, named in the notes. Commentary is not a source.
+- **Primary sources.** Every rule on a slide comes from the instrument itself, named in the notes.
 - **Evidence, not opinion.** A finding is a number from a lab run: fields sent, names re-identified, a gap between languages.
-- **Synthetic data only.** No real person enters any lab, prompt or assistant. That is what lets us use a free hosted model.
+- **Synthetic data only.** No real person enters any lab, prompt or assistant.
 
-> **AI policy.** AI off for the scenario check and each first classification. An assistant may help you read the instruments; check every answer against the official text. No real personal data in any assistant.
+> **AI policy.** AI off for the scenario check and each first classification. An assistant may help you read the instruments; check every answer against the official text.
 
 #### [day1#setup-check] Open the labs and run the setup check before the first lab
 
@@ -60,8 +60,8 @@ A fictional private school group: four campuses, about 1,200 students, parents w
 
 1. **Colab:** open a notebook from the course page; its first cell clones the repository.
 2. **Laptop:** clone, then `uv sync` in `labs/` and open Jupyter.
-3. No key is needed: Wafi answers through a **scripted stand-in model** unless you set a free OpenRouter key.
-4. Every lab starts from supplied files. None needs another lab's result.
+3. No key is needed: the assistant answers through a **scripted stand-in model**.
+4. Every lab starts from supplied files.
 
 ```bash
 # file: terminal (laptop)
@@ -96,20 +96,20 @@ uv run jupyter lab
 
 - **Directly:** a name, a national ID number, a mobile number.
 - **Indirectly:** a campus, a grade and a date of birth together.
-- **Sensitive data** is a named list in the law: racial or ethnic origin, beliefs, criminal and security data, biometric and genetic data, health data, and data showing a parent is unknown.
+- **Sensitive data** is a named list in the law: origin, beliefs, criminal and security data, biometric, genetic and health data, and data showing a parent is unknown.
 - It applies to processing in the Kingdom, and from abroad for people living here.
 
-- **At Rawafid.** A note "asthma flare" on an absence is health data about a child. So is "insulin at lunch" in a student file.
+- **At the school group.** A note "asthma flare" on an absence is health data about a child.
 
 #### [day1#who-is-who] The controller decides, the processor acts for it, the data subject has the rights
 
 *Three roles*
 
-| Role | In the law | At Rawafid |
+| Role | In the law | At the school group |
 | --- | --- | --- |
-| **Controller** | Decides why and how data is processed; carries the obligations | Rawafid Schools Group |
+| **Controller** | Decides why and how data is processed; carries the obligations | The school group |
 | **Processor** | Processes for the controller; chosen only if it gives the necessary guarantees | The model provider, the hosting company |
-| **Data subject** | The person the data is about, or their legal guardian | Each student, represented by a guardian; each guardian |
+| **Data subject** | The person the data is about, or their legal guardian | Each student, through a guardian; each guardian |
 
 > **A minor's rights are exercised by the guardian,** and the guardian's authority must be verified.
 
@@ -122,9 +122,9 @@ uv run jupyter lab
 - **Logs.** Often the full prompt and the reply, kept "for debugging", for ever.
 - **Caches and queues.** Replies kept for reuse; drafts waiting for staff.
 
-> **What goes wrong.** Teams map the database and forget the log. The log usually holds more personal data per row than any table.
+> **What goes wrong.** Teams map the database and forget the log, which often holds the most personal data per row.
 
-#### [day1#wafi-pipeline] One parent message passes through nine steps
+#### [day1#assistant-pipeline] One parent message passes through nine steps
 
 *The build as the systems lead wrote it*
 
@@ -134,9 +134,9 @@ uv run jupyter lab
 4. **6 · Draft** back from the model
 5. **7 to 9 · Keep** review queue, log, cache
 
-Lab 1.1 runs one enquiry through this pipeline with a tracer that records every field at every step.
+Lab 1.1 traces one enquiry through it, field by field.
 
-#### [day1#twenty-one-fields] One question about absences sends 21 fields out of Rawafid
+#### [day1#twenty-one-fields] One question about absences sends 21 fields out of the school group
 
 *Measured in Lab 1.1*
 
@@ -153,17 +153,16 @@ The prompt carries the whole student record, the guardian's name, national ID an
 ```
 # file: Mermaid (part)
 flowchart LR
-  Wafi([Wafi])
+  Assistant([assistant])
   ModelProvider["model provider"]
-  WafiEnquiryLog["Wafi enquiry log"]
-  Wafi -->|"5 send prompt: send 21"| ModelProvider
-  Wafi -->|"8 log: log 4"| WafiEnquiryLog
+  AssistantEnquiryLog["assistant enquiry log"]
+  Assistant -->|"5 send prompt: send 21"| ModelProvider
+  Assistant -->|"8 log: log 4"| AssistantEnquiryLog
 ```
 
 - Nodes: the build, each store, each outside party.
-- Edges: one per step, labelled with what moves.
-- Annotate each edge with the obligation that applies there.
-- Mermaid is text: it lives in the repository and changes with the code. draw.io is the drawing alternative.
+- Edges: one per step, labelled with what moves and the obligation that applies.
+- Mermaid is text: it lives in the repository and changes with the code.
 
 #### [day1#obligations-on-the-diagram] Each step of the flow carries its own obligation
 
@@ -182,14 +181,14 @@ flowchart LR
 
 *Checkpoint*
 
-**Question:** The systems lead's data map lists the student system, the fee system and the model provider. Wafi writes every prompt to its enquiry log. What does the map miss?
+**Question:** The systems lead's data map lists the student system, the fee system and the model provider. The assistant writes every prompt to its enquiry log. What does the map miss?
 
 - A. Nothing: the provider is the only other store
 - B. The log, which holds the full prompt of every enquiry
 - C. Only debug output, which the law does not cover
 - D. The cache, but caches hold no personal data
 
-#### [day1#lab-1-1] Trace Wafi's personal data
+#### [day1#lab-1-1] Trace the assistant's personal data
 
 Lab 1.1 · 25 min
 
@@ -197,7 +196,7 @@ Map every field the assistant reads, sends, logs and stores on a data flow diagr
 
 [D1_1_map_every_field.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_1_map_every_field.ipynb)
 
-- [ ] Run one enquiry through the instrumented Wafi (4 min)
+- [ ] Run one enquiry through the instrumented assistant (4 min)
 - [ ] List every field read, sent, logged and stored (7 min)
 - [ ] Flag the identifiers and the sensitive fields (4 min)
 - [ ] Draw the data flow diagram in Mermaid (5 min)
@@ -220,12 +219,12 @@ Map every field the assistant reads, sends, logs and stores on a data flow diagr
 
 - **Consent (Article 5).** No processing and no change of purpose without the data subject's consent, which can be withdrawn at any time. For a minor, the guardian consents.
 
-- **Without consent (Article 6).** The data subject's actual interest when contact is impossible; another law or an agreement the data subject is party to; a public entity's security or judicial needs; the controller's legitimate interest.
+- **Without consent (Article 6).** The data subject's interest when contact is impossible; another law or an agreement they are party to; a public entity's security or judicial needs; legitimate interest.
 - **The catch.** Legitimate interest never covers sensitive data.
 
 #### [day1#five-flows-five-bases] Each flow gets its own basis and purpose
 
-*Wafi's five flows*
+*The assistant's five flows*
 
 | Flow | Basis | Purpose |
 | --- | --- | --- |
@@ -241,10 +240,9 @@ Map every field the assistant reads, sends, logs and stores on a data flow diagr
 
 - The purpose must relate directly to the controller's purposes (Article 11).
 - Content is limited to **the minimum the purpose needs**.
-- Data not needed any more is no longer collected, and what was collected is destroyed.
 - Data is processed only for the purpose it was collected for, with listed exceptions (Article 10).
 
-- **The guideline's test, per field.** Actual need, purpose, method of collection, content, destruction, retention. If a field fails "actual need", it goes.
+- **The guideline's test, per field.** Actual need, purpose, method of collection, content, destruction, retention. A field that fails "actual need" goes.
 
 #### [day1#field-by-field] Five of the 21 fields are needed to answer the question
 
@@ -255,8 +253,8 @@ Map every field the assistant reads, sends, logs and stores on a data flow diagr
 
 | Item | Value |
 | --- | --- |
-| Before | 678 characters |
-| After | 286 characters |
+| Before | 700 characters |
+| After | 297 characters |
 
 #### [day1#minimised-builder] Send facts, not records
 
@@ -266,7 +264,7 @@ Map every field the assistant reads, sends, logs and stores on a data flow diagr
 # file: build_prompt_min (Lab 1.2)
 name = (student["full_name_ar"] if is_arabic(text) else student["full_name"]).split()[0]
 data = {"first_name": name, **facts}   # three counts, nothing else
-prompt = ("You are Wafi ... using only these facts.\n"
+prompt = ("You are the parent-enquiry assistant ... using only these facts.\n"
           f"Facts: {json.dumps(data, ensure_ascii=False)}\n"
           f"Guardian message: {text}")
 ```
@@ -279,19 +277,18 @@ prompt = ("You are Wafi ... using only these facts.\n"
 
 - When a data subject lacks full legal capacity, the legal guardian acts in the child's best interest.
 - The controller takes appropriate steps to **verify the guardianship** before relying on it.
-- The guardian's consent may not harm the child's interests.
 - When the child reaches legal capacity, they exercise their rights themselves.
 
-> **What goes wrong.** Wafi finds the family by mobile number. A number shared between two families, or a parent without custody, gets another child's data.
+> **What goes wrong.** The assistant finds the family by mobile number. A number shared between two families, or a parent without custody, gets another child's data.
 
 #### [day1#check-basis-and-health] Can the log run on legitimate interest?
 
 *Checkpoint*
 
-**Question:** The systems lead says the enquiry log runs on Rawafid's legitimate interest in quality checks. The log keeps full prompts, health notes included. Is that basis available?
+**Question:** The systems lead says the enquiry log runs on the school group's legitimate interest in quality checks. The log keeps full prompts, health notes included. Is that basis available?
 
 - A. Yes: quality checking is a legitimate interest
-- B. Yes: the enrolment contract covers all of Wafi
+- B. Yes: the enrolment contract covers everything the assistant does
 - C. No: every flow needs the guardian's consent
 - D. No: legitimate interest excludes sensitive data
 
@@ -397,12 +394,12 @@ No single column identifies a child. Together they almost always do.
 
 *Checkpoint*
 
-**Question:** The systems lead sends a contractor the student file with names and national IDs removed and student numbers replaced by HMAC codes. Rawafid keeps the key. Under the PDPL guidelines, what is the file?
+**Question:** The systems lead sends a contractor the student file with names and national IDs removed and student numbers replaced by HMAC codes. The school group keeps the key. Under the PDPL guidelines, what is the file?
 
 - A. Personal data, because it can be linked back
 - B. Anonymous data, because no names remain
 - C. Outside the law, because the codes are encrypted
-- D. Personal data only while Rawafid holds it
+- D. Personal data only while the school group holds it
 
 #### [day1#lab-1-3] Pseudonymise, then attack
 
@@ -441,7 +438,7 @@ Pseudonymise the guardian and student records and attempt to re-identify them by
 
 **30 days** to act on a request, extendable by 30 with notice and reasons
 
-- **For Wafi.** A guardian's request covers the log and the cache, not only the student system.
+- **For the assistant.** A guardian's request covers the log and the cache, not only the student system.
 
 #### [day1#destroy-when-done] Destroy data once its purpose is met, unless a law says keep it
 
@@ -449,12 +446,11 @@ Pseudonymise the guardian and student records and attempt to re-identify them by
 
 - Destroy without undue delay once the purpose no longer needs the data (Article 18).
 - Keep it only for a legal basis with a set period, or a case before a court.
-- Data with nothing that identifies the person may be kept.
 - Destroy every copy, backups included, and tell those you disclosed it to.
 
 - **A rule has three parts.** **Period** (90 days), **start** (the date of the enquiry), **method** (scheduled deletion of rows and backups).
 
-#### [day1#log-past-its-rule] Under a 90-day rule, 78% of Wafi's log should not exist
+#### [day1#log-past-its-rule] Under a 90-day rule, 78% of the assistant's log should not exist
 
 *Measured in Lab 1.4*
 
@@ -478,7 +474,7 @@ Pseudonymise the guardian and student records and attempt to re-identify them by
 
 *What the notice to SDAIA holds*
 
-|  | Content | For Rawafid's incident |
+|  | Content | For the school group's incident |
 | --- | --- | --- |
 | 1 | What happened, when, how, and when you became aware | Log export on a shared drive; found 2026-11-09 |
 | 2 | Categories and numbers of data subjects; kinds of data | 434 students, 396 guardians; IDs, health notes |
@@ -497,7 +493,7 @@ Pseudonymise the guardian and student records and attempt to re-identify them by
 
 - **Kept in writing, up to date.** Available to the competent authority on request, and kept five years after the activity ends.
 
-#### [day1#check-seventy-two-hours] When must Rawafid have notified SDAIA?
+#### [day1#check-seventy-two-hours] When must the school group have notified SDAIA?
 
 *Checkpoint*
 

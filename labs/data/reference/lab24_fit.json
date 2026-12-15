@@ -1,11 +1,11 @@
 {
- "Qwen/Qwen3-4B": {
+ "Dataset A": {
   "fit": "yes",
-  "reason": "Apache-2.0 allows commercial use; keep the licence and notices."
+  "reason": "CC-BY-4.0 allows commercial use with credit; synthetic, with no real persons."
  },
- "google/gemma-3-4b-it": {
+ "Dataset B": {
   "fit": "yes, with conditions",
-  "reason": "Commercial use is not excluded, but the Prohibited Use Policy, the notice file and passing the restrictions on all apply."
+  "reason": "CC-BY-SA-4.0 allows commercial use, but the staff names and mobile numbers come out first (PDPL), and a shared cleaned copy keeps CC-BY-SA-4.0."
  },
  "tatsu-lab/alpaca": {
   "fit": "no",

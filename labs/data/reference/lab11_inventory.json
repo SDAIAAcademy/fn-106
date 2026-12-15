@@ -53,7 +53,7 @@
   "sent": true,
   "logged": true,
   "stored": false,
-  "where": "Wafi enquiry log; model provider; parent channel"
+  "where": "assistant enquiry log; model provider; parent channel"
  },
  {
   "field": "fees.balance",
@@ -141,7 +141,7 @@
   "sent": true,
   "logged": true,
   "stored": false,
-  "where": "Wafi enquiry log; model provider; parent channel; student information system"
+  "where": "assistant enquiry log; model provider; parent channel; student information system"
  },
  {
   "field": "guardian.national_id",
@@ -173,7 +173,7 @@
   "sent": false,
   "logged": false,
   "stored": true,
-  "where": "Wafi reply cache"
+  "where": "assistant reply cache"
  },
  {
   "field": "prompt.text",
@@ -181,7 +181,7 @@
   "sent": false,
   "logged": true,
   "stored": false,
-  "where": "Wafi enquiry log"
+  "where": "assistant enquiry log"
  },
  {
   "field": "reply.text",
@@ -189,7 +189,7 @@
   "sent": false,
   "logged": true,
   "stored": true,
-  "where": "Wafi enquiry log; Wafi reply cache; model provider"
+  "where": "assistant enquiry log; assistant reply cache; model provider"
  },
  {
   "field": "student.bus_route",

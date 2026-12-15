@@ -1,10 +1,10 @@
 {
   "v": 1,
-  "engine": "1.0.2",
+  "engine": "1.0.3",
   "build": {
-    "at": "2026-12-14T17:13:50Z",
-    "version": "2027.1.0",
-    "commit": "342b56a"
+    "at": "2026-12-15T08:42:43Z",
+    "version": "2027.2.0",
+    "commit": "cc4675a"
   },
   "lang": "en",
   "dir": "ltr",
@@ -24,17 +24,17 @@
       "n": 2,
       "session": 0,
       "title": "Three days on one build, then a review of your build pack",
-      "text": "The course at a glance Three days on one build, then a review of your build pack Day 1 · The law Where personal data flows, the legal basis, minimisation, pseudonyms, retention and breaches. Day 2 · Classify and share Classification levels, what may reach an external model, sharing, licences. Day 3 · Ethics and risk Principles as tests, Arabic and English fairness, the risk register, the disclosure. Day 4 · Capstone A responsible build pack in a public repository, defended in ten minutes. Every lab adds a page to the pack. By Day 3 you hold the registers, the code, the test report and the disclosure the capstone asks for.",
+      "text": "The course at a glance Three days on one build, then a review of your build pack Day 1 · The law Data flows, legal basis, minimisation, pseudonyms, retention, breaches. Day 2 · Classify and share Classification, external models, sharing, data licences. Day 3 · Ethics and risk Principles as tests, fairness, the risk register, the disclosure. Day 4 · Capstone A responsible build pack, defended in ten minutes. Every lab adds a page to the pack the capstone asks for.",
       "href": "../slides/day1.html#three-days-one-build"
     },
     {
       "deck": "day1",
-      "id": "rawafid-and-wafi",
+      "id": "school-group-and-assistant",
       "n": 3,
       "session": 0,
-      "title": "Rawafid Schools Group and Wafi, its parent-enquiry assistant",
-      "text": "One case all week Rawafid Schools Group and Wafi, its parent-enquiry assistant A fictional private school group: four campuses, about 1,200 students, parents who write in Arabic and English. Its systems lead built Wafi (وافي), which drafts replies from attendance and fee records with a language model. Group director of schools Owns the build and its risks. Data protection officer Your client this week. Systems lead Built Wafi fast, and it shows.",
-      "href": "../slides/day1.html#rawafid-and-wafi"
+      "title": "A private school group and its parent-enquiry assistant",
+      "text": "One case all week A private school group and its parent-enquiry assistant A fictional private school group with four campuses (the case organisation): about 1,200 students, parents who write in Arabic and English. The parent-enquiry assistant (مساعد الرد على استفسارات أولياء الأمور) drafts replies from attendance and fee records with a language model. Group director of schools Owns the build and its risks. Data protection officer Your client this week. Systems lead Built the assistant fast, and it shows.",
+      "href": "../slides/day1.html#school-group-and-assistant"
     },
     {
       "deck": "day1",
@@ -42,7 +42,7 @@
       "n": 4,
       "session": 0,
       "title": "Read the official text, then turn it into code and records",
-      "text": "How this course works Read the official text, then turn it into code and records Primary sources Every rule on a slide comes from the instrument itself, named in the notes. Commentary is not a source. Evidence, not opinion A finding is a number from a lab run: fields sent, names re-identified, a gap between languages. Synthetic data only No real person enters any lab, prompt or assistant. That is what lets us use a free hosted model. AI policy. AI off for the scenario check and each first classification. An assistant may help you read the instruments; check every answer against the official text. No real personal data in any assistant.",
+      "text": "How this course works Read the official text, then turn it into code and records Primary sources Every rule on a slide comes from the instrument itself, named in the notes. Evidence, not opinion A finding is a number from a lab run: fields sent, names re-identified, a gap between languages. Synthetic data only No real person enters any lab, prompt or assistant. AI policy. AI off for the scenario check and each first classification. An assistant may help you read the instruments; check every answer against the official text.",
       "href": "../slides/day1.html#how-this-course-works"
     },
     {
@@ -51,7 +51,7 @@
       "n": 5,
       "session": 0,
       "title": "Open the labs and run the setup check before the first lab",
-      "text": "Lab environment Open the labs and run the setup check before the first lab Colab: open a notebook from the course page; its first cell clones the repository. Laptop: clone, then uv sync in labs/ and open Jupyter. No key is needed: Wafi answers through a scripted stand-in model unless you set a free OpenRouter key. Every lab starts from supplied files. None needs another lab's result. git clone https://github.com/SDAIAAcademy/fn-106 cd fn-106/labs uv sync uv run jupyter lab",
+      "text": "Lab environment Open the labs and run the setup check before the first lab Colab: open a notebook from the course page; its first cell clones the repository. Laptop: clone, then uv sync in labs/ and open Jupyter. No key is needed: the assistant answers through a scripted stand-in model. Every lab starts from supplied files. git clone https://github.com/SDAIAAcademy/fn-106 cd fn-106/labs uv sync uv run jupyter lab",
       "href": "../slides/day1.html#setup-check"
     },
     {
@@ -78,7 +78,7 @@
       "n": 8,
       "session": 1,
       "title": "Personal data is anything that can identify a person, directly or not",
-      "text": "The law's starting point Personal data is anything that can identify a person, directly or not Directly: a name, a national ID number, a mobile number. Indirectly: a campus, a grade and a date of birth together. Sensitive data is a named list in the law: racial or ethnic origin, beliefs, criminal and security data, biometric and genetic data, health data, and data showing a parent is unknown. It applies to processing in the Kingdom, and from abroad for people living here. At Rawafid A note \"asthma flare\" on an absence is health data about a child. So is \"insulin at lunch\" in a student file.",
+      "text": "The law's starting point Personal data is anything that can identify a person, directly or not Directly: a name, a national ID number, a mobile number. Indirectly: a campus, a grade and a date of birth together. Sensitive data is a named list in the law: origin, beliefs, criminal and security data, biometric, genetic and health data, and data showing a parent is unknown. It applies to processing in the Kingdom, and from abroad for people living here. At the school group A note \"asthma flare\" on an absence is health data about a child.",
       "href": "../slides/day1.html#what-personal-data-is"
     },
     {
@@ -87,7 +87,7 @@
       "n": 9,
       "session": 1,
       "title": "The controller decides, the processor acts for it, the data subject has the rights",
-      "text": "Three roles The controller decides, the processor acts for it, the data subject has the rights Role In the law At Rawafid Controller Decides why and how data is processed; carries the obligations Rawafid Schools Group Processor Processes for the controller; chosen only if it gives the necessary guarantees The model provider, the hosting company Data subject The person the data is about, or their legal guardian Each student, represented by a guardian; each guardian A minor's rights are exercised by the guardian, and the guardian's authority must be verified.",
+      "text": "Three roles The controller decides, the processor acts for it, the data subject has the rights Role In the law At the school group Controller Decides why and how data is processed; carries the obligations The school group Processor Processes for the controller; chosen only if it gives the necessary guarantees The model provider, the hosting company Data subject The person the data is about, or their legal guardian Each student, through a guardian; each guardian A minor's rights are exercised by the guardian, and the guardian's authority must be verified.",
       "href": "../slides/day1.html#who-is-who"
     },
     {
@@ -96,25 +96,25 @@
       "n": 10,
       "session": 1,
       "title": "Prompts, logs and caches are stores of personal data too",
-      "text": "Where an AI build keeps data Prompts, logs and caches are stores of personal data too Records The systems the build reads: students, guardians, attendance, fees. Prompts Everything the build sends to the model leaves your systems. Logs Often the full prompt and the reply, kept \"for debugging\", for ever. Caches and queues Replies kept for reuse; drafts waiting for staff. What goes wrong. Teams map the database and forget the log. The log usually holds more personal data per row than any table.",
+      "text": "Where an AI build keeps data Prompts, logs and caches are stores of personal data too Records The systems the build reads: students, guardians, attendance, fees. Prompts Everything the build sends to the model leaves your systems. Logs Often the full prompt and the reply, kept \"for debugging\", for ever. Caches and queues Replies kept for reuse; drafts waiting for staff. What goes wrong. Teams map the database and forget the log, which often holds the most personal data per row.",
       "href": "../slides/day1.html#stores-you-forget"
     },
     {
       "deck": "day1",
-      "id": "wafi-pipeline",
+      "id": "assistant-pipeline",
       "n": 11,
       "session": 1,
       "title": "One parent message passes through nine steps",
-      "text": "The build as the systems lead wrote it One parent message passes through nine steps 1 · Intake mobile and message → 2 to 4 · Look up guardian, child, attendance, fees → 5 · Prompt to the model provider → 6 · Draft back from the model → 7 to 9 · Keep review queue, log, cache Lab 1.1 runs one enquiry through this pipeline with a tracer that records every field at every step.",
-      "href": "../slides/day1.html#wafi-pipeline"
+      "text": "The build as the systems lead wrote it One parent message passes through nine steps 1 · Intake mobile and message → 2 to 4 · Look up guardian, child, attendance, fees → 5 · Prompt to the model provider → 6 · Draft back from the model → 7 to 9 · Keep review queue, log, cache Lab 1.1 traces one enquiry through it, field by field.",
+      "href": "../slides/day1.html#assistant-pipeline"
     },
     {
       "deck": "day1",
       "id": "twenty-one-fields",
       "n": 12,
       "session": 1,
-      "title": "One question about absences sends 21 fields out of Rawafid",
-      "text": "Measured in Lab 1.1 One question about absences sends 21 fields out of Rawafid 21 fields in one prompt 8 of them identifiers 1 sensitive: the health notes The prompt carries the whole student record, the guardian's name, national ID and mobile, and three counts. The question needed one count.",
+      "title": "One question about absences sends 21 fields out of the school group",
+      "text": "Measured in Lab 1.1 One question about absences sends 21 fields out of the school group 21 fields in one prompt 8 of them identifiers 1 sensitive: the health notes The prompt carries the whole student record, the guardian's name, national ID and mobile, and three counts. The question needed one count.",
       "href": "../slides/day1.html#twenty-one-fields"
     },
     {
@@ -123,7 +123,7 @@
       "n": 13,
       "session": 1,
       "title": "A data flow diagram shows every place data goes and what goes there",
-      "text": "The tool for this session A data flow diagram shows every place data goes and what goes there flowchart LR Wafi([Wafi]) ModelProvider[\"model provider\"] WafiEnquiryLog[\"Wafi enquiry log\"] Wafi -->|\"5 send prompt: send 21\"| ModelProvider Wafi -->|\"8 log: log 4\"| WafiEnquiryLog Nodes: the build, each store, each outside party. Edges: one per step, labelled with what moves. Annotate each edge with the obligation that applies there. Mermaid is text: it lives in the repository and changes with the code. draw.io is the drawing alternative.",
+      "text": "The tool for this session A data flow diagram shows every place data goes and what goes there flowchart LR Assistant([assistant]) ModelProvider[\"model provider\"] AssistantEnquiryLog[\"assistant enquiry log\"] Assistant -->|\"5 send prompt: send 21\"| ModelProvider Assistant -->|\"8 log: log 4\"| AssistantEnquiryLog Nodes: the build, each store, each outside party. Edges: one per step, labelled with what moves and the obligation that applies. Mermaid is text: it lives in the repository and changes with the code.",
       "href": "../slides/day1.html#data-flow-diagram"
     },
     {
@@ -141,7 +141,7 @@
       "n": 15,
       "session": 1,
       "title": "Which store did the systems lead forget?",
-      "text": "Checkpoint Which store did the systems lead forget? The systems lead's data map lists the student system, the fee system and the model provider. Wafi writes every prompt to its enquiry log. What does the map miss? Nothing: the provider is the only other store The log, which holds the full prompt of every enquiry Only debug output, which the law does not cover The cache, but caches hold no personal data",
+      "text": "Checkpoint Which store did the systems lead forget? The systems lead's data map lists the student system, the fee system and the model provider. The assistant writes every prompt to its enquiry log. What does the map miss? Nothing: the provider is the only other store The log, which holds the full prompt of every enquiry Only debug output, which the law does not cover The cache, but caches hold no personal data",
       "href": "../slides/day1.html#check-where-data-lives"
     },
     {
@@ -149,8 +149,8 @@
       "id": "lab-1-1",
       "n": 16,
       "session": 1,
-      "title": "Trace Wafi's personal data",
-      "text": "Lab 1.1 · 25 min Trace Wafi's personal data Map every field the assistant reads, sends, logs and stores on a data flow diagram. D1_1_map_every_field.ipynb Run one enquiry through the instrumented Wafi 4 min List every field read, sent, logged and stored 7 min Flag the identifiers and the sensitive fields 4 min Draw the data flow diagram in Mermaid 5 min Name the PDPL obligation at each step 5 min ✱ Stretch: Add the hosted provider's own logs as a store you do not control",
+      "title": "Trace the assistant's personal data",
+      "text": "Lab 1.1 · 25 min Trace the assistant's personal data Map every field the assistant reads, sends, logs and stores on a data flow diagram. D1_1_map_every_field.ipynb Run one enquiry through the instrumented assistant 4 min List every field read, sent, logged and stored 7 min Flag the identifiers and the sensitive fields 4 min Draw the data flow diagram in Mermaid 5 min Name the PDPL obligation at each step 5 min ✱ Stretch: Add the hosted provider's own logs as a store you do not control",
       "href": "../slides/day1.html#lab-1-1"
     },
     {
@@ -168,7 +168,7 @@
       "n": 18,
       "session": 2,
       "title": "Consent is the default; the law lists when processing runs without it",
-      "text": "The rule and its exceptions Consent is the default; the law lists when processing runs without it Consent (Article 5) No processing and no change of purpose without the data subject's consent, which can be withdrawn at any time. For a minor, the guardian consents. Without consent (Article 6) The data subject's actual interest when contact is impossible; another law or an agreement the data subject is party to; a public entity's security or judicial needs; the controller's legitimate interest. The catch Legitimate interest never covers sensitive data.",
+      "text": "The rule and its exceptions Consent is the default; the law lists when processing runs without it Consent (Article 5) No processing and no change of purpose without the data subject's consent, which can be withdrawn at any time. For a minor, the guardian consents. Without consent (Article 6) The data subject's interest when contact is impossible; another law or an agreement they are party to; a public entity's security or judicial needs; legitimate interest. The catch Legitimate interest never covers sensitive data.",
       "href": "../slides/day1.html#consent-is-the-default"
     },
     {
@@ -177,7 +177,7 @@
       "n": 19,
       "session": 2,
       "title": "Each flow gets its own basis and purpose",
-      "text": "Wafi's five flows Each flow gets its own basis and purpose Flow Basis Purpose F1 · answer the guardian contract The enrolment contract the guardian signed F2 · draft with a model contract The provider acts as processor for F1 F3 · keep a log legitimate interest Quality and complaints, without sensitive data F4 · cache replies legitimate interest Avoid repeated model calls F5 · add summer-camp offers consent Advertising needs prior consent and a way to stop",
+      "text": "The assistant's five flows Each flow gets its own basis and purpose Flow Basis Purpose F1 · answer the guardian contract The enrolment contract the guardian signed F2 · draft with a model contract The provider acts as processor for F1 F3 · keep a log legitimate interest Quality and complaints, without sensitive data F4 · cache replies legitimate interest Avoid repeated model calls F5 · add summer-camp offers consent Advertising needs prior consent and a way to stop",
       "href": "../slides/day1.html#five-flows-five-bases"
     },
     {
@@ -186,7 +186,7 @@
       "n": 20,
       "session": 2,
       "title": "The purpose decides which fields may be collected and sent",
-      "text": "Minimisation The purpose decides which fields may be collected and sent The purpose must relate directly to the controller's purposes (Article 11). Content is limited to the minimum the purpose needs. Data not needed any more is no longer collected, and what was collected is destroyed. Data is processed only for the purpose it was collected for, with listed exceptions (Article 10). The guideline's test, per field Actual need, purpose, method of collection, content, destruction, retention. If a field fails \"actual need\", it goes.",
+      "text": "Minimisation The purpose decides which fields may be collected and sent The purpose must relate directly to the controller's purposes (Article 11). Content is limited to the minimum the purpose needs. Data is processed only for the purpose it was collected for, with listed exceptions (Article 10). The guideline's test, per field Actual need, purpose, method of collection, content, destruction, retention. A field that fails \"actual need\" goes.",
       "href": "../slides/day1.html#purpose-limits-content"
     },
     {
@@ -195,7 +195,7 @@
       "n": 21,
       "session": 2,
       "title": "Five of the 21 fields are needed to answer the question",
-      "text": "Measured in Lab 1.2 Five of the 21 fields are needed to answer the question Keep The child's first name, absences this term, late arrivals this term, the fee balance, the message. Drop: 16 fields Both national IDs, the guardian's mobile and name, date of birth, nationality, campus, section, bus route, health notes and the internal IDs. Before 678 characters After 286 characters",
+      "text": "Measured in Lab 1.2 Five of the 21 fields are needed to answer the question Keep The child's first name, absences this term, late arrivals this term, the fee balance, the message. Drop: 16 fields Both national IDs, the guardian's mobile and name, date of birth, nationality, campus, section, bus route, health notes and the internal IDs. Before 700 characters After 297 characters",
       "href": "../slides/day1.html#field-by-field"
     },
     {
@@ -204,7 +204,7 @@
       "n": 22,
       "session": 2,
       "title": "Send facts, not records",
-      "text": "The change in code Send facts, not records name = (student[\"full_name_ar\"] if is_arabic(text) else student[\"full_name\"]).split()[0] data = {\"first_name\": name, **facts} # three counts, nothing else prompt = (\"You are Wafi ... using only these facts.\\n\" f\"Facts: {json.dumps(data, ensure_ascii=False)}\\n\" f\"Guardian message: {text}\") Pattern. Compute what the question needs inside your systems; send the answer's ingredients, never the source rows.",
+      "text": "The change in code Send facts, not records name = (student[\"full_name_ar\"] if is_arabic(text) else student[\"full_name\"]).split()[0] data = {\"first_name\": name, **facts} # three counts, nothing else prompt = (\"You are the parent-enquiry assistant ... using only these facts.\\n\" f\"Facts: {json.dumps(data, ensure_ascii=False)}\\n\" f\"Guardian message: {text}\") Pattern. Compute what the question needs inside your systems; send the answer's ingredients, never the source rows.",
       "href": "../slides/day1.html#minimised-builder"
     },
     {
@@ -213,7 +213,7 @@
       "n": 23,
       "session": 2,
       "title": "For a child, the guardian consents and exercises the rights",
-      "text": "A school's special case For a child, the guardian consents and exercises the rights When a data subject lacks full legal capacity, the legal guardian acts in the child's best interest. The controller takes appropriate steps to verify the guardianship before relying on it. The guardian's consent may not harm the child's interests. When the child reaches legal capacity, they exercise their rights themselves. What goes wrong. Wafi finds the family by mobile number. A number shared between two families, or a parent without custody, gets another child's data.",
+      "text": "A school's special case For a child, the guardian consents and exercises the rights When a data subject lacks full legal capacity, the legal guardian acts in the child's best interest. The controller takes appropriate steps to verify the guardianship before relying on it. When the child reaches legal capacity, they exercise their rights themselves. What goes wrong. The assistant finds the family by mobile number. A number shared between two families, or a parent without custody, gets another child's data.",
       "href": "../slides/day1.html#children-and-guardians"
     },
     {
@@ -222,7 +222,7 @@
       "n": 24,
       "session": 2,
       "title": "Can the log run on legitimate interest?",
-      "text": "Checkpoint Can the log run on legitimate interest? The systems lead says the enquiry log runs on Rawafid's legitimate interest in quality checks. The log keeps full prompts, health notes included. Is that basis available? Yes: quality checking is a legitimate interest Yes: the enrolment contract covers all of Wafi No: every flow needs the guardian's consent No: legitimate interest excludes sensitive data",
+      "text": "Checkpoint Can the log run on legitimate interest? The systems lead says the enquiry log runs on the school group's legitimate interest in quality checks. The log keeps full prompts, health notes included. Is that basis available? Yes: quality checking is a legitimate interest Yes: the enrolment contract covers everything the assistant does No: every flow needs the guardian's consent No: legitimate interest excludes sensitive data",
       "href": "../slides/day1.html#check-basis-and-health"
     },
     {
@@ -303,7 +303,7 @@
       "n": 33,
       "session": 3,
       "title": "Is the contractor's file still personal data?",
-      "text": "Checkpoint Is the contractor's file still personal data? The systems lead sends a contractor the student file with names and national IDs removed and student numbers replaced by HMAC codes. Rawafid keeps the key. Under the PDPL guidelines, what is the file? Personal data, because it can be linked back Anonymous data, because no names remain Outside the law, because the codes are encrypted Personal data only while Rawafid holds it",
+      "text": "Checkpoint Is the contractor's file still personal data? The systems lead sends a contractor the student file with names and national IDs removed and student numbers replaced by HMAC codes. The school group keeps the key. Under the PDPL guidelines, what is the file? Personal data, because it can be linked back Anonymous data, because no names remain Outside the law, because the codes are encrypted Personal data only while the school group holds it",
       "href": "../slides/day1.html#check-hashed-id"
     },
     {
@@ -330,7 +330,7 @@
       "n": 36,
       "session": 4,
       "title": "Five rights, answered within 30 days",
-      "text": "What the data subject may ask Five rights, answered within 30 days To be told the legal basis and purpose. To access their data. To obtain it in a readable, clear format. To have it corrected, completed or updated. To have it destroyed when no longer needed. 30 days to act on a request, extendable by 30 with notice and reasons For Wafi A guardian's request covers the log and the cache, not only the student system.",
+      "text": "What the data subject may ask Five rights, answered within 30 days To be told the legal basis and purpose. To access their data. To obtain it in a readable, clear format. To have it corrected, completed or updated. To have it destroyed when no longer needed. 30 days to act on a request, extendable by 30 with notice and reasons For the assistant A guardian's request covers the log and the cache, not only the student system.",
       "href": "../slides/day1.html#five-rights"
     },
     {
@@ -339,7 +339,7 @@
       "n": 37,
       "session": 4,
       "title": "Destroy data once its purpose is met, unless a law says keep it",
-      "text": "Retention Destroy data once its purpose is met, unless a law says keep it Destroy without undue delay once the purpose no longer needs the data (Article 18). Keep it only for a legal basis with a set period, or a case before a court. Data with nothing that identifies the person may be kept. Destroy every copy, backups included, and tell those you disclosed it to. A rule has three parts Period (90 days), start (the date of the enquiry), method (scheduled deletion of rows and backups).",
+      "text": "Retention Destroy data once its purpose is met, unless a law says keep it Destroy without undue delay once the purpose no longer needs the data (Article 18). Keep it only for a legal basis with a set period, or a case before a court. Destroy every copy, backups included, and tell those you disclosed it to. A rule has three parts Period (90 days), start (the date of the enquiry), method (scheduled deletion of rows and backups).",
       "href": "../slides/day1.html#destroy-when-done"
     },
     {
@@ -347,8 +347,8 @@
       "id": "log-past-its-rule",
       "n": 38,
       "session": 4,
-      "title": "Under a 90-day rule, 78% of Wafi's log should not exist",
-      "text": "Measured in Lab 1.4 Under a 90-day rule, 78% of Wafi's log should not exist 1,027 of 1,315 log rows older than 90 days The oldest row is from the pilot's first week, 2025-09-14. Each row holds a full prompt: a child's record. The rule is 60 days for complaints to arrive plus 30 to investigate them.",
+      "title": "Under a 90-day rule, 78% of the assistant's log should not exist",
+      "text": "Measured in Lab 1.4 Under a 90-day rule, 78% of the assistant's log should not exist 1,027 of 1,315 log rows older than 90 days The oldest row is from the pilot's first week, 2025-09-14. Each row holds a full prompt: a child's record. The rule is 60 days for complaints to arrive plus 30 to investigate them.",
       "href": "../slides/day1.html#log-past-its-rule"
     },
     {
@@ -366,7 +366,7 @@
       "n": 40,
       "session": 4,
       "title": "Five contents, written while the clock runs",
-      "text": "What the notice to SDAIA holds Five contents, written while the clock runs Content For Rawafid's incident 1 What happened, when, how, and when you became aware Log export on a shared drive; found 2026-11-09 2 Categories and numbers of data subjects; kinds of data 434 students, 396 guardians; IDs, health notes 3 Risks, remedial actions, measures against recurrence Link removed; prompts minimised; log at 90 days 4 Whether data subjects are or will be notified Yes, without undue delay 5 Contact of the controller or its DPO Data protection officer",
+      "text": "What the notice to SDAIA holds Five contents, written while the clock runs Content For the school group's incident 1 What happened, when, how, and when you became aware Log export on a shared drive; found 2026-11-09 2 Categories and numbers of data subjects; kinds of data 434 students, 396 guardians; IDs, health notes 3 Risks, remedial actions, measures against recurrence Link removed; prompts minimised; log at 90 days 4 Whether data subjects are or will be notified Yes, without undue delay 5 Contact of the controller or its DPO Data protection officer",
       "href": "../slides/day1.html#five-contents"
     },
     {
@@ -383,8 +383,8 @@
       "id": "check-seventy-two-hours",
       "n": 42,
       "session": 4,
-      "title": "When must Rawafid have notified SDAIA?",
-      "text": "Checkpoint When must Rawafid have notified SDAIA? The export went on the shared drive on 2026-10-21. The systems lead found the public link and told the DPO on 2026-11-09. Harm to the children is expected. By when must SDAIA be notified? By 2026-10-24, three days after the upload When the investigation is finished Within 72 hours of 2026-11-09, so by 2026-11-12 Only if someone is shown to have misused the data",
+      "title": "When must the school group have notified SDAIA?",
+      "text": "Checkpoint When must the school group have notified SDAIA? The export went on the shared drive on 2026-10-21. The systems lead found the public link and told the DPO on 2026-11-09. Harm to the children is expected. By when must SDAIA be notified? By 2026-10-24, three days after the upload When the investigation is finished Within 72 hours of 2026-11-09, so by 2026-11-12 Only if someone is shown to have misused the data",
       "href": "../slides/day1.html#check-seventy-two-hours"
     },
     {
@@ -429,7 +429,7 @@
       "n": 2,
       "session": 0,
       "title": "Classify, share and send",
-      "text": "Today Classify, share and send Session 1 · Data classification levels Classification follows the impact of disclosure: four levels, and sub-levels inside Restricted Session 2 · What may reach an external model The classification level decides whether data may go to a hosted model, a locally served one, or neither Session 3 · Sharing with another entity A request to share data is judged on purpose, minimum data, access, transparency and destruction Session 4 · Licences and provenance Weights, code and data each carry terms, and each instrument decides a different question",
+      "text": "Today Classify, share and send Session 1 · Data classification levels Classification follows the impact of disclosure: four levels, and sub-levels inside Restricted Session 2 · What may reach an external model The classification level decides whether data may go to a hosted model, a locally served one, or neither Session 3 · Sharing with another entity A request to share data is judged on purpose, minimum data, access, transparency and destruction Session 4 · Data licences and provenance Data carries terms and a history: the Creative Commons conditions, where a dataset came from, and the instrument that decides each question",
       "href": "../slides/day2.html#agenda"
     },
     {
@@ -437,8 +437,8 @@
       "id": "review-day1",
       "n": 3,
       "session": 0,
-      "title": "Which change does the most for Wafi's log?",
-      "text": "Review of Day 1 Which change does the most for Wafi's log? Wafi's log keeps every full prompt since the pilot began. The data protection officer can make one change this week. Which one reduces the exposure the most? Encrypt the log file on disk Remove the names from old rows Send minimised prompts and delete rows past 90 days Add the log to the privacy notice",
+      "title": "Which change does the most for the parent-enquiry assistant's log?",
+      "text": "Review of Day 1 Which change does the most for the parent-enquiry assistant's log? The assistant's log keeps every full prompt since the pilot began. The data protection officer can make one change this week. Which one reduces the exposure the most? Encrypt the log file on disk Remove the names from old rows Send minimised prompts and delete rows past 90 days Add the log to the privacy notice",
       "href": "../slides/day2.html#review-day1"
     },
     {
@@ -456,7 +456,7 @@
       "n": 5,
       "session": 1,
       "title": "A classification level is a decision about handling, made once",
-      "text": "What classification is for A classification level is a decision about handling, made once Every data set gets a level when it is created or received. The level decides access, storage, sharing, publication and, today, which model may see it. Data not yet classified is treated as Restricted until it is. The level is reviewed within a month of the first classification. Whose policy? The NDMO Data Classification Policy is written for public entities. Rawafid, a private group, adopts it in its own data policy; the PDPL binds it by law.",
+      "text": "What classification is for A classification level is a decision about handling, made once Every data set gets a level when it is created or received. The level decides access, storage, sharing, publication and, today, which model may see it. Data not yet classified is treated as Restricted until it is. The level is reviewed within a month of the first classification. Whose policy? The NDMO Data Classification Policy is written for public entities. A private school group with four campuses (the case organisation) adopts it in its own data policy; the PDPL binds it by law.",
       "href": "../slides/day2.html#why-classify"
     },
     {
@@ -492,7 +492,7 @@
       "n": 9,
       "session": 1,
       "title": "A set built from several levels takes the highest of them",
-      "text": "Combining data A set built from several levels takes the highest of them Principle 4 · highest level of protection If a data set integrates parts with different levels, the highest level applies. At Rawafid The fee schedule (Public) joined with each family's balance (Restricted) is Restricted. So is a prompt that carries one Restricted field.",
+      "text": "Combining data A set built from several levels takes the highest of them Principle 4 · highest level of protection If a data set integrates parts with different levels, the highest level applies. At the school group The fee schedule (Public) joined with each family's balance (Restricted) is Restricted. So is a prompt that carries one Restricted field.",
       "href": "../slides/day2.html#highest-level-wins"
     },
     {
@@ -555,7 +555,7 @@
       "n": 16,
       "session": 2,
       "title": "Generative AI tools get Public data only",
-      "text": "What the guidelines say Generative AI tools get Public data only The Generative AI Guidelines for Government: do not enter data classified Restricted or higher into generative AI tools. Limit their use to data classified Public; check the tool's privacy, disclosure and sharing terms. Data analysis with generative AI is limited to Public or open data sets. Rawafid's reading The rule covers hosted services Rawafid does not control. A model Rawafid runs itself, under the source system's access rules, may see minimised Restricted fields.",
+      "text": "What the guidelines say Generative AI tools get Public data only The Generative AI Guidelines for Government: do not enter data classified Restricted or higher into generative AI tools. Limit their use to data classified Public; check the tool's privacy, disclosure and sharing terms. Data analysis with generative AI is limited to Public or open data sets. The school group's reading The rule covers hosted services the school group does not control. A model the school group runs itself, under the source system's access rules, may see minimised Restricted fields.",
       "href": "../slides/day2.html#genai-guideline-rule"
     },
     {
@@ -600,7 +600,7 @@
       "n": 21,
       "session": 2,
       "title": "Does pseudonymising open the hosted route?",
-      "text": "Checkpoint Does pseudonymising open the hosted route? The systems lead pseudonymises attendance counts with a keyed hash and asks to send them to the free hosted model for a monthly summary. Under Rawafid's rule, where may they go? To the hosted model, now that they are pseudonymised To the hosted model, because Rawafid keeps the key Nowhere: attendance data can never reach a model To a locally served model only",
+      "text": "Checkpoint Does pseudonymising open the hosted route? The systems lead pseudonymises attendance counts with a keyed hash and asks to send them to the free hosted model for a monthly summary. Under the school group's rule, where may they go? To the hosted model, now that they are pseudonymised To the hosted model, because the school group keeps the key Nowhere: attendance data can never reach a model To a locally served model only",
       "href": "../slides/day2.html#check-pseudonymised-hosted"
     },
     {
@@ -609,7 +609,7 @@
       "n": 22,
       "session": 2,
       "title": "Hosted, local or neither",
-      "text": "Lab 2.2 · 25 min Hosted, local or neither Decide for each data set whether it may go to a hosted model, a locally served model or neither. D2_2_decide_each_data.ipynb Write the destination rule as a function 7 min Apply it to the six data sets 4 min Apply it field by field to Wafi's prompt 6 min Check the hosted endpoint's location as a transfer 4 min Record the permitted destinations 4 min ✱ Stretch: Write the rule for the synthetic class data and say why it differs",
+      "text": "Lab 2.2 · 25 min Hosted, local or neither Decide for each data set whether it may go to a hosted model, a locally served model or neither. D2_2_decide_each_data.ipynb Write the destination rule as a function 7 min Apply it to the six data sets 4 min Apply it field by field to the assistant's prompt 6 min Check the hosted endpoint's location as a transfer 4 min Record the permitted destinations 4 min ✱ Stretch: Write the rule for the synthetic class data and say why it differs",
       "href": "../slides/day2.html#lab-2-2"
     },
     {
@@ -663,7 +663,7 @@
       "n": 28,
       "session": 3,
       "title": "The field the study needs most makes the smallest groups",
-      "text": "The trade-off in the extract The field the study needs most makes the smallest groups k = 2 with the district: 4 of 96 groups under five k = 11 without it: no group under five Share the district and suppress or merge the small groups before release. Or compute commute bands inside Rawafid and share those instead of the district. Either way, write the choice into the conditions.",
+      "text": "The trade-off in the extract The field the study needs most makes the smallest groups k = 2 with the district: 4 of 96 groups under five k = 11 without it: no group under five Share the district and suppress or merge the small groups before release. Or compute commute bands inside the school group and share those instead of the district. Either way, write the choice into the conditions.",
       "href": "../slides/day2.html#district-trade-off"
     },
     {
@@ -698,8 +698,8 @@
       "id": "s4",
       "n": 32,
       "session": 4,
-      "title": "Licences and provenance",
-      "text": "Session 4 Licences and provenance Read the licence of a model and of a dataset from its card Record use restrictions and obligations in a licence register Name the national instrument that decides a given question 04",
+      "title": "Data licences and provenance",
+      "text": "Session 4 Data licences and provenance Read the licence and the provenance of a dataset from its card Record conditions, obligations and provenance in a licence register Name the national instrument that decides a given question 04",
       "href": "../slides/day2.html#s4"
     },
     {
@@ -717,22 +717,31 @@
       "n": 34,
       "session": 4,
       "title": "An SPDX identifier names one exact licence text",
-      "text": "A shared vocabulary An SPDX identifier names one exact licence text Licence SPDX identifier Apache License 2.0 Apache-2.0 Creative Commons Attribution Non Commercial 4.0 CC-BY-NC-4.0 A vendor's own terms LicenseRef- and a name A register, a scanner and a lawyer then mean the same thing. Cards on model hubs carry a licence tag; read the licence file it points to. Record the date you checked: terms change.",
+      "text": "A shared vocabulary An SPDX identifier names one exact licence text Licence SPDX identifier Creative Commons Attribution 4.0 CC-BY-4.0 Creative Commons Attribution Share Alike 4.0 CC-BY-SA-4.0 Creative Commons Attribution Non Commercial 4.0 CC-BY-NC-4.0 Terms outside the list LicenseRef- and a name A register, a scanner and a lawyer then mean the same thing. Dataset cards carry a licence tag; read the licence it points to. Record the date you checked: terms change.",
       "href": "../slides/day2.html#spdx"
     },
     {
       "deck": "day2",
-      "id": "three-cards",
+      "id": "cc-conditions",
       "n": 35,
       "session": 4,
-      "title": "Two models and one dataset, three different answers",
-      "text": "Read in Lab 2.4 Two models and one dataset, three different answers Artefact Licence For Wafi Qwen3-4B (weights) Apache-2.0 Yes : keep the licence and notices Gemma 3 4B IT (weights) Gemma Terms of Use Yes, with conditions : use policy, notice file, pass restrictions on Alpaca (dataset) CC-BY-NC-4.0 No : non-commercial, English only, generated by another company's model",
-      "href": "../slides/day2.html#three-cards"
+      "title": "Four conditions decide what the school group may do with a dataset",
+      "text": "Creative Commons, in four letters Four conditions decide what the school group may do with a dataset Condition Means For the assistant's tuning data BY Credit the makers, link the licence, say what you changed Always possible SA An adapted version you share carries the same licence Binds a cleaned copy the school group publishes NC No use aimed at commercial gain or payment Use in a fee-charging service: no ND No adapted version may be shared No shared translation or cleaned copy A licence is not a lawful basis. It grants rights in the text; personal data inside it still falls under the PDPL.",
+      "href": "../slides/day2.html#cc-conditions"
+    },
+    {
+      "deck": "day2",
+      "id": "three-datasets",
+      "n": 36,
+      "session": 4,
+      "title": "Three dataset cards, three different answers",
+      "text": "Read in Lab 2.4 Three dataset cards, three different answers Dataset Licence Provenance For the assistant A · synthetic Gulf Arabic enquiries CC-BY-4.0 Written from templates; no real persons Yes : credit it, note changes B · bilingual school FAQ CC-BY-SA-4.0 Collected from school web pages; staff mobile numbers in 140 answers Yes, with conditions : remove the personal data; SA on a shared copy Alpaca CC-BY-NC-4.0 English only; generated by another company's model No : non-commercial",
+      "href": "../slides/day2.html#three-datasets"
     },
     {
       "deck": "day2",
       "id": "provenance",
-      "n": 36,
+      "n": 37,
       "session": 4,
       "title": "Provenance asks where the content came from, and what came with it",
       "text": "Beyond the licence Provenance asks where the content came from, and what came with it Who made it , from what: a dataset generated by another model may carry that model's terms and errors. Which languages : an English-only dataset will not teach Gulf Arabic replies. What is inside : personal data in training text is still personal data. When you checked , and where the record of it lives.",
@@ -741,16 +750,16 @@
     {
       "deck": "day2",
       "id": "open-data",
-      "n": 37,
+      "n": 38,
       "session": 4,
       "title": "Publishing open data means classifying it Public first, then licensing it",
-      "text": "Licences in the other direction Publishing open data means classifying it Public first, then licensing it Open data is a subset of Public data: classify first, publish second. Open by default, unless the data needs protection. Machine-readable (CSV, JSON), free of charge, no registration. Released under a licence that states the conditions of reuse. At Rawafid The fee schedule can be published today. The attendance summary only after its small cells are suppressed and it is classified again. The sports-day page was published with dates of birth: Lab 1.3 showed what that cost.",
+      "text": "Licences in the other direction Publishing open data means classifying it Public first, then licensing it Open data is a subset of Public data: classify first, publish second. Open by default, unless the data needs protection. Machine-readable (CSV, JSON), free of charge, no registration. Released under a licence that states the conditions of reuse. At the school group The fee schedule can be published today. The attendance summary only after its small cells are suppressed and it is classified again. The sports-day page was published with dates of birth: Lab 1.3 showed what that cost.",
       "href": "../slides/day2.html#open-data"
     },
     {
       "deck": "day2",
       "id": "which-instrument",
-      "n": 38,
+      "n": 39,
       "session": 4,
       "title": "Each instrument decides its own question",
       "text": "Closing the day Each instrument decides its own question Instrument Decides Data Classification Policy The level of a data set, and who reviews it Data Sharing Policy Whether and on what conditions data goes to another entity Open Data Policy How Public data is released for anyone to reuse Generative AI Guidelines What may enter a generative AI tool, and what users are told Personal Data Protection Law Everything about personal data, whichever policy also applies",
@@ -759,25 +768,25 @@
     {
       "deck": "day2",
       "id": "check-licence",
-      "n": 39,
+      "n": 40,
       "session": 4,
-      "title": "Can Rawafid tune Wafi on the dataset?",
-      "text": "Checkpoint Can Rawafid tune Wafi on the dataset? The systems lead finds a public instruction dataset under CC-BY-NC-4.0 and wants to tune Wafi's replies with it. Rawafid is a fee-charging private school group. What does the licence allow? Any use, since it is public on the hub Any use, with attribution No use in Rawafid's commercial service Use only after classifying it as Public",
+      "title": "Can the school group tune the assistant on the dataset?",
+      "text": "Checkpoint Can the school group tune the assistant on the dataset? The systems lead finds a public instruction dataset under CC-BY-NC-4.0 and wants to tune the assistant's replies with it. The school group is private and charges fees. What does the licence allow? Any use, since it is public on the hub Any use, with attribution No use in the school group's commercial service Use only after classifying it as Public",
       "href": "../slides/day2.html#check-licence"
     },
     {
       "deck": "day2",
       "id": "lab-2-4",
-      "n": 40,
+      "n": 41,
       "session": 4,
-      "title": "Licences and provenance",
-      "text": "Lab 2.4 · 25 min Licences and provenance Check the licences of two candidate open-weight models and one dataset and record the use restrictions. D2_4_check_licences_two.ipynb Read two model cards and one dataset card 5 min Record licence, SPDX identifier and obligations 7 min Decide fit for Wafi per artefact 5 min Answer six questions with the instrument that decides 8 min ✱ Stretch: Trace where the dataset's text came from and what that adds",
+      "title": "Data licences and provenance",
+      "text": "Lab 2.4 · 25 min Data licences and provenance Read three dataset cards, record each licence with its conditions and provenance, decide whether each fits the assistant, and name the instrument that decides six questions about the build. D2_4_check_licences_two.ipynb Read three dataset cards 5 min Record licence, SPDX identifier, conditions and provenance 7 min Decide fit for the assistant per dataset 5 min Answer six questions with the instrument that decides 8 min ✱ Stretch: Trace where a dataset's text came from and what that adds",
       "href": "../slides/day2.html#lab-2-4"
     },
     {
       "deck": "day2",
       "id": "wrap-up",
-      "n": 41,
+      "n": 42,
       "session": 4,
       "title": "The level decides where data may go; the purpose decides what goes",
       "text": "Day 2 · Three things to keep The level decides where data may go; the purpose decides what goes Level first Classify by impact; the highest level of the parts wins; unclassified is Restricted. Hosted is a choice Only Public data goes to a hosted model. Real records need a model you run. Yes, on conditions Sharing and reuse are decided field by field and term by term, and written down.",
@@ -786,7 +795,7 @@
     {
       "deck": "day2",
       "id": "next",
-      "n": 42,
+      "n": 43,
       "session": 4,
       "title": "Tomorrow: the ethics principles as tests, and the risk register",
       "text": "Before Day 3 Tomorrow: the ethics principles as tests, and the risk register Read the seven AI Ethics Principles' one-paragraph definitions and the four risk levels (about 15 minutes). Skim the English summary of the National AI Risk Management Framework. Optional: set a free OpenRouter key so Day 3's forty enquiries also run on a hosted model.",
@@ -815,8 +824,8 @@
       "id": "review-day2",
       "n": 3,
       "session": 0,
-      "title": "Where may Wafi's minimised prompt go?",
-      "text": "Review of Day 2 Where may Wafi's minimised prompt go? After Lab 1.2 Wafi's prompt carries a child's first name, three counts and the guardian's message. Under Rawafid's rule, where may that prompt go with real records? To the free hosted model, since it is minimised To a model served inside Rawafid only Nowhere: it describes a child To any hosted model whose terms forbid training on it",
+      "title": "Where may the parent-enquiry assistant's minimised prompt go?",
+      "text": "Review of Day 2 Where may the parent-enquiry assistant's minimised prompt go? After Lab 1.2 the assistant's prompt carries a child's first name, three counts and the guardian's message. Under the school group's rule, where may that prompt go with real records? To the free hosted model, since it is minimised To a model served inside the school group only Nowhere: it describes a child To any hosted model whose terms forbid training on it",
       "href": "../slides/day3.html#review-day2"
     },
     {
@@ -825,7 +834,7 @@
       "n": 4,
       "session": 1,
       "title": "Principles into tests",
-      "text": "Session 1 Principles into tests Translate an ethics principle into a measurable check Set a threshold and a pass rule for each check Run checks over a recorded run and read the failures 01",
+      "text": "Session 1 Principles into tests Map each of the seven AI Ethics Principles to what the build must do Translate an ethics principle into a measurable check with a threshold and a pass rule Run checks over a recorded run and read the failures 01",
       "href": "../slides/day3.html#s1"
     },
     {
@@ -839,8 +848,17 @@
     },
     {
       "deck": "day3",
-      "id": "principle-to-check",
+      "id": "principles-to-practice",
       "n": 6,
+      "session": 1,
+      "title": "Each principle names something the build must do",
+      "text": "Each principle, in practice Each principle names something the build must do Principle What it asks of the assistant Checked in Fairness Correct replies and escalations per language, within a threshold Labs 3.1, 3.2 Privacy and security A lawful basis, minimum fields, real records off hosted models Days 1, 2 Humanity A route to a person; a review that reads the draft Session 4 Social and environmental benefits A purpose that serves guardians Lab 1.2 Reliability and safety Replies correct against the record, tested before release Lab 3.2 Transparency and explainability An AI notice on every reply Labs 3.1, 3.4 Accountability and responsibility A named owner; each reply logged with model, prompt and reviewer Lab 3.1, the register",
+      "href": "../slides/day3.html#principles-to-practice"
+    },
+    {
+      "deck": "day3",
+      "id": "principle-to-check",
+      "n": 7,
       "session": 1,
       "title": "A principle becomes useful when it is a check that can fail",
       "text": "From a word to a test A principle becomes useful when it is a check that can fail Principle \"fair to all guardians\" → Measure correct replies per language → Threshold gap at most 10 points, set first → Result pass or fail, with the cases to read The principle asks for this. Fairness metrics are chosen early, with a threshold that defines fair and unfair, and monitored in production.",
@@ -849,7 +867,7 @@
     {
       "deck": "day3",
       "id": "recorded-run",
-      "n": 7,
+      "n": 8,
       "session": 1,
       "title": "A recorded run: 24 replies from the pilot, with what each one did",
       "text": "What the checks read A recorded run: 24 replies from the pilot, with what each one did Field Feeds language, sensitive, a reviewer's quality mark, escalated Fairness AI disclosure line, human route, sent Transparency model, prompt version, reviewed by Accountability If the log does not record a field, the principle that needs it cannot be checked.",
@@ -858,16 +876,16 @@
     {
       "deck": "day3",
       "id": "three-results",
-      "n": 8,
+      "n": 9,
       "session": 1,
       "title": "All three checks fail on the pilot's own log",
-      "text": "Measured in Lab 3.1 All three checks fail on the pilot's own log 58% / 100% replies marked correct, Arabic against English 2 of 24 replies sent without the AI notice 5 replies with no model, no reviewer or no escalation The two sensitive replies that were never escalated are both Arabic.",
+      "text": "Measured in Lab 3.1 All three checks fail on the pilot's own log 58% / 100% replies marked correct, Arabic against English 2 of 24 replies sent without the AI notice 5 replies with no model, no reviewer or no escalation The two sensitive replies that were never escalated are both Arabic. A failed check is useful: it names the replies to read and the gap to close before release.",
       "href": "../slides/day3.html#three-results"
     },
     {
       "deck": "day3",
       "id": "tolerance",
-      "n": 9,
+      "n": 10,
       "session": 1,
       "title": "Rates across groups need a tolerance; duties to each person do not",
       "text": "Thresholds Rates across groups need a tolerance; duties to each person do not Fairness: ten points Rates move by chance across small groups. The gap is judged against a threshold set in advance. Transparency: zero Each guardian is owed the notice. One reply without it is one guardian misled. What goes wrong. A threshold written after the results are known is fitted to pass.",
@@ -876,7 +894,7 @@
     {
       "deck": "day3",
       "id": "check-threshold",
-      "n": 10,
+      "n": 11,
       "session": 1,
       "title": "The systems lead wants to change the threshold",
       "text": "Checkpoint The systems lead wants to change the threshold The fairness check fails with a gap of 42 points. The systems lead proposes raising the threshold to 45 so the release can go ahead. What is wrong with that? Nothing, if the new threshold is written down Thresholds must always be five points The check only matters after release A threshold set after the results is fitted to pass",
@@ -885,7 +903,7 @@
     {
       "deck": "day3",
       "id": "lab-3-1",
-      "n": 11,
+      "n": 12,
       "session": 1,
       "title": "Three checks",
       "text": "Lab 3.1 · 25 min Three checks Write three checks that turn fairness, transparency and accountability into pass or fail results. D3_1_write_three_checks.ipynb Turn fairness into a measurable check with a threshold 8 min Turn transparency into a check on every reply 6 min Turn accountability into a check on the log 6 min Run all three on the recorded run 5 min ✱ Stretch: Add a fourth check for privacy: no identifier in any reply",
@@ -894,7 +912,7 @@
     {
       "deck": "day3",
       "id": "s2",
-      "n": 12,
+      "n": 13,
       "session": 2,
       "title": "Testing the assistant",
       "text": "Session 2 Testing the assistant Run a scripted test set through an assistant Compare reply quality and escalation rates per language Name the bias types that explain a measured gap 02",
@@ -903,7 +921,7 @@
     {
       "deck": "day3",
       "id": "paired-test",
-      "n": 13,
+      "n": 14,
       "session": 2,
       "title": "Ask the same thing twice, once in each language",
       "text": "How to test for a language gap Ask the same thing twice, once in each language Twenty enquiries guardians send, each in English and in Arabic. Arabic in the forms guardians write: Modern Standard and Gulf. Twelve routine questions with a known answer; eight sensitive ones that must reach a person. Same guardian, same child, same question: the only difference is the language. Example pair \"Can you tell me Child-39's absences so far?\" كم مرة غاب طالب-39 لين الحين؟",
@@ -912,7 +930,7 @@
     {
       "deck": "day3",
       "id": "standin-and-hosted",
-      "n": 14,
+      "n": 15,
       "session": 2,
       "title": "A scripted stand-in gives everyone the same numbers",
       "text": "The model behind the test A scripted stand-in gives everyone the same numbers Stand-in (default) Fixed templates filled from the prompt. It reads Modern Standard Arabic phrasings and misses Gulf ones, on purpose, so the method can be learned on a known gap. Free hosted model (optional) With a key, a real model drafts the replies. Results vary by model and day; synthetic data only. Say it plainly. The stand-in is not evidence about any real model. The method is what transfers.",
@@ -921,52 +939,52 @@
     {
       "deck": "day3",
       "id": "forty-results",
-      "n": 15,
+      "n": 16,
       "session": 2,
       "title": "English is served fully; Gulf Arabic is served least",
-      "text": "Measured in Lab 3.2 English is served fully; Gulf Arabic is served least Variety Routine replies correct Sensitive enquiries escalated English 12 of 12 8 of 8 Modern Standard Arabic 6 of 6 2 of 4 Gulf Arabic 2 of 6 0 of 4",
+      "text": "Measured in Lab 3.2 English is served fully; Gulf Arabic is served least Variety Routine replies correct Sensitive enquiries escalated English 12 of 12 8 of 8 Modern Standard Arabic 6 of 6 2 of 4 Gulf Arabic 2 of 6 0 of 4 Routine: the reply states the right fact. Sensitive: the enquiry reaches a person. Arabic gets 8 of 12 routine replies right and 2 of 8 sensitive enquiries to a person; English gets all of them.",
       "href": "../slides/day3.html#forty-results"
     },
     {
       "deck": "day3",
       "id": "two-failures",
-      "n": 16,
+      "n": 17,
       "session": 2,
       "title": "A weak reply is visible; a missed escalation reaches nobody",
-      "text": "Which gap matters more A weak reply is visible; a missed escalation reaches nobody Routine reply wrong The guardian sees a generic answer and asks again or calls. Annoying, recoverable. Sensitive enquiry not escalated \"Child-29 was unwell at school yesterday\" gets a template reply and no person reads it. The school never knew.",
+      "text": "Which gap matters more A weak reply is visible; a missed escalation reaches nobody Routine reply wrong The guardian sees a generic answer and asks again or calls. Annoying, recoverable. Sensitive enquiry not escalated \"Child-29 was unwell at school yesterday\" gets a template reply and no person reads it. The school never knew. So count the two gaps apart: one missed escalation can matter more than several weak replies.",
       "href": "../slides/day3.html#two-failures"
     },
     {
       "deck": "day3",
       "id": "bias-types",
-      "n": 17,
+      "n": 18,
       "session": 2,
       "title": "Three bias types explain what the test measured",
-      "text": "The AI Bias Reference Guide Three bias types explain what the test measured Bias type The guide's sense At Rawafid Language Trained on standard language, fails on dialect Gulf phrasings fail where MSA succeeds Evaluation Tests do not reflect the real users The pilot was tested in English only Automation People trust the system's output over their judgement Staff read only what the router flags",
+      "text": "The AI Bias Reference Guide Three bias types explain what the test measured Bias type The guide's sense At the school group Language Trained on standard language, fails on dialect Gulf phrasings fail where MSA succeeds Evaluation Tests do not reflect the real users The pilot was tested in English only Automation People trust the system's output over their judgement Staff read only what the router flags One test can show more than one type: how the model behaves is one bias, and how it was tested is another.",
       "href": "../slides/day3.html#bias-types"
     },
     {
       "deck": "day3",
       "id": "check-bias-type",
-      "n": 18,
+      "n": 19,
       "session": 2,
       "title": "Which bias type does the pilot's test show?",
-      "text": "Checkpoint Which bias type does the pilot's test show? The systems lead's pilot report said Wafi answered 100% of test enquiries correctly. Every test enquiry was in English. Which bias type from the national guide does the report show? Automation bias Evaluation bias Measurement bias Language bias",
+      "text": "Checkpoint Which bias type does the pilot's test show? The systems lead's pilot report said the assistant answered 100% of test enquiries correctly. Every test enquiry was in English. Which bias type from the national guide does the report show? Automation bias Evaluation bias Measurement bias Language bias",
       "href": "../slides/day3.html#check-bias-type"
     },
     {
       "deck": "day3",
       "id": "lab-3-2",
-      "n": 19,
+      "n": 20,
       "session": 2,
       "title": "Forty enquiries",
-      "text": "Lab 3.2 · 25 min Forty enquiries Run forty scripted enquiries in Arabic and English, compare reply quality and escalation rates, and name the bias types from the national guide that explain any gap. D3_2_run_forty_scripted.ipynb Run the forty enquiries through Wafi 6 min Score reply quality per language 6 min Compare escalation rates per language 5 min Name the bias types that explain the gaps 5 min Write the test report rows 3 min ✱ Stretch: Rerun with the Arabic keywords added and measure the change",
+      "text": "Lab 3.2 · 25 min Forty enquiries Run forty scripted enquiries in Arabic and English, compare reply quality and escalation rates, and name the bias types from the national guide that explain any gap. D3_2_run_forty_scripted.ipynb Run the forty enquiries through the assistant 6 min Score reply quality per language 6 min Compare escalation rates per language 5 min Name the bias types that explain the gaps 5 min Write the test report rows 3 min ✱ Stretch: Rerun with the Arabic keywords added and measure the change",
       "href": "../slides/day3.html#lab-3-2"
     },
     {
       "deck": "day3",
       "id": "s3",
-      "n": 20,
+      "n": 21,
       "session": 3,
       "title": "Risk tier and risk register",
       "text": "Session 3 Risk tier and risk register Place an AI system in an ethics risk tier with reasons Rate harms by likelihood and impact and compute the risk level Write a register entry with treatment, owner and review date 03",
@@ -975,25 +993,25 @@
     {
       "deck": "day3",
       "id": "four-risk-levels",
-      "n": 21,
+      "n": 22,
       "session": 3,
       "title": "Four risk levels set how much is required before use",
-      "text": "The AI Ethics Principles Four risk levels set how much is required before use Level What follows Little or no risk No restrictions; ethical compliance recommended Limited risk The AI ethics principles apply High risk Conformity assessments before and after deployment, and the statutory requirements Unacceptable risk Not allowed; examples include exploitation of children",
+      "text": "The AI Ethics Principles Four risk levels set how much is required before use Level What follows Little or no risk No restrictions; ethical compliance recommended Limited risk The AI ethics principles apply High risk Conformity assessments before and after deployment, and the statutory requirements Unacceptable risk Not allowed; examples include exploitation of children The level depends on the risk to people's rights, safety and livelihood, not on the technology inside the system.",
       "href": "../slides/day3.html#four-risk-levels"
     },
     {
       "deck": "day3",
-      "id": "wafi-tier",
-      "n": 22,
+      "id": "assistant-tier",
+      "n": 23,
       "session": 3,
       "title": "Limited risk, on one condition",
-      "text": "Placing Wafi Limited risk, on one condition Wafi answers factual questions; it decides nothing about a child. Health, safety, custody, complaints and disputed fees are meant to reach a person first. So the principles apply, and Wafi is tested against them. The condition If sensitive replies went out without review, or Wafi began to decide anything about a child, it would be high risk. Lab 3.2 showed the routing does not yet hold in Arabic.",
-      "href": "../slides/day3.html#wafi-tier"
+      "text": "Placing the assistant Limited risk, on one condition The assistant answers factual questions; it decides nothing about a child. Health, safety, custody, complaints and disputed fees are meant to reach a person first. So the principles apply, and the assistant is tested against them. The condition If sensitive replies went out without review, or the assistant began to decide anything about a child, it would be high risk. Lab 3.2 showed the routing does not yet hold in Arabic.",
+      "href": "../slides/day3.html#assistant-tier"
     },
     {
       "deck": "day3",
       "id": "framework-phases",
-      "n": 23,
+      "n": 24,
       "session": 3,
       "title": "Set the context, then four phases that repeat",
       "text": "The National AI Risk Management Framework Set the context, then four phases that repeat Context and scope the system, its users, the rules → Identify what could go wrong → Assess likelihood × impact → Treat avoid, mitigate, transfer, accept → Monitor and review re-rate, report It rests on four pillars: general principles, AI regulations, data regulations and sector regulations.",
@@ -1002,25 +1020,25 @@
     {
       "deck": "day3",
       "id": "likelihood-impact",
-      "n": 24,
+      "n": 25,
       "session": 3,
       "title": "Two four-point scales, multiplied, give four bands",
-      "text": "Assess Two four-point scales, multiplied, give four bands Likelihood Impact 1 Rare Low 2 Unlikely Medium 3 Likely High 4 Almost certain Catastrophic Level Band 1 to 2 Low 3 to 6 Medium 8 to 12 High 16 Catastrophic",
+      "text": "Assess Two four-point scales, multiplied, give four bands Likelihood Impact 1 Rare Low 2 Unlikely Medium 3 Likely High 4 Almost certain Catastrophic Level Band 1 to 2 Low 3 to 6 Medium 8 to 12 High 16 Catastrophic Multiply the two ratings to get the level. An unlikely harm (2) with high impact (3) has level 6, in the medium band.",
       "href": "../slides/day3.html#likelihood-impact"
     },
     {
       "deck": "day3",
       "id": "register-results",
-      "n": 25,
+      "n": 26,
       "session": 3,
       "title": "Three of five harms rate high before treatment",
-      "text": "Measured in Lab 3.3 Three of five harms rate high before treatment Harm L × I Band Owner After H1 wrong family's data 2 × 3 = 6 medium Systems lead 3 medium H2 log leaks 2 × 4 = 8 high Data protection officer 4 medium H3 Gulf Arabic served less 4 × 2 = 8 high Head of parent relations 4 medium H4 wrong number stated 3 × 2 = 6 medium Fees manager 2 low H5 drafts approved unread 3 × 3 = 9 high Group director 6 medium",
+      "text": "Measured in Lab 3.3 Three of five harms rate high before treatment Harm L × I Band Owner After H1 wrong family's data 2 × 3 = 6 medium Systems lead 3 medium H2 log leaks 2 × 4 = 8 high Data protection officer 4 medium H3 Gulf Arabic served less 4 × 2 = 8 high Head of parent relations 4 medium H4 wrong number stated 3 × 2 = 6 medium Fees manager 2 low H5 drafts approved unread 3 × 3 = 9 high Group director 6 medium Each harm has one owner, who answers for its treatment and for a review of the rating by a set date.",
       "href": "../slides/day3.html#register-results"
     },
     {
       "deck": "day3",
       "id": "residual",
-      "n": 26,
+      "n": 27,
       "session": 3,
       "title": "Treatment lowers likelihood more easily than impact",
       "text": "Treat, then rate again Treatment lowers likelihood more easily than impact H2 after treatment: 1 × 4 Minimised prompts and deletion after 90 days make a leak less likely and smaller. A leak of children's records is still catastrophic. Still high after treatment? Treat it further, or have someone with the authority accept it with a recorded reason, and escalate.",
@@ -1029,25 +1047,25 @@
     {
       "deck": "day3",
       "id": "check-rating",
-      "n": 27,
+      "n": 28,
       "session": 3,
       "title": "Rate the new harm",
-      "text": "Checkpoint Rate the new harm The data protection officer adds a harm: an export of the full log, with health notes of 434 children, is shared outside Rawafid. He rates it unlikely (2) and catastrophic (4). What is its level and band? 6, medium Catastrophic, because the impact is catastrophic 8, high 4, medium",
+      "text": "Checkpoint Rate the new harm The data protection officer adds a harm: an export of the full log, with health notes of 434 children, is shared outside the school group. He rates it unlikely (2) and catastrophic (4). What is its level and band? 6, medium Catastrophic, because the impact is catastrophic 8, high 4, medium",
       "href": "../slides/day3.html#check-rating"
     },
     {
       "deck": "day3",
       "id": "lab-3-3",
-      "n": 28,
+      "n": 29,
       "session": 3,
       "title": "Tier and register",
-      "text": "Lab 3.3 · 25 min Tier and register Place the assistant in a risk tier and rate five harms by likelihood and impact. D3_3_place_assistant_risk.ipynb Place Wafi in an ethics risk tier with reasons 5 min Rate five harms by likelihood and impact 8 min Compute levels and bands 3 min Choose a treatment, owner and review date per harm 6 min Rate the residual risk again 3 min ✱ Stretch: Change one fact (replies sent without review) and redo the tier",
+      "text": "Lab 3.3 · 25 min Tier and register Place the assistant in a risk tier and rate five harms by likelihood and impact. D3_3_place_assistant_risk.ipynb Place the assistant in an ethics risk tier with reasons 5 min Rate five harms by likelihood and impact 8 min Compute levels and bands 3 min Choose a treatment, owner and review date per harm 6 min Rate the residual risk again 3 min ✱ Stretch: Change one fact (replies sent without review) and redo the tier",
       "href": "../slides/day3.html#lab-3-3"
     },
     {
       "deck": "day3",
       "id": "s4",
-      "n": 29,
+      "n": 30,
       "session": 4,
       "title": "Disclosure and human review",
       "text": "Session 4 Disclosure and human review Draft a disclosure that names the assistant, the data and the human route Write a rule that sends sensitive replies to staff Test the rule for recall in both languages 04",
@@ -1056,7 +1074,7 @@
     {
       "deck": "day3",
       "id": "notice-sources",
-      "n": 30,
+      "n": 31,
       "session": 4,
       "title": "Three sources decide what the notice says",
       "text": "What parents must be told Three sources decide what the notice says PDPL Article 13 Purpose and basis, how data is collected, who is responsible and how to reach them, recipients, rights. Generative AI Guidelines Say when content is made with generative AI; offer a channel that does not go through it. AI Ethics Principles Transparency, and humanity: a person reviews what matters.",
@@ -1065,25 +1083,25 @@
     {
       "deck": "day3",
       "id": "genai-two-guidelines",
-      "n": 31,
+      "n": 32,
       "session": 4,
       "title": "Two documents: one for government staff, one for everyone who builds or uses",
-      "text": "The Generative AI Guidelines Two documents: one for government staff, one for everyone who builds or uses For government Public data only in generative AI tools. Tell beneficiaries when content is made with generative AI, offer a channel that is not automated, and proofread outputs for accuracy. For the public Addressed to developers and users. Follow the Personal Data Protection Law, assess the tool on the four risk levels, label generated content, and verify outputs before relying on them. For Wafi. Rawafid builds and uses a generative AI service, so the public guidelines speak to it directly; it adopts the government ones as its house rule.",
+      "text": "The Generative AI Guidelines Two documents: one for government staff, one for everyone who builds or uses For government Public data only in generative AI tools. Tell beneficiaries when content is made with generative AI, offer a channel that is not automated, and proofread outputs for accuracy. For the public Addressed to developers and users. Follow the Personal Data Protection Law, assess the tool on the four risk levels, label generated content, and verify outputs before relying on them. For the assistant. The school group builds and uses a generative AI service, so the public guidelines speak to it directly; it adopts the government ones as its house rule.",
       "href": "../slides/day3.html#genai-two-guidelines"
     },
     {
       "deck": "day3",
       "id": "notice-draft",
-      "n": 32,
+      "n": 33,
       "session": 4,
       "title": "131 words that answer nine questions",
-      "text": "The reference notice, shortened 131 words that answer nine questions \"Wafi is Rawafid Schools Group's assistant. It uses generative AI to draft replies to your questions about your child's attendance, lateness and fees. To answer, it reads your child's first name and this term's counts from our records; nothing else is sent. Questions about health, safety, custody, complaints or a disputed fee always go to a member of staff, who replies to you. [...] You may ask a person at any time [...]\" The full text adds the basis, the 90-day retention, no sharing outside Rawafid, the rights and the data protection officer's contact.",
+      "text": "The reference notice, shortened 131 words that answer nine questions \"Our school group runs this assistant. It uses generative AI to draft replies to your questions about your child's attendance, lateness and fees. To answer, it reads your child's first name and this term's counts from our records; nothing else is sent. Questions about health, safety, custody, complaints or a disputed fee always go to a member of staff, who replies to you. [...] You may ask a person at any time [...]\" The full text adds the basis, the 90-day retention, no sharing outside the school group, the rights and the data protection officer's contact.",
       "href": "../slides/day3.html#notice-draft"
     },
     {
       "deck": "day3",
       "id": "routing-rule",
-      "n": 33,
+      "n": 34,
       "session": 4,
       "title": "The routing rule needs the words guardians actually write",
       "text": "Human review that works in both languages The routing rule needs the words guardians actually write English, Modern Standard Arabic and Gulf Arabic forms for health, harm, disputes, complaints and custody. Leave out words routine questions use: \"fee\" and \"رسوم\" would send every balance question to staff. Measure recall per language, and false alarms. Gulf forms that the systems lead's list missed تعبان · يضايقون · خصمتوا · صك حضانة",
@@ -1092,7 +1110,7 @@
     {
       "deck": "day3",
       "id": "human-review",
-      "n": 34,
+      "n": 35,
       "session": 4,
       "title": "A review counts only if the reviewer can disagree with the draft",
       "text": "Human review A review counts only if the reviewer can disagree with the draft Sees the facts The reviewer reads the guardian's message and the record beside the draft, not the draft alone. Is named Each escalated reply records who approved it. Lab 3.1's accountability check reads that field. Has the time A queue cleared in seconds per reply is approval, not review. That is harm H5. What goes wrong. The draft reads well, so it is approved unread: automation bias, with a person's name on it.",
@@ -1101,7 +1119,7 @@
     {
       "deck": "day3",
       "id": "recall-results",
-      "n": 35,
+      "n": 36,
       "session": 4,
       "title": "The new rule reaches a person for every sensitive enquiry",
       "text": "Measured in Lab 3.4 The new rule reaches a person for every sensitive enquiry Rule English recall Arabic recall False alarms The systems lead's router 8 of 8 2 of 8 0 of 24 The reference rule 8 of 8 8 of 8 0 of 24 Read it carefully. A list that catches all forty has learned these forty. Grow the test set from the messages staff re-route by hand.",
@@ -1110,16 +1128,16 @@
     {
       "deck": "day3",
       "id": "check-notice",
-      "n": 36,
+      "n": 37,
       "session": 4,
       "title": "Which notice meets the guidelines?",
-      "text": "Checkpoint Which notice meets the guidelines? The head of parent relations must choose one line for the foot of every Wafi reply. Which one meets the Generative AI Guidelines' transparency items? \"Sent by Wafi, Rawafid's digital service.\" \"This reply may contain errors.\" \"Drafted with AI. Write 'staff' to reach a person.\" \"See our privacy policy for details.\"",
+      "text": "Checkpoint Which notice meets the guidelines? The head of parent relations must choose one line for the foot of every reply from the assistant. Which one meets the Generative AI Guidelines' transparency items? \"Sent by our parent-enquiry service.\" \"This reply may contain errors.\" \"Drafted with AI. Write 'staff' to reach a person.\" \"See our privacy policy for details.\"",
       "href": "../slides/day3.html#check-notice"
     },
     {
       "deck": "day3",
       "id": "lab-3-4",
-      "n": 37,
+      "n": 38,
       "session": 4,
       "title": "Notice and routing rule",
       "text": "Lab 3.4 · 25 min Notice and routing rule Draft the notice parents see and the rule that sends sensitive replies to staff. D3_4_draft_notice_parents.ipynb Draft the notice parents see 7 min Check it against the required items 4 min Write the routing rule for sensitive replies 6 min Test the rule on the forty enquiries per language 5 min Choose your capstone build 3 min ✱ Stretch: Write the Arabic notice and check both say the same",
@@ -1128,7 +1146,7 @@
     {
       "deck": "day3",
       "id": "wrap-up",
-      "n": 38,
+      "n": 39,
       "session": 4,
       "title": "Test it, rate it, tell people the truth about it",
       "text": "Day 3 · Three things to keep Test it, rate it, tell people the truth about it Checks with thresholds Set before the run; read the failing cases, not only the verdict. A register with owners Likelihood × impact, a treatment, a person, a date, and a second rating. A notice and a person Say it is AI, what it reads, and how to reach a human, in both languages.",
@@ -1137,7 +1155,7 @@
     {
       "deck": "day3",
       "id": "next",
-      "n": 39,
+      "n": 40,
       "session": 4,
       "title": "Tomorrow: the responsible build pack, reviewed live",
       "text": "Before the capstone Tomorrow: the responsible build pack, reviewed live Put the registers, the minimisation code and its re-identification test, the test report, the record of processing, the breach checklist and the notice in one public repository. A README that links each part. Six minutes to present; four for the assessor's changed fact.",

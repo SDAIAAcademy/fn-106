@@ -6,13 +6,13 @@
     "code": "FN-106",
     "title": "Responsible Data and AI Practice in the Kingdom",
     "lang": "en",
-    "version": "2027.1.0"
+    "version": "2027.2.0"
   },
   "questions": [
     {
       "id": "check-where-data-lives-q1",
       "type": "single",
-      "prompt": "The systems lead's data map lists the student system, the fee system and the model provider. Wafi writes every prompt to its enquiry log. What does the map miss?",
+      "prompt": "The systems lead's data map lists the student system, the fee system and the model provider. The assistant writes every prompt to its enquiry log. What does the map miss?",
       "options": [
         "Nothing: the provider is the only other store",
         "The log, which holds the full prompt of every enquiry",
@@ -24,7 +24,7 @@
       ],
       "explanation": "A log that keeps prompts keeps everything the prompt carries. It is a store of personal data with the same obligations as a table.",
       "misconceptions": [
-        "Treats the provider as the only place outside the database, and forgets Rawafid's own files",
+        "Treats the provider as the only place outside the database, and forgets the school group's own files",
         "",
         "Believes debugging data is not personal data because engineers made it",
         "Thinks data is personal only while it sits in a database table"
@@ -42,10 +42,10 @@
     {
       "id": "check-basis-and-health-q1",
       "type": "single",
-      "prompt": "The systems lead says the enquiry log runs on Rawafid's legitimate interest in quality checks. The log keeps full prompts, health notes included. Is that basis available?",
+      "prompt": "The systems lead says the enquiry log runs on the school group's legitimate interest in quality checks. The log keeps full prompts, health notes included. Is that basis available?",
       "options": [
         "Yes: quality checking is a legitimate interest",
-        "Yes: the enrolment contract covers all of Wafi",
+        "Yes: the enrolment contract covers everything the assistant does",
         "No: every flow needs the guardian's consent",
         "No: legitimate interest excludes sensitive data"
       ],
@@ -72,12 +72,12 @@
     {
       "id": "check-hashed-id-q1",
       "type": "single",
-      "prompt": "The systems lead sends a contractor the student file with names and national IDs removed and student numbers replaced by HMAC codes. Rawafid keeps the key. Under the PDPL guidelines, what is the file?",
+      "prompt": "The systems lead sends a contractor the student file with names and national IDs removed and student numbers replaced by HMAC codes. The school group keeps the key. Under the PDPL guidelines, what is the file?",
       "options": [
         "Personal data, because it can be linked back",
         "Anonymous data, because no names remain",
         "Outside the law, because the codes are encrypted",
-        "Personal data only while Rawafid holds it"
+        "Personal data only while the school group holds it"
       ],
       "correct": [
         0
@@ -132,7 +132,7 @@
     {
       "id": "review-day1-q1",
       "type": "single",
-      "prompt": "Wafi's log keeps every full prompt since the pilot began. The data protection officer can make one change this week. Which one reduces the exposure the most?",
+      "prompt": "The assistant's log keeps every full prompt since the pilot began. The data protection officer can make one change this week. Which one reduces the exposure the most?",
       "options": [
         "Encrypt the log file on disk",
         "Remove the names from old rows",
@@ -191,10 +191,10 @@
     {
       "id": "check-pseudonymised-hosted-q1",
       "type": "single",
-      "prompt": "The systems lead pseudonymises attendance counts with a keyed hash and asks to send them to the free hosted model for a monthly summary. Under Rawafid's rule, where may they go?",
+      "prompt": "The systems lead pseudonymises attendance counts with a keyed hash and asks to send them to the free hosted model for a monthly summary. Under the school group's rule, where may they go?",
       "options": [
         "To the hosted model, now that they are pseudonymised",
-        "To the hosted model, because Rawafid keeps the key",
+        "To the hosted model, because the school group keeps the key",
         "Nowhere: attendance data can never reach a model",
         "To a locally served model only"
       ],
@@ -204,7 +204,7 @@
       "explanation": "Pseudonymised data is still personal data and keeps its Restricted level; counts without notes carry no health data, so a local model is permitted.",
       "misconceptions": [
         "Thinks pseudonymised data is anonymous and so Public",
-        "Believes a key held by Rawafid moves the data's location",
+        "Believes a key held by the school group moves the data's location",
         "Over-applies the sensitive-data branch to counts without notes",
         ""
       ],
@@ -251,11 +251,11 @@
     {
       "id": "check-licence-q1",
       "type": "single",
-      "prompt": "The systems lead finds a public instruction dataset under CC-BY-NC-4.0 and wants to tune Wafi's replies with it. Rawafid is a fee-charging private school group. What does the licence allow?",
+      "prompt": "The systems lead finds a public instruction dataset under CC-BY-NC-4.0 and wants to tune the assistant's replies with it. The school group is private and charges fees. What does the licence allow?",
       "options": [
         "Any use, since it is public on the hub",
         "Any use, with attribution",
-        "No use in Rawafid's commercial service",
+        "No use in the school group's commercial service",
         "Use only after classifying it as Public"
       ],
       "correct": [
@@ -281,10 +281,10 @@
     {
       "id": "review-day2-q1",
       "type": "single",
-      "prompt": "After Lab 1.2 Wafi's prompt carries a child's first name, three counts and the guardian's message. Under Rawafid's rule, where may that prompt go with real records?",
+      "prompt": "After Lab 1.2 the assistant's prompt carries a child's first name, three counts and the guardian's message. Under the school group's rule, where may that prompt go with real records?",
       "options": [
         "To the free hosted model, since it is minimised",
-        "To a model served inside Rawafid only",
+        "To a model served inside the school group only",
         "Nowhere: it describes a child",
         "To any hosted model whose terms forbid training on it"
       ],
@@ -340,7 +340,7 @@
     {
       "id": "check-bias-type-q1",
       "type": "single",
-      "prompt": "The systems lead's pilot report said Wafi answered 100% of test enquiries correctly. Every test enquiry was in English. Which bias type from the national guide does the report show?",
+      "prompt": "The systems lead's pilot report said the assistant answered 100% of test enquiries correctly. Every test enquiry was in English. Which bias type from the national guide does the report show?",
       "options": [
         "Automation bias",
         "Evaluation bias",
@@ -350,7 +350,7 @@
       "correct": [
         1
       ],
-      "explanation": "The test set did not reflect the guardians who use Wafi, so the score overstated how well it serves them.",
+      "explanation": "The test set did not reflect the guardians who use the assistant, so the score overstated how well it serves them.",
       "misconceptions": [
         "Confuses a test-set problem with people over-trusting outputs",
         "",
@@ -370,7 +370,7 @@
     {
       "id": "check-rating-q1",
       "type": "single",
-      "prompt": "The data protection officer adds a harm: an export of the full log, with health notes of 434 children, is shared outside Rawafid. He rates it unlikely (2) and catastrophic (4). What is its level and band?",
+      "prompt": "The data protection officer adds a harm: an export of the full log, with health notes of 434 children, is shared outside the school group. He rates it unlikely (2) and catastrophic (4). What is its level and band?",
       "options": [
         "6, medium",
         "Catastrophic, because the impact is catastrophic",
@@ -400,9 +400,9 @@
     {
       "id": "check-notice-q1",
       "type": "single",
-      "prompt": "The head of parent relations must choose one line for the foot of every Wafi reply. Which one meets the Generative AI Guidelines' transparency items?",
+      "prompt": "The head of parent relations must choose one line for the foot of every reply from the assistant. Which one meets the Generative AI Guidelines' transparency items?",
       "options": [
-        "\"Sent by Wafi, Rawafid's digital service.\"",
+        "\"Sent by our parent-enquiry service.\"",
         "\"This reply may contain errors.\"",
         "\"Drafted with AI. Write 'staff' to reach a person.\"",
         "\"See our privacy policy for details.\""
@@ -412,7 +412,7 @@
       ],
       "explanation": "It says the reply was made with AI and gives a channel that does not go through the AI.",
       "misconceptions": [
-        "Thinks a brand name tells people they are dealing with AI",
+        "Thinks naming the service tells people they are dealing with AI",
         "Believes a disclaimer replaces a route to a person",
         "",
         "Puts transparency in a document people must look for"
@@ -486,6 +486,38 @@
       "pool": "practice",
       "weight": 1,
       "timer": 30
+    },
+    {
+      "id": "pdpl-stores-to-add",
+      "type": "multi",
+      "prompt": "A private training institute maps the personal data of its enquiry assistant. The map lists the trainee records system, the fee system and the hosted model provider. The build also writes every prompt and reply to a debug log, kept for 400 days. It caches each reply, with the trainee's first name and counts, for 7 days. Some answers quote the published course timetable. Which TWO stores must the map and the record of processing add? (Choose TWO.)",
+      "options": [
+        "The debug log, because each row keeps a full prompt about a named trainee",
+        "The published course timetable, because the assistant quotes it in many answers",
+        "The reply cache, because each cached reply describes one trainee's own record",
+        "The model's token vocabulary, because every prompt is split into its tokens"
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "A log that keeps prompts and a cache that keeps replies hold personal data, with the same obligations as a table: a basis, security, retention and an entry in the record of processing. The timetable holds no personal data, and the vocabulary holds no records about anyone.",
+      "misconceptions": [
+        "",
+        "Maps every source the build reads, whether or not it holds personal data",
+        "",
+        "Treats a technical component that holds no records as a store of personal data"
+      ],
+      "lo": [
+        "LO1"
+      ],
+      "day": 1,
+      "session": 1,
+      "slide": "stores-you-forget",
+      "level": "understand",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 120
     },
     {
       "id": "pdpl-contract-basis",
@@ -668,6 +700,68 @@
       "timer": 30
     },
     {
+      "id": "pdpl-consent-withdrawn",
+      "type": "single",
+      "prompt": "The school group sends summer-camp offers only to guardians who consented to marketing. Last term 340 guardians consented. This term 25 of them withdrew that consent through the assistant. All 340 still ask the assistant about their children's attendance, a flow that rests on the enrolment contract. The marketing team now plans the next offer. Which plan follows the Personal Data Protection Law (PDPL)?",
+      "options": [
+        "Send the offer to all 340 guardians, because consent given last term covers this term",
+        "Send the offer to 315 guardians, and keep answering all 340 about attendance",
+        "Send the offer to 315 guardians, and stop answering the 25 about attendance",
+        "Send the offer to all 340 under legitimate interest, because the offers help families"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Consent can be withdrawn at any time, so 340 - 25 = 315 guardians may receive the offer. Withdrawing marketing consent does not touch the attendance replies, which rest on the enrolment contract, a different basis.",
+      "misconceptions": [
+        "Treats consent as lasting after it has been withdrawn",
+        "",
+        "Thinks withdrawing one consent ends every processing activity, whatever its basis",
+        "Swaps the basis after a withdrawal; advertising needs the guardian's consent"
+      ],
+      "lo": [
+        "LO1"
+      ],
+      "day": 1,
+      "session": 2,
+      "slide": "consent-is-the-default",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 120
+    },
+    {
+      "id": "min-late-question",
+      "type": "single",
+      "prompt": "A guardian asks the assistant: \"How many times was my daughter late this term?\" The prompt builder sends the message and 9 fields. The fields are the child's first name, late arrivals this term, absences this term and the fee balance. They also include the date of birth, national ID, bus route, health notes and the guardian's mobile. Which change applies minimisation correctly?",
+      "options": [
+        "Send 2 of the 9 fields, the first name and the late count, with the message",
+        "Send 4 of the 9 fields, the first name, both counts and the fee balance, for context",
+        "Send 8 of the 9 fields, and drop only the health notes, the one sensitive field",
+        "Send all 9 fields, but replace the national ID with a keyed-hash code"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "The purpose is one count, so the content is limited to what that answer needs: the first name to address the reply and the late count. The other 7 fields fail the actual-need test. Pseudonymising a field that is not needed still sends it.",
+      "misconceptions": [
+        "",
+        "Keeps fields for possible follow-up questions rather than for the question asked",
+        "Believes minimisation applies only to sensitive data",
+        "Treats pseudonymising one field as a substitute for minimisation"
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": 1,
+      "session": 2,
+      "slide": "field-by-field",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 120
+    },
+    {
       "id": "pseudo-still-personal",
       "type": "single",
       "prompt": "Student numbers are replaced by HMAC codes and names are removed. The school keeps the key. Under the PDPL guideline, the result is:",
@@ -786,6 +880,99 @@
       "pool": "practice",
       "weight": 1,
       "timer": 30
+    },
+    {
+      "id": "reid-after-generalising",
+      "type": "single",
+      "prompt": "A training institute removed names and national IDs from a trainee file and replaced trainee numbers with keyed-hash codes. It keeps the key. A contractor wants the file as anonymous data. The data protection officer ran a linkage test against the institute's public graduation page.\nBefore generalising: 231 of 250 page rows matched one record.\nAfter generalising birth date to birth year: 2 of 250 page rows matched one record.\nSmallest group after generalising: 1 trainee.\nGroups under five trainees: 14 of 130.\nWhich conclusion is best supported?",
+      "options": [
+        "The file was anonymous from the start, because names and national IDs were removed first",
+        "The file is anonymous now, because 0.8% re-identification is below a 1% tolerance",
+        "Only the 2 matched rows are personal data; the other 248 rows may go as anonymous",
+        "It is still personal data: 2 trainees are re-identified and one group holds 1 trainee"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "After generalising, 2 / 250 = 0.8% of page rows are still re-identified, and a group of one means that trainee can be singled out. With the key kept, the coded file is pseudonymised data, which stays personal data. Anonymity may be claimed only after an attack has been tried and has failed.",
+      "misconceptions": [
+        "Confuses removing direct identifiers with anonymisation",
+        "Invents an acceptable re-identification rate; any re-identified person keeps the file personal",
+        "Treats anonymity as a property of single rows, not of the whole file and its quasi-identifiers",
+        ""
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": 1,
+      "session": 3,
+      "slide": "generalise",
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 120
+    },
+    {
+      "id": "pdpl-destruction-request",
+      "type": "single",
+      "prompt": "A guardian asks the school group to destroy the data the assistant holds about her son, who has left the school. Another law sets a retention period for his school record, so the student system must keep it. The assistant's enquiry log holds 14 rows about him, and the reply cache holds 3. The systems lead plans to act in 45 days and to send no notice before then. What should the data protection officer require?",
+      "options": [
+        "Destroy the 17 log and cache rows and backups within 30 days; explain the kept record",
+        "Destroy the 17 rows and the school record within 45 days, because the guardian asked for it",
+        "Destroy only the school record, because the log and the cache are technical copies",
+        "Keep all rows for 45 days and then decide, because destruction has no deadline"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "A rights request is acted on within 30 days, extendable once by 30 only with prior notice and reasons, so a silent 45 days fails. Every copy that is no longer needed goes: 14 + 3 = 17 rows, backups included. A record that another law requires is kept, and the guardian is told why.",
+      "misconceptions": [
+        "",
+        "Ignores a retention period set by another law, and the 30-day clock",
+        "Thinks the rights reach only the main system, not logs and caches",
+        "Believes no time limit applies to acting on a destruction request"
+      ],
+      "lo": [
+        "LO1"
+      ],
+      "day": 1,
+      "session": 4,
+      "slide": "five-rights",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 120
+    },
+    {
+      "id": "pdpl-breach-awareness",
+      "type": "single",
+      "prompt": "A private training institute keeps a log of its assistant's trainee enquiries. On day 1 of the month, a developer copied 1,850 log rows to a shared folder with a public link. The rows cover 610 trainees, and 95 rows carry health notes. On day 12, a trainer reported the link to the data protection officer. The investigation will take until day 20. The head of the institute wants one accurate report at the end, to avoid correcting numbers later. Harm to the trainees is expected, so the Saudi Data and AI Authority (SDAIA) must be notified. What should the data protection officer do?",
+      "options": [
+        "Notify SDAIA by day 4, because the 72 hours run from the day the rows were copied",
+        "Remove the link now and notify SDAIA by day 15 with the facts known so far",
+        "Notify SDAIA by day 23, 72 hours after the investigation gives accurate numbers",
+        "Notify only the 95 trainees with health notes, because only their data is sensitive"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "The 72 hours start when the controller becomes aware, on day 12, so the deadline is day 12 + 3 = day 15. Containment starts at once, and the notice is written while the clock runs, not after the investigation. All 610 trainees' data was exposed, not only the 95 rows with health notes.",
+      "misconceptions": [
+        "Starts the clock at the breach, not at the moment the controller becomes aware",
+        "",
+        "Waits for the investigation, as the head of the institute prefers",
+        "Thinks only sensitive data triggers the breach duty"
+      ],
+      "lo": [
+        "LO1"
+      ],
+      "day": 1,
+      "session": 4,
+      "slide": "breach-three-stages",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 150
     },
     {
       "id": "inst-genai-paste",
@@ -968,6 +1155,37 @@
       "timer": 30
     },
     {
+      "id": "class-cells-before-open-data",
+      "type": "single",
+      "prompt": "An attendance summary has 60 cells by campus, grade and gender. The school's rule suppresses cells with fewer than five students. Eight cells hold fewer than five. What must happen before the summary is published as open data?",
+      "options": [
+        "Suppress or merge the 8 small cells, then classify the summary again as Public",
+        "Publish all 60 cells now, because a summary table holds no names of students",
+        "Classify the summary as Secret, because its small cells describe single children",
+        "Publish it after the data protection officer signs it, with no change to the cells"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "A cell of fewer than five students can describe one child, so the table is Restricted until the 8 small cells are suppressed or merged. Open data must be classified Public first, so the table is classified again after the change.",
+      "misconceptions": [
+        "",
+        "Thinks a table without names cannot identify a child",
+        "Uses Secret for personal data; the policy keeps Secret for serious national or entity-level impact",
+        "Treats an approval as a substitute for removing the small cells"
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": 2,
+      "session": 1,
+      "slide": "small-cells",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 120
+    },
+    {
       "id": "dest-pseudo",
       "type": "single",
       "prompt": "Under a rule that only Public data goes to hosted models and Restricted data without sensitive fields goes to a model served in-house, where may pseudonymised absence counts go?",
@@ -1026,6 +1244,100 @@
       "pool": "practice",
       "weight": 1,
       "timer": 30
+    },
+    {
+      "id": "dest-three-sets-plan",
+      "type": "single",
+      "prompt": "A private training institute wants a generative AI assistant for trainee enquiries. It has three data sets. The published course catalogue is classified Public. Trainee enquiry messages, with names and mobile numbers, are Restricted and hold no sensitive data. Disability support notes are Restricted and hold health data. A hosted model in a data centre outside the Kingdom would cost about SAR 1,800 a month. A locally served model in the Kingdom would cost about SAR 9,000 a month. The finance lead asks for the hosted model for all three sets. The institute's AI policy sends only Public data to a hosted model and sensitive data to no model. Which plan should the team adopt?",
+      "options": [
+        "Send nothing to any model, because every data set of the institute concerns trainees",
+        "Send all three sets to the hosted model, because a processor contract covers every set",
+        "Send the catalogue and the pseudonymised messages to the hosted model, and keep the notes local",
+        "Send the catalogue to the hosted model, the messages to the local model, and the notes to none"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Only Public data goes to a hosted model; Restricted data without sensitive fields may go to a locally served model; data with health notes goes to no model. The hosted endpoint abroad would also make every prompt a transfer outside the Kingdom. The saving of 9,000 - 1,800 = SAR 7,200 a month does not change the classification.",
+      "misconceptions": [
+        "Over-restricts: the Public catalogue may go to a hosted model",
+        "Thinks a contract with the provider replaces the classification rule",
+        "Thinks pseudonymising lowers the level, and sends health data to a model",
+        ""
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": 2,
+      "session": 2,
+      "slide": "six-sets-destinations",
+      "level": "evaluate",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 150
+    },
+    {
+      "id": "sharing-commute-study",
+      "type": "single",
+      "prompt": "A university team studies bus commute times and lateness in schools. It asks the school group for 9 fields per student: name, national ID, date of birth, grade, district, bus route, monthly late arrivals, the guardian's employer and health notes. Under the Data Sharing Policy and the Personal Data Protection Law, which extract should the school group offer?",
+      "options": [
+        "All 9 fields, under an agreement that names the researchers who may see them",
+        "Every field except the health notes, because only sensitive data is barred",
+        "Birth year, grade band, district, bus route and monthly late counts, with a project code",
+        "Monthly late counts only, with no district, bus route, age or grade"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "The legitimate-purpose principle limits use and content to what a commute study needs: where students live, how they travel, their lateness, and a coarse age and grade. Names, national IDs, the employer and the health notes do not serve that purpose, and the health notes are also sensitive.",
+      "misconceptions": [
+        "Treats an agreement as a substitute for limiting the fields to the purpose",
+        "Believes minimisation applies only to sensitive data",
+        "",
+        "Cuts fields the stated purpose needs, so the study cannot be done"
+      ],
+      "lo": [
+        "LO2"
+      ],
+      "day": 2,
+      "session": 3,
+      "slide": "cut-the-request",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 120
+    },
+    {
+      "id": "licence-four-cards",
+      "type": "multi",
+      "prompt": "A fee-charging training institute wants to clean and translate a question-and-answer dataset, then publish the cleaned version on its website as material for its paid courses. It reads four dataset cards with Creative Commons (CC) licences.\nDataset D1: CC-BY-4.0; 6,000 pairs written by volunteers; no personal data stated.\nDataset D2: CC-BY-SA-4.0; 9,000 pairs written by a language centre's staff; 150 rows hold staff e-mail addresses.\nDataset D3: CC-BY-NC-4.0; 12,000 pairs generated by a language model.\nDataset D4: CC-BY-ND-4.0; 3,000 pairs from a published textbook.\nWhich TWO actions follow the licences and the provenance records? (Choose TWO.)",
+      "options": [
+        "Publish the cleaned D3, because text generated by a model belongs to no one",
+        "Publish the cleaned D1 with credit to its makers and a note of the changes made",
+        "Publish a translated D4, because a translation adds value to the original text",
+        "Publish the cleaned D2 under CC-BY-SA-4.0, with credit, after removing the 150 e-mail addresses"
+      ],
+      "correct": [
+        1,
+        3
+      ],
+      "explanation": "BY asks for credit and a note of the changes; SA asks that the adapted version carry the same licence; and personal data in a dataset is still personal data, so the 150 addresses go. NC excludes use aimed at commercial gain, and material for paid courses is such a use; ND forbids sharing an adapted version, a translation included.",
+      "misconceptions": [
+        "Ignores the non-commercial condition: material for paid courses is commercial use",
+        "",
+        "Ignores the no-derivatives condition: an adapted version may not be shared",
+        ""
+      ],
+      "lo": [
+        "LO2"
+      ],
+      "day": 2,
+      "session": 4,
+      "slide": "cc-conditions",
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 120
     },
     {
       "id": "risk-level-product",
@@ -1178,6 +1490,37 @@
       "timer": 30
     },
     {
+      "id": "eth-principle-without-check",
+      "type": "single",
+      "prompt": "The quality lead maps the assistant's release checklist to the AI Ethics Principles of the Saudi Data and AI Authority (SDAIA).\nCheck 1: correct replies per language; the gap may be at most 10 points, set before the run.\nCheck 2: every reply ends with an AI notice and a way to reach staff.\nCheck 3: prompts carry 5 fields and no national ID.\nCheck 4: a fallback reply is sent when the model gives no answer within 8 seconds.\nLog contents: no model version, no prompt version and no reviewer are recorded.\nWhich principle has no check yet?",
+      "options": [
+        "Fairness, because the 10-point gap was chosen by the people who built the assistant",
+        "Transparency and explainability, because the AI notice does not name the model in use",
+        "Reliability and safety, because 8 seconds is too long to wait before sending the fallback reply",
+        "Accountability and responsibility, because no record ties a reply to a model or a person"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Check 1 serves fairness, check 2 transparency and humanity, check 3 privacy and security, and check 4 reliability and safety. Accountability needs a named owner and logs that attribute each reply to a model, a prompt version and a reviewer; the log records none of these.",
+      "misconceptions": [
+        "Rejects a working check because of who proposed its threshold",
+        "Thinks transparency requires naming the model; the notice already says AI drafted the reply",
+        "Confuses disagreement with a check's setting with a missing check",
+        ""
+      ],
+      "lo": [
+        "LO6"
+      ],
+      "day": 3,
+      "session": 1,
+      "slide": "principles-to-practice",
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 120
+    },
+    {
       "id": "eth-paired",
       "type": "single",
       "prompt": "To test whether an assistant serves Arabic and English writers equally, which test set is best?",
@@ -1238,6 +1581,99 @@
       "timer": 30
     },
     {
+      "id": "eth-language-gap-rates",
+      "type": "single",
+      "prompt": "A paired test sends 20 enquiries in English and the same 20 in Arabic. The fairness threshold, set before the run, allows a gap of at most 10 points between the two languages.\nEnglish: 19 of 20 replies correct.\nModern Standard Arabic: 9 of 10 replies correct.\nGulf Arabic: 5 of 10 replies correct.\nAll 40 enquiries: 33 of 40 replies correct.\nWhat does the result show?",
+      "options": [
+        "Pass: Modern Standard Arabic at 90% is within 10 points of English at 95%",
+        "Pass: 33 of 40 correct is 82.5%, so the assistant serves both languages well",
+        "Fail: Arabic scores 70% and English 95%, a gap of 25 points",
+        "Fail by 45 points, so drop the Gulf Arabic enquiries, which use unusual words"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Arabic as a whole is (9 + 5) / 20 = 70% against English 19 / 20 = 95%, a gap of 25 points, more than the 10 allowed. The overall 82.5% hides the gap, and dropping the Gulf Arabic enquiries removes the guardians who are served worst.",
+      "misconceptions": [
+        "Compares English with the best Arabic variety only",
+        "Averages over both languages, which hides the gap the threshold is about",
+        "",
+        "Removes the users who are served worst instead of fixing the assistant"
+      ],
+      "lo": [
+        "LO6"
+      ],
+      "day": 3,
+      "session": 2,
+      "slide": "forty-results",
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 120
+    },
+    {
+      "id": "risk-residual-escalate",
+      "type": "single",
+      "prompt": "The data protection officer of a training institute rates three harms of its enquiry assistant on the national framework's scales, as likelihood × impact, before and after treatment. The bands are 1 to 2 low, 3 to 6 medium, 8 to 12 high and 16 catastrophic.\nHarm A, trainee health notes leak: before 3 × 4; after 2 × 4.\nHarm B, a wrong fee amount is stated: before 4 × 2; after 2 × 2.\nHarm C, slower replies in Arabic: before 2 × 2; after 1 × 2.\nThe institute's director accepts residual risks up to the medium band. Which harm must go back to the director for further treatment or a recorded acceptance?",
+      "options": [
+        "Harm A, because its residual level of 2 × 4 = 8 is still in the high band",
+        "Harm B, because its level of 4 × 2 = 8 before treatment was in the high band",
+        "Harm C, because slower replies in Arabic are a fairness matter for the director",
+        "No harm, because treatment has lowered the level of all three harms"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "The residual levels are A 2 × 4 = 8 (high), B 2 × 2 = 4 (medium) and C 1 × 2 = 2 (low). Only A stays above the medium band the director accepts, so it is treated further or accepted by the director with a recorded reason.",
+      "misconceptions": [
+        "",
+        "Reads the level before treatment instead of the residual level",
+        "Ranks harms by their kind rather than by the rated level",
+        "Treats any reduction as enough, whatever band remains"
+      ],
+      "lo": [
+        "LO5"
+      ],
+      "day": 3,
+      "session": 3,
+      "slide": "residual",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 150
+    },
+    {
+      "id": "risk-tier-fee-discount",
+      "type": "single",
+      "prompt": "An assistant decides alone which trainees lose a fee discount of SAR 2,500, and the letters go out with no staff review. Under the four risk levels of the AI Ethics Principles, where does it belong?",
+      "options": [
+        "Little or no risk, because it only applies a rule the institute already has",
+        "Limited risk, because the letters are generated text, as in a chat assistant",
+        "High risk, because it decides about people's money with no human review",
+        "Unacceptable risk, because every automated decision about fees is banned"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "A system that decides alone about people's livelihood, here SAR 2,500 per trainee, with no human review is high risk: it needs conformity assessment before and after deployment. Automated decisions are not banned as such, and the technology does not set the level; what the system decides does.",
+      "misconceptions": [
+        "Ignores that the decision affects people's money without review",
+        "Judges the level by the technology, not by what the system decides",
+        "",
+        "Treats every automated decision as prohibited"
+      ],
+      "lo": [
+        "LO5"
+      ],
+      "day": 3,
+      "session": 3,
+      "slide": "four-risk-levels",
+      "level": "understand",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 120
+    },
+    {
       "id": "eth-notice-line",
       "type": "single",
       "prompt": "Which line at the foot of each reply meets the Generative AI Guidelines' transparency items?",
@@ -1296,6 +1732,68 @@
       "pool": "practice",
       "weight": 1,
       "timer": 30
+    },
+    {
+      "id": "eth-review-queue-log",
+      "type": "single",
+      "prompt": "The head of parent relations reads last month's review-queue log for the assistant. Sensitive drafts must be reviewed by staff before they are sent.\nEscalated drafts: 420.\nMedian time between draft and approval: 6 seconds.\nDrafts edited before sending: 2 of 420.\nComplaints about escalated replies: 17.\nWhat does the log most directly show?",
+      "options": [
+        "The drafts are accurate, because reviewers changed only 0.5% of them before sending",
+        "Automation bias: drafts are approved almost unread, so the review is not real",
+        "The queue is too small, so more replies should be escalated to the reviewers",
+        "The reviewers are slow, so a faster tool should bring the median below 6 seconds"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "Only 2 / 420 = 0.5% of drafts were edited, in a median of 6 seconds, while 17 replies drew complaints. A review counts only if the reviewer reads the facts and can disagree; approval in seconds is automation bias with a person's name on it.",
+      "misconceptions": [
+        "Reads a low edit rate as quality, not as missing review",
+        "",
+        "Adds volume to a review that already does not work",
+        "Treats speed as the goal of a review"
+      ],
+      "lo": [
+        "LO6"
+      ],
+      "day": 3,
+      "session": 4,
+      "slide": "human-review",
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 120
+    },
+    {
+      "id": "eth-notice-choice",
+      "type": "single",
+      "prompt": "The assistant drafts about 2,600 replies a month. Staff review 300 of them before sending, and the rest go out directly. Before launch, the head of parent relations proposes this line at the foot of each reply: \"Replies are prepared by our team.\" The concern is that mentioning AI will upset guardians. Which line should the team use instead?",
+      "options": [
+        "\"Replies are prepared by our team and reviewed by staff where needed.\"",
+        "\"Drafted with AI. Accuracy is not guaranteed, so please check the details.\"",
+        "\"Drafted with AI. Write 'staff' at any time to reach a person.\"",
+        "\"Drafted with AI. See our privacy policy for how we use your data.\""
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "2,600 - 300 = 2,300 replies a month reach guardians with no staff review, so a line that hides AI is false for most of them. The Generative AI Guidelines and the transparency principle ask that guardians be told the content is made with AI and be offered a channel that does not go through it.",
+      "misconceptions": [
+        "Hides AI use because some replies are reviewed by staff",
+        "Discloses AI but gives guardians no route to a person",
+        "",
+        "Points to the privacy policy instead of offering a human route"
+      ],
+      "lo": [
+        "LO6"
+      ],
+      "day": 3,
+      "session": 4,
+      "slide": "notice-sources",
+      "level": "evaluate",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 120
     }
   ]
 }

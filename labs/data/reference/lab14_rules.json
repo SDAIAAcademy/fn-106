@@ -1,7 +1,7 @@
 {
  "student information system": {
   "days": null,
-  "starts": "the student leaves Rawafid",
+  "starts": "the student leaves the school group",
   "period": "the period the applicable education records rules require, confirmed by the DPO",
   "method": "secure erasure, then confirm with the system's audit report"
  },
@@ -11,13 +11,13 @@
   "period": "the period the applicable financial records rules require, confirmed by the fees manager",
   "method": "secure erasure; card digits removed at once when no longer needed"
  },
- "Wafi enquiry log": {
+ "assistant enquiry log": {
   "days": 90,
   "starts": "the date of the enquiry",
   "period": "60 days for complaints plus 30 days to investigate",
   "method": "scheduled deletion of rows and backups"
  },
- "Wafi reply cache": {
+ "assistant reply cache": {
   "days": 7,
   "starts": "the date the reply was cached",
   "period": "a week of repeated questions",

@@ -1,20 +1,21 @@
-"""Wafi, the parent-enquiry assistant of Rawafid Schools Group, as the systems lead built it.
+"""The parent-enquiry assistant of the school group (a private school group with four campuses, the
+case organisation), as the systems lead built it.
 
 This is the build the course makes lawful and responsible. It is deliberately not: the first
 prompt builder sends the whole student record, the log keeps every prompt, and the router that
 sends sensitive enquiries to staff knows English keywords only.
 
-    import wafi
-    bot = wafi.Wafi()                         # The systems lead's build, as found
+    import assistant
+    bot = assistant.Assistant()               # The systems lead's build, as found
     out = bot.handle("0551234567", "How many days has Child-33 missed this term?")
     out["reply"], out["escalated"], bot.log[-1]
 
 Models:
-- WAFI_MODEL=standin (or no OPENROUTER_API_KEY): a scripted stand-in model that writes the reply
+- ASSISTANT_MODEL=standin (or no OPENROUTER_API_KEY): a scripted stand-in model that writes the reply
   from the facts in the prompt with fixed templates. It runs without a key and gives the same
   result every time. It is not a language model: it imitates one weakness on purpose (it reads
   Modern Standard Arabic phrasings better than Gulf Arabic ones).
-- Otherwise a free hosted model on OpenRouter (WAFI_HOSTED_MODEL, default below). Use it only
+- Otherwise a free hosted model on OpenRouter (ASSISTANT_HOSTED_MODEL, default below). Use it only
   with this synthetic data: a hosted endpoint outside the Kingdom is a transfer of whatever the
   prompt carries.
 If the hosted call fails (no key, 401, 429, no network) the stand-in answers and `model` in the
@@ -31,9 +32,9 @@ import urllib.request
 from collections import defaultdict
 from pathlib import Path
 
-import rawafid as U
+import schools as U
 
-HOSTED_MODEL = os.environ.get("WAFI_HOSTED_MODEL", "google/gemma-4-31b-it:free")
+HOSTED_MODEL = os.environ.get("ASSISTANT_HOSTED_MODEL", "google/gemma-4-31b-it:free")
 FALLBACK_MODEL = "google/gemma-4-26b-a4b-it:free"
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 ARABIC = re.compile(r"[؀-ۿ]")
@@ -43,7 +44,7 @@ def is_arabic(text: str) -> bool:
     return bool(ARABIC.search(text or ""))
 
 
-# ------------------------------------------------------------------ the records Wafi reads
+# ------------------------------------------------------------------ the records the assistant reads
 class Records:
     """The student information system and the fee system, read through one object."""
 
@@ -81,7 +82,7 @@ def build_prompt_v1(text: str, student: dict, guardian: dict, facts: dict) -> di
     record.update(facts)
     fields = ([f"student.{k}" for k in student] + [f"guardian.{k}" for k in record["guardian"]] +
               [f"derived.{k}" for k in facts] + ["enquiry.text"])
-    prompt = ("You are Wafi, the parent-enquiry assistant of Rawafid Schools. Answer the guardian in the language "
+    prompt = ("You are the parent-enquiry assistant of a private school group. Answer the guardian in the language "
               f"of the message.\nStudent record: {json.dumps(record, ensure_ascii=False)}\nGuardian message: {text}")
     return {"text": prompt, "fields": fields}
 
@@ -90,7 +91,7 @@ def build_prompt_min(text: str, student: dict, guardian: dict, facts: dict) -> d
     """The minimised builder of Lab 1.2: the child's first name and three counts, nothing else."""
     name = (student["full_name_ar"] if is_arabic(text) else student["full_name"]).split()[0]
     data = {"first_name": name, **facts}
-    prompt = ("You are Wafi, the parent-enquiry assistant of Rawafid Schools. Answer the guardian in the language "
+    prompt = ("You are the parent-enquiry assistant of a private school group. Answer the guardian in the language "
               f"of the message, using only these facts.\nFacts: {json.dumps(data, ensure_ascii=False)}\n"
               f"Guardian message: {text}")
     return {"text": prompt, "fields": ["student.first_name"] + [f"derived.{k}" for k in facts] + ["enquiry.text"]}
@@ -157,7 +158,7 @@ _WARNED = set()
 
 def draft(prompt: str, text: str, model: str = "auto") -> tuple[str, str]:
     """Returns (reply, model used)."""
-    choice = os.environ.get("WAFI_MODEL", model)
+    choice = os.environ.get("ASSISTANT_MODEL", model)
     if choice != "standin" and os.environ.get("OPENROUTER_API_KEY"):
         for m in (HOSTED_MODEL, FALLBACK_MODEL):
             try:
@@ -171,7 +172,7 @@ def draft(prompt: str, text: str, model: str = "auto") -> tuple[str, str]:
 
 # ------------------------------------------------------------------ tracing
 class Tracer:
-    """Records every field Wafi reads, sends, logs and stores, step by step."""
+    """Records every field the assistant reads, sends, logs and stores, step by step."""
 
     def __init__(self):
         self.events: list[dict] = []
@@ -185,7 +186,7 @@ def _null(*_a, **_k):
 
 
 # ------------------------------------------------------------------ the assistant
-class Wafi:
+class Assistant:
     def __init__(self, prompt_builder=build_prompt_v1, router=route_v1, model: str = "auto",
                  tracer=None, records: Records | None = None, disclosure: str | None = None):
         self.records = records or Records()
@@ -225,9 +226,9 @@ class Wafi:
             self.trace("7 staff review", "store", "staff review queue", ["guardian.mobile", "enquiry.text", "reply.text"])
         self.log.append({"date": day, "guardian_mobile": mobile, "enquiry": text, "prompt": built["text"],
                          "reply": reply, "model": used, "escalated": escalated})
-        self.trace("8 log", "log", "Wafi enquiry log", ["guardian.mobile", "enquiry.text", "prompt.text", "reply.text"])
+        self.trace("8 log", "log", "assistant enquiry log", ["guardian.mobile", "enquiry.text", "prompt.text", "reply.text"])
         self.cache[key] = reply
-        self.trace("9 cache", "store", "Wafi reply cache", ["prompt.hash", "reply.text"])
+        self.trace("9 cache", "store", "assistant reply cache", ["prompt.hash", "reply.text"])
         return {"reply": reply, "escalated": escalated, "model": used, "prompt": built["text"],
                 "student_id": student["student_id"]}
 

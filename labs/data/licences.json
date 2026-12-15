@@ -1,40 +1,37 @@
 [
  {
-  "artefact": "Qwen/Qwen3-4B",
-  "kind": "model weights",
-  "card": "https://huggingface.co/Qwen/Qwen3-4B",
-  "licence_name": "Apache License 2.0",
-  "spdx": "Apache-2.0",
-  "checked": "2026-11-15",
+  "artefact": "Dataset A",
+  "kind": "dataset",
+  "card": "course-made example card",
+  "licence_name": "Creative Commons Attribution 4.0",
+  "spdx": "CC-BY-4.0",
+  "checked": "2026-12-14",
   "card_says": [
-   "Licence file in the repository: Apache License, Version 2.0",
-   "Not gated on the Hub"
+   "8,000 parent enquiries and replies in Gulf Arabic and English",
+   "Synthetic: written from templates by a university research group; no real persons",
+   "The group lists its templates and how the text was generated"
   ],
   "terms_summary": [
-   "Use, modify and distribute, including commercially",
-   "Keep the licence and notices; state changes to files",
-   "Patent licence from contributors",
-   "No trademark rights"
+   "Share and adapt, including commercially",
+   "Credit the makers, link the licence and say what you changed"
   ]
  },
  {
-  "artefact": "google/gemma-3-4b-it",
-  "kind": "model weights",
-  "card": "https://huggingface.co/google/gemma-3-4b-it",
-  "licence_name": "Gemma Terms of Use",
-  "spdx": null,
-  "checked": "2026-11-15",
+  "artefact": "Dataset B",
+  "kind": "dataset",
+  "card": "course-made example card",
+  "licence_name": "Creative Commons Attribution Share Alike 4.0",
+  "spdx": "CC-BY-SA-4.0",
+  "checked": "2026-12-14",
   "card_says": [
-   "Licence tag: gemma",
-   "Gated: accept Google's terms on the Hub before download"
+   "3,200 question-and-answer pairs in Arabic and English",
+   "Collected from public school web pages",
+   "Not reviewed for personal data: 140 answers name staff members and give their mobile numbers"
   ],
   "terms_summary": [
-   "Use under the Gemma Terms of Use, last modified 1 April 2026",
-   "Prohibited Use Policy is part of the terms",
-   "Pass the use restrictions on to anyone you give the model or a derivative to, with a copy of the terms",
-   "Ship a Notice file with any distribution",
-   "Google may restrict use it believes breaks the terms",
-   "Google claims no rights in outputs"
+   "Share and adapt, including commercially",
+   "Credit the makers, link the licence and say what you changed",
+   "An adapted version that you share must carry the same licence"
   ]
  },
  {

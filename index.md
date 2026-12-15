@@ -1,7 +1,7 @@
 ---
 course: "Responsible Data and AI Practice in the Kingdom"
 code: "FN-106"
-version: "2027.1.0"
+version: "2027.2.0"
 language: "en"
 view: "trainee"
 source: "https://sdaiaacademy.github.io/fn-106/index.html"
@@ -23,7 +23,7 @@ Participants make one small build lawful and responsible: a parent-enquiry assis
 
 ## The case study
 
-**Rawafid Schools Group.** Rawafid Schools Group is a fictional private school group with four campuses and about 1,200 students. Its systems lead built Wafi, an assistant that drafts replies to parents from attendance and fee records with a language model, and its data protection officer must now make that build lawful and responsible. Every record is synthetic, generated with a fixed seed, and planted with the problems the labs find: a prompt that carries the whole student file, a log kept too long, linkable quasi-identifiers, a partner asking for too much, a non-commercial dataset and a routing rule that only knows English.
+**A private school group with four campuses.** The case organisation is a fictional private school group with four campuses and about 1,200 students. Its systems lead built the parent-enquiry assistant, which drafts replies to parents from attendance and fee records with a language model, and its data protection officer must now make that build lawful and responsible. Every record is synthetic, generated with a fixed seed, and planted with the problems the labs find: a prompt that carries the whole student file, a log kept too long, linkable quasi-identifiers, a partner asking for too much, a non-commercial dataset and a routing rule that only knows English.
 
 ## The course
 
@@ -35,7 +35,7 @@ Slides: https://sdaiaacademy.github.io/fn-106/slides/day1.md
   - Identify the personal and sensitive data a build reads, sends, logs and stores
   - Draw a data flow diagram of an AI assistant with every store and external party
   - Name the PDPL obligation that applies at each step of the flow
-  - [Lab 1.1: Trace Wafi's personal data (25 min)](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_1_map_every_field.ipynb)
+  - [Lab 1.1: Trace the assistant's personal data (25 min)](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D1_1_map_every_field.ipynb)
 - **Session 2: Lawful basis and minimisation**
   - Choose a legal basis and a purpose for each flow of a build
   - Test each field against the purpose and remove what it does not need
@@ -71,19 +71,19 @@ Slides: https://sdaiaacademy.github.io/fn-106/slides/day2.md
   - Cut a request down to the minimum data its purpose needs
   - Draft the conditions under which data may be shared
   - [Lab 2.3: A partner's data request (25 min)](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_3_assess_partner_entity.ipynb)
-- **Session 4: Licences and provenance**
-  - Read the licence of a model and of a dataset from its card
-  - Record use restrictions and obligations in a licence register
+- **Session 4: Data licences and provenance**
+  - Read the licence and the provenance of a dataset from its card
+  - Record conditions, obligations and provenance in a licence register
   - Name the national instrument that decides a given question
-  - [Lab 2.4: Licences and provenance (25 min)](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_4_check_licences_two.ipynb)
+  - [Lab 2.4: Data licences and provenance (25 min)](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D2_4_check_licences_two.ipynb)
 
 ### Day 3: Ethics and risk in practice
 
 Slides: https://sdaiaacademy.github.io/fn-106/slides/day3.md
 
 - **Session 1: Principles into tests**
-  - Translate an ethics principle into a measurable check
-  - Set a threshold and a pass rule for each check
+  - Map each of the seven AI Ethics Principles to what the build must do
+  - Translate an ethics principle into a measurable check with a threshold and a pass rule
   - Run checks over a recorded run and read the failures
   - [Lab 3.1: Three checks (25 min)](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_1_write_three_checks.ipynb)
 - **Session 2: Testing the assistant**
@@ -134,7 +134,7 @@ A responsible build pack for the assistant or the participant's own build (regis
 - **Language model for the build:** a free hosted endpoint used only with synthetic data (an OpenRouter free model), a scripted stand-in model that runs without a key, a small open-weight model served locally, for real data (not used in the labs)
 - **Personal data detection:** regular-expression rules, Presidio
 - **De-identification and linkage testing:** dataframe joins on quasi-identifiers (pandas), ARX
-- **Licence references:** the SPDX licence list, model and dataset cards
+- **Licence references:** the SPDX licence list, dataset cards
 - **Diagramming:** Mermaid, draw.io
 
 ## Prerequisites
@@ -174,9 +174,7 @@ A responsible build pack for the assistant or the participant's own build (regis
 ### Licences, cards and tools
 
 - [SPDX License List](https://spdx.org/licenses/)
-- [Qwen3-4B model card and licence (Hugging Face)](https://huggingface.co/Qwen/Qwen3-4B)
-- [Gemma Terms of Use (Google)](https://ai.google.dev/gemma/terms)
-- [Gemma 3 4B instruction-tuned model card (Hugging Face)](https://huggingface.co/google/gemma-3-4b-it)
+- [Creative Commons Attribution-ShareAlike 4.0 International, licence deed](https://creativecommons.org/licenses/by-sa/4.0/)
 - [Alpaca dataset card (Hugging Face)](https://huggingface.co/datasets/tatsu-lab/alpaca)
 - [OpenRouter models list](https://openrouter.ai/models)
 - [Presidio, personal data detection and anonymisation framework](https://presidio.dataprivacystack.org/)
@@ -187,4 +185,4 @@ A responsible build pack for the assistant or the participant's own build (regis
 
 SDAIA Academy · Data & AI Foundations Track · Responsible Data and AI Practice in the Kingdom
 
-Course version 2027.1.0 · engine 1.0.2 · built 2026-12-14 · commit 342b56a
+Course version 2027.2.0 · engine 1.0.3 · built 2026-12-15 · commit cc4675a

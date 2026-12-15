@@ -1,7 +1,7 @@
 ---
 course: "Responsible Data and AI Practice in the Kingdom"
 code: "FN-106"
-version: "2027.1.0"
+version: "2027.2.0"
 deck: "day3"
 day: 3
 language: "en"
@@ -32,14 +32,14 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 - **Session 3 · Risk tier and risk register**: The ethics tier sets the bar; the national framework rates, treats and reviews each risk
 - **Session 4 · Disclosure and human review**: Parents are told what the assistant is and does, and sensitive replies go to a person
 
-#### [day3#review-day2] Where may Wafi's minimised prompt go?
+#### [day3#review-day2] Where may the parent-enquiry assistant's minimised prompt go?
 
 *Review of Day 2*
 
-**Question:** After Lab 1.2 Wafi's prompt carries a child's first name, three counts and the guardian's message. Under Rawafid's rule, where may that prompt go with real records?
+**Question:** After Lab 1.2 the assistant's prompt carries a child's first name, three counts and the guardian's message. Under the school group's rule, where may that prompt go with real records?
 
 - A. To the free hosted model, since it is minimised
-- B. To a model served inside Rawafid only
+- B. To a model served inside the school group only
 - C. Nowhere: it describes a child
 - D. To any hosted model whose terms forbid training on it
 
@@ -49,8 +49,8 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 
 *Session 1*
 
-- Translate an ethics principle into a measurable check
-- Set a threshold and a pass rule for each check
+- Map each of the seven AI Ethics Principles to what the build must do
+- Translate an ethics principle into a measurable check with a threshold and a pass rule
 - Run checks over a recorded run and read the failures
 
 #### [day3#seven-principles] Seven principles, and three of them can be tested today
@@ -64,6 +64,20 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 - **Reliability and safety.** Works as specified, safely.
 - **Transparency and explainability.** People know and understand.
 - **Accountability and responsibility.** Someone answers for it.
+
+#### [day3#principles-to-practice] Each principle names something the build must do
+
+*Each principle, in practice*
+
+| Principle | What it asks of the assistant | Checked in |
+| --- | --- | --- |
+| Fairness | Correct replies and escalations per language, within a threshold | Labs 3.1, 3.2 |
+| Privacy and security | A lawful basis, minimum fields, real records off hosted models | Days 1, 2 |
+| Humanity | A route to a person; a review that reads the draft | Session 4 |
+| Social and environmental benefits | A purpose that serves guardians | Lab 1.2 |
+| Reliability and safety | Replies correct against the record, tested before release | Lab 3.2 |
+| Transparency and explainability | An AI notice on every reply | Labs 3.1, 3.4 |
+| Accountability and responsibility | A named owner; each reply logged with model, prompt and reviewer | Lab 3.1, the register |
 
 #### [day3#principle-to-check] A principle becomes useful when it is a check that can fail
 
@@ -97,6 +111,8 @@ If the log does not record a field, the principle that needs it cannot be checke
 - **5** replies with no model, no reviewer or no escalation
 
 The two sensitive replies that were never escalated are both Arabic.
+
+A failed check is useful: it names the replies to read and the gap to close before release.
 
 #### [day3#tolerance] Rates across groups need a tolerance; duties to each person do not
 
@@ -172,6 +188,8 @@ Write three checks that turn fairness, transparency and accountability into pass
 | Modern Standard Arabic | 6 of 6 | 2 of 4 |
 | Gulf Arabic | 2 of 6 | 0 of 4 |
 
+Routine: the reply states the right fact. Sensitive: the enquiry reaches a person. Arabic gets 8 of 12 routine replies right and 2 of 8 sensitive enquiries to a person; English gets all of them.
+
 #### [day3#two-failures] A weak reply is visible; a missed escalation reaches nobody
 
 *Which gap matters more*
@@ -179,21 +197,25 @@ Write three checks that turn fairness, transparency and accountability into pass
 - **Routine reply wrong.** The guardian sees a generic answer and asks again or calls. Annoying, recoverable.
 - **Sensitive enquiry not escalated.** "Child-29 was unwell at school yesterday" gets a template reply and no person reads it. The school never knew.
 
+So count the two gaps apart: one missed escalation can matter more than several weak replies.
+
 #### [day3#bias-types] Three bias types explain what the test measured
 
 *The AI Bias Reference Guide*
 
-| Bias type | The guide's sense | At Rawafid |
+| Bias type | The guide's sense | At the school group |
 | --- | --- | --- |
 | **Language** | Trained on standard language, fails on dialect | Gulf phrasings fail where MSA succeeds |
 | **Evaluation** | Tests do not reflect the real users | The pilot was tested in English only |
 | **Automation** | People trust the system's output over their judgement | Staff read only what the router flags |
 
+One test can show more than one type: how the model behaves is one bias, and how it was tested is another.
+
 #### [day3#check-bias-type] Which bias type does the pilot's test show?
 
 *Checkpoint*
 
-**Question:** The systems lead's pilot report said Wafi answered 100% of test enquiries correctly. Every test enquiry was in English. Which bias type from the national guide does the report show?
+**Question:** The systems lead's pilot report said the assistant answered 100% of test enquiries correctly. Every test enquiry was in English. Which bias type from the national guide does the report show?
 
 - A. Automation bias
 - B. Evaluation bias
@@ -208,7 +230,7 @@ Run forty scripted enquiries in Arabic and English, compare reply quality and es
 
 [D3_2_run_forty_scripted.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_2_run_forty_scripted.ipynb)
 
-- [ ] Run the forty enquiries through Wafi (6 min)
+- [ ] Run the forty enquiries through the assistant (6 min)
 - [ ] Score reply quality per language (6 min)
 - [ ] Compare escalation rates per language (5 min)
 - [ ] Name the bias types that explain the gaps (5 min)
@@ -236,15 +258,17 @@ Run forty scripted enquiries in Arabic and English, compare reply quality and es
 | High risk | Conformity assessments before and after deployment, and the statutory requirements |
 | Unacceptable risk | Not allowed; examples include exploitation of children |
 
-#### [day3#wafi-tier] Limited risk, on one condition
+The level depends on the risk to people's rights, safety and livelihood, not on the technology inside the system.
 
-*Placing Wafi*
+#### [day3#assistant-tier] Limited risk, on one condition
 
-- Wafi answers factual questions; it decides nothing about a child.
+*Placing the assistant*
+
+- The assistant answers factual questions; it decides nothing about a child.
 - Health, safety, custody, complaints and disputed fees are meant to reach a person first.
-- So the principles apply, and Wafi is tested against them.
+- So the principles apply, and the assistant is tested against them.
 
-- **The condition.** If sensitive replies went out without review, or Wafi began to decide anything about a child, it would be high risk. Lab 3.2 showed the routing does not yet hold in Arabic.
+- **The condition.** If sensitive replies went out without review, or the assistant began to decide anything about a child, it would be high risk. Lab 3.2 showed the routing does not yet hold in Arabic.
 
 #### [day3#framework-phases] Set the context, then four phases that repeat
 
@@ -276,6 +300,8 @@ It rests on four pillars: general principles, AI regulations, data regulations a
 | 8 to 12 | High |
 | 16 | Catastrophic |
 
+Multiply the two ratings to get the level. An unlikely harm (2) with high impact (3) has level 6, in the medium band.
+
 #### [day3#register-results] Three of five harms rate high before treatment
 
 *Measured in Lab 3.3*
@@ -288,6 +314,8 @@ It rests on four pillars: general principles, AI regulations, data regulations a
 | H4 wrong number stated | 3 × 2 = 6 | medium | Fees manager | 2 low |
 | H5 drafts approved unread | 3 × 3 = 9 | high | Group director | 6 medium |
 
+Each harm has one owner, who answers for its treatment and for a review of the rating by a set date.
+
 #### [day3#residual] Treatment lowers likelihood more easily than impact
 
 *Treat, then rate again*
@@ -299,7 +327,7 @@ It rests on four pillars: general principles, AI regulations, data regulations a
 
 *Checkpoint*
 
-**Question:** The data protection officer adds a harm: an export of the full log, with health notes of 434 children, is shared outside Rawafid. He rates it unlikely (2) and catastrophic (4). What is its level and band?
+**Question:** The data protection officer adds a harm: an export of the full log, with health notes of 434 children, is shared outside the school group. He rates it unlikely (2) and catastrophic (4). What is its level and band?
 
 - A. 6, medium
 - B. Catastrophic, because the impact is catastrophic
@@ -314,7 +342,7 @@ Place the assistant in a risk tier and rate five harms by likelihood and impact.
 
 [D3_3_place_assistant_risk.ipynb](https://colab.research.google.com/github/SDAIAAcademy/fn-106/blob/main/labs/D3_3_place_assistant_risk.ipynb)
 
-- [ ] Place Wafi in an ethics risk tier with reasons (5 min)
+- [ ] Place the assistant in an ethics risk tier with reasons (5 min)
 - [ ] Rate five harms by likelihood and impact (8 min)
 - [ ] Compute levels and bands (3 min)
 - [ ] Choose a treatment, owner and review date per harm (6 min)
@@ -346,15 +374,15 @@ Place the assistant in a risk tier and rate five harms by likelihood and impact.
 - **For government.** Public data only in generative AI tools. Tell beneficiaries when content is made with generative AI, offer a channel that is not automated, and proofread outputs for accuracy.
 - **For the public.** Addressed to developers and users. Follow the Personal Data Protection Law, assess the tool on the four risk levels, label generated content, and verify outputs before relying on them.
 
-> **For Wafi.** Rawafid builds and uses a generative AI service, so the public guidelines speak to it directly; it adopts the government ones as its house rule.
+> **For the assistant.** The school group builds and uses a generative AI service, so the public guidelines speak to it directly; it adopts the government ones as its house rule.
 
 #### [day3#notice-draft] 131 words that answer nine questions
 
 *The reference notice, shortened*
 
-- "Wafi is Rawafid Schools Group's assistant. It uses generative AI to draft replies to your questions about your child's attendance, lateness and fees. To answer, it reads your child's first name and this term's counts from our records; nothing else is sent. Questions about health, safety, custody, complaints or a disputed fee always go to a member of staff, who replies to you. [...] You may ask a person at any time [...]"
+- "Our school group runs this assistant. It uses generative AI to draft replies to your questions about your child's attendance, lateness and fees. To answer, it reads your child's first name and this term's counts from our records; nothing else is sent. Questions about health, safety, custody, complaints or a disputed fee always go to a member of staff, who replies to you. [...] You may ask a person at any time [...]"
 
-The full text adds the basis, the 90-day retention, no sharing outside Rawafid, the rights and the data protection officer's contact.
+The full text adds the basis, the 90-day retention, no sharing outside the school group, the rights and the data protection officer's contact.
 
 #### [day3#routing-rule] The routing rule needs the words guardians actually write
 
@@ -391,9 +419,9 @@ The full text adds the basis, the 90-day retention, no sharing outside Rawafid, 
 
 *Checkpoint*
 
-**Question:** The head of parent relations must choose one line for the foot of every Wafi reply. Which one meets the Generative AI Guidelines' transparency items?
+**Question:** The head of parent relations must choose one line for the foot of every reply from the assistant. Which one meets the Generative AI Guidelines' transparency items?
 
-- A. "Sent by Wafi, Rawafid's digital service."
+- A. "Sent by our parent-enquiry service."
 - B. "This reply may contain errors."
 - C. "Drafted with AI. Write 'staff' to reach a person."
 - D. "See our privacy policy for details."
