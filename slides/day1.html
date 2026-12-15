@@ -70,7 +70,7 @@ uv run jupyter lab</code></pre>
   <div class="kicker">Refresher</div>
   <h2>Three ideas this course builds on</h2>
   <ul class="bullets">
-    <li class="frag">A <b>language model</b> is generative AI for text: it writes a reply piece by piece, predicting each from the text so far.</li>
+    <li class="frag">A <b>language model</b> is AI that generates text: it writes a reply piece by piece, predicting each from the text so far.</li>
     <li class="frag">A <dfn>prompt</dfn> is the text a build sends the model in one call: instructions, data and the user's message.</li>
     <li class="frag">A <b>hosted model</b> runs on a provider's servers and is called over a web API: every prompt leaves your systems.</li>
   </ul>
@@ -85,7 +85,7 @@ uv run jupyter lab</code></pre>
       <li class="frag"><b>Directly:</b> a name, a national ID number, a mobile number.</li>
       <li class="frag"><b>Indirectly:</b> a campus, a grade and a date of birth together.</li>
       <li class="frag" data-frag="sensitive"><dfn>Sensitive data</dfn> is a list the law names: origin, beliefs, criminal and security data, biometric, genetic and health data, unknown parentage.</li>
-      <li class="frag">The <b>Personal Data Protection Law (PDPL)</b> covers processing in the Kingdom, and abroad of residents' data.</li>
+      <li class="frag">The <b>Personal Data Protection Law (PDPL)</b> covers processing in the Kingdom, and abroad for people living here.</li>
     </ul>
     <div class="card c-coral frag" data-frag="sensitive"><h4>At the school group</h4><p class="small mb0">An "asthma flare" note on an absence is health data.</p></div>
   </div>
@@ -142,7 +142,7 @@ uv run jupyter lab</code></pre>
     <div class="stat center frag" data-frag="kinds"><div class="big">8</div><div class="lbl">of them identifiers</div></div>
     <div class="stat center frag" data-frag="kinds"><div class="big">1</div><div class="lbl">sensitive: the health notes</div></div>
   </div>
-  <p class="small mt frag">The whole student record, the guardian's name, national ID and mobile, and three counts. The question needed one.</p>
+  <p class="small mt frag">The whole student record, the guardian's name, national ID and mobile, and three counts. The question needed one count.</p>
   <aside class="notes"><p>Ask first: a guardian asks how many days their child was absent. How many fields leave the school group to answer it? Press 1: 21. Press 2: eight identify someone directly, one is sensitive. Press 3: what they are, and what the question needed. Numbers from the solution run of Lab 1.1: 37 distinct fields in the trace, 21 sent to the model provider, eight of them identifiers (student number, both names, the student's national ID, guardian number, the guardian's name, national ID and mobile), and the health notes. Do not show the field list yet: participants build it in the lab.</p></aside>
 </section>
 
@@ -318,8 +318,8 @@ prompt = ("You are the parent-enquiry assistant ... using only these facts.\n"
 
 <section class="slide" id="keyed-hash" data-lo="LO4">
   <div class="kicker">How to pseudonymise</div>
-  <h2>Use a keyed hash, and keep the key away from the data</h2>
-  <div class="callout recap"><b>Recap.</b> A <b>hash</b> turns a value into a short code, the same code every time.</div>
+  <h2>Code with a secret key; keep the key away from the data</h2>
+  <div class="callout recap"><b>Recap.</b> A <dfn>hash</dfn> turns a value into a short code, the same code every time.</div>
   <div class="cols cols-2">
     <pre class="code s" data-file="Lab 1.3"><code class="language-python">def code(value, key):
     mac = hmac.new(key.encode(), value.encode(),
@@ -331,12 +331,12 @@ out = df.drop(columns=["full_name",
 out["student_id"] = out["student_id"].map(
     lambda v: code(v, KEY))</code></pre>
     <ul class="bullets">
-      <li class="frag">A keyed hash, here <b>HMAC</b>, mixes in a secret key: without it, nobody can recompute a code.</li>
+      <li class="frag">A keyed hash, here <b>HMAC</b> (hash-based message authentication code), mixes in a secret key: without it, nobody can recompute a code.</li>
       <li class="frag">Same person, same code: records in different files still match.</li>
-      <li class="frag">A <b>plain</b> hash is not a pseudonym: anyone can hash every student number and look it up.</li>
+      <li class="frag">A <b>plain</b> hash is not a pseudonym: anyone can hash every student number.</li>
     </ul>
   </div>
-  <aside class="notes"><p>The recap is one line: a hash is the same code for the same value, every time. Read the code: names and national ID dropped, the student number replaced. Press 1: the key, and HMAC as the standard keyed hash. Press 2: why codes still let records line up. Before press 3 ask: why not a plain SHA-256 hash of the student number? Press 3: the answer. The stretch of Lab 1.3 shows the plain-hash failure: 1,200 student numbers are reversed in a fraction of a second. The lab key in data/lab_key.txt is for synthetic data only; in a real build the key lives in a secrets manager, not in the repository.</p></aside>
+  <aside class="notes"><p>The recap is one line: a hash is the same code for the same value, every time. Read the code: names and national ID dropped, the student number replaced. Press 1: the key, and HMAC as the standard keyed hash. Press 2: why codes still let records line up. Before press 3 ask: why not a plain SHA-256 hash of the student number? Press 3: the answer; there are few student numbers, so anyone can hash them all and look each code up. The stretch of Lab 1.3 shows the plain-hash failure: 1,200 student numbers are reversed in a fraction of a second. The lab key in data/lab_key.txt is for synthetic data only; in a real build the key lives in a secrets manager, not in the repository.</p></aside>
 </section>
 
 <section class="slide" id="quasi-identifiers" data-lo="LO4">
@@ -349,7 +349,7 @@ out["student_id"] = out["student_id"].map(
     <div class="arrow frag" data-frag="page">←</div>
     <div class="step c-teal frag" data-frag="page"><b>Public page</b>sports-day results: name, campus, grade, gender, date of birth</div>
   </div>
-  <p class="mt frag">Together they almost always point to one child. They are <dfn data-term="quasi-identifier">quasi-identifiers</dfn>; linking a record back to its person is <dfn data-term="re-identification|re-identifies|re-identified|re-identify">re-identification</dfn>.</p>
+  <p class="mt frag">Together they can point to one child. They are <dfn data-term="quasi-identifier">quasi-identifiers</dfn>; linking a record back to its person is <dfn data-term="re-identification|re-identifies|re-identified|re-identify">re-identification</dfn>.</p>
   <aside class="notes"><p>The file is on screen. Press 1: the school group's own public page, which carries names. Press 2: the match on the four columns the two share. Before press 3 ask: can the file still point to a child? Press 3: yes, and the two names. The public page is the school group's own website: 320 names of children in races, with dates of birth for the age categories. The attack needs nothing but a dataframe merge (a join: rows of two tables matched on shared columns). ARX is a full tool for this kind of test; in the lab a pandas merge is enough.</p></aside>
 </section>
 
@@ -462,25 +462,25 @@ out["student_id"] = out["student_id"].map(
     <div class="stat center frag"><div class="big">1,027</div><div class="lbl">of 1,315 log rows older than 90 days: 78%</div></div>
     <ul class="bullets">
       <li>The rule: 60 days for complaints to arrive, plus 30 to investigate them.</li>
-      <li class="frag" data-frag="rows">The oldest row is from the pilot's first week, 2025-09-14.</li>
-      <li class="frag" data-frag="rows">Each row holds a full prompt: a child's record.</li>
+      <li>The oldest row is from the pilot's first week, 2025-09-14.</li>
+      <li class="frag">Each row holds a full prompt: a child's record.</li>
     </ul>
   </div>
-  <aside class="notes"><p>The rule and its reason are on screen. Ask for a guess first. Press 1: 1,027 of 1,315 rows, 78% of the log, should not exist. Press 2: how old, and what each row holds. From the solution run: 1,027 of 1,315 rows (78%) are past a 90-day rule. The period is the school group's decision, justified by the purpose of the log (the DPO agreed complaints arrive within 60 days). A participant who picks 30 days should be asked how a complaint on day 45 would then be investigated.</p></aside>
+  <aside class="notes"><p>The rule and the oldest row are on screen. Ask for a guess first. Press 1: 1,027 of 1,315 rows, 78% of the log, should not exist. Press 2: what each row holds. From the solution run: 1,027 of 1,315 rows (78%) are past a 90-day rule. The period is the school group's decision, justified by the purpose of the log (the DPO agreed complaints arrive within 60 days). A participant who picks 30 days should be asked how a complaint on day 45 would then be investigated.</p></aside>
 </section>
 
 <section class="slide" id="breach-three-stages" data-lo="LO1">
   <div class="kicker">When data leaks</div>
-  <h2>Personal data disclosed, destroyed or reached without authority is a <dfn>breach</dfn>: three stages follow</h2>
+  <h2>An incident that discloses, destroys or gives unauthorised access to personal data is a <dfn>breach</dfn></h2>
   <div class="flow">
-    <div class="step c-coral frag"><b>1 · Notify SDAIA</b>within 72 hours of becoming aware, when harm is expected</div>
+    <div class="step c-coral frag"><b>1 · Notify SDAIA</b>within 72 hours, when harm is expected</div>
     <div class="arrow frag" data-frag="contain">→</div>
     <div class="step c-teal frag" data-frag="contain"><b>2 · Contain</b>stop it, limit the harm, tell the data subjects</div>
     <div class="arrow frag" data-frag="document">→</div>
     <div class="step c-purple frag" data-frag="document"><b>3 · Document</b>keep the notice, the actions and the lessons</div>
   </div>
   <div class="callout warn mt frag"><b>The clock starts at awareness,</b> not on the day of the breach and not when the investigation ends.</div>
-  <aside class="notes"><p>The heading names the event as the Implementing Regulation defines a personal data breach: disclosure, destruction or unauthorised access, deliberate or accidental. Press 1: notify. Press 2: contain. Press 3: document. Before press 4 ask: 72 hours from when? Press 4: from awareness. Source: Personal Data Breach Incidents Procedural Guide (October 2024), and Implementing Regulation (72 hours). Notification goes through the national data governance platform, which requires registration: do that before an incident. The guide also says a report under the National Cybersecurity Authority's rules does not replace this one.</p></aside>
+  <aside class="notes"><p>The heading follows the Implementing Regulation's definition of a personal data breach (Article 1): any incident that leads to disclosure, destruction or unauthorised access, deliberate or accidental. Three stages follow. Press 1: notify. Press 2: contain. Press 3: document. Before press 4 ask: 72 hours from when? Press 4: from awareness. Source: Personal Data Breach Incidents Procedural Guide (October 2024), and Implementing Regulation (72 hours). Notification goes through the national data governance platform, which requires registration: do that before an incident. The guide also says a report under the National Cybersecurity Authority's rules does not replace this one.</p></aside>
 </section>
 
 <section class="slide" id="five-contents" data-lo="LO1">

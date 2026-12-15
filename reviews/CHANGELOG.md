@@ -5,11 +5,12 @@
 Source: the teaching standard of 15 Dec 2026 (each course stands alone, a term is introduced before it is used, ideas are revealed in the order they are spoken).
 
 - Added: `course-map` (day 1), the generated map of the course after the agenda, and `course-assumes` (day 1), a three-line refresher on language models, prompts and hosted models at the start of Session 1.
-- Added: `"terms"` in course.json: 35 terms, each introduced with `<dfn>` on the slide where the room first meets it (personal data, controller, minimisation, quasi-identifier, classification level, open-weight, tuning, threshold, test set, the four bias types, risk register, residual risk, AI disclosure, recall and others). Recap callouts on `keyed-hash`, `three-things-licensed` and `routing-rule`.
+- Added: `"terms"` in course.json: 37 terms, each introduced with `<dfn>` on the slide where the room first meets it (personal data, controller, minimisation, hash, weights, quasi-identifier, classification level, open-weight, tuning, threshold, test set, the four bias types, risk register, residual risk, AI disclosure, recall and others). Recap callouts on `keyed-hash`, `three-things-licensed`, `paired-test` and `routing-rule`.
 - Changed: progressive reveal on 84 content slides; trainer notes say what each press shows and what to ask before it.
 - Changed: headings that named a term before introducing it, or gave away an answer the room is asked to predict, now introduce it or ask the question, and highlighted table rows no longer mark an answer before it is revealed (for example `who-is-who`, `five-rights`, `two-failures`, `quasi-identifiers`, `ninety-six-percent`, `log-past-its-rule`, `three-results`, `forty-results`, `register-results`, `recall-results`); kickers that named a lab step now name the idea.
+- Changed: the breach heading follows the Implementing Regulation (an incident that discloses, destroys or gives unauthorised access to personal data); the stand-in card no longer names the variety it misses; the router is introduced on `forty-results`; safeguards, conformity assessments and HMAC are glossed.
 - Changed: plain words for terms the course does not teach (a pandas join is "matching", "aggregate" is "summary table", IBANs are "bank accounts", NDMO and SPDX spelled out, MSA written in full, "L × I" as "Likelihood × impact").
-- Tightened: on-slide text of Day 1 to 2,598 words. Labs, data, solutions, assessments, slide ids, outcomes and checkpoint keys unchanged.
+- Tightened: on-slide text of Day 1 to 2,597 words. Labs, data, solutions, assessments, slide ids, outcomes and checkpoint keys unchanged.
 
 ## 2027.2.0 (2026-12-14)
 

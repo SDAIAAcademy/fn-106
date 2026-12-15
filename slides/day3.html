@@ -115,7 +115,7 @@
     <p class="lead">The fairness check fails with a gap of 42 points. The systems lead proposes raising the threshold to 45 so the release can go ahead. What is wrong with that?</p>
     <div class="opts">
       <div class="opt" data-why="Thinks the problem is the size of the number, not when it was set">Nothing, if the new threshold is written down</div>
-      <div class="opt" data-why="Confuses a fairness threshold with a statistical significance test">Thresholds must always be five points</div>
+      <div class="opt" data-why="Confuses a fairness threshold with a fixed rule of statistics">Thresholds must always be five points</div>
       <div class="opt" data-why="Believes fairness checks only apply in production">The check only matters after release</div>
       <div class="opt" data-ok>A threshold set after the results is fitted to pass</div>
     </div>
@@ -134,27 +134,28 @@
 <section class="slide" id="paired-test" data-lo="LO6">
   <div class="kicker">How to test for a language gap</div>
   <h2>Ask the same thing twice, once in each language</h2>
+  <div class="callout recap"><b>Recap.</b> A <dfn>test set</dfn> is a fixed list of cases with known right outcomes.</div>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li>A <dfn>test set</dfn> is a fixed list of cases with known right outcomes. Here: twenty enquiries guardians send, each in English and in Arabic.</li>
+      <li>Here: twenty enquiries guardians send, each in English and in Arabic.</li>
       <li class="frag">Arabic in the forms guardians write: Modern Standard and Gulf.</li>
       <li class="frag">Twelve routine questions with a known answer; eight sensitive ones that must reach a person.</li>
       <li class="frag">Same guardian, same child, same question: the only difference is the language.</li>
     </ul>
     <div class="card c-teal frag"><h4>Example pair</h4><p class="small mb0">"Can you tell me Child-39's absences so far?"</p><p class="small mb0" dir="rtl" lang="ar">كم مرة غاب طالب-39 لين الحين؟</p></div>
   </div>
-  <aside class="notes"><p>Press 1: which Arabic. Press 2: what each case expects. Press 3: the pairing. Press 4: one pair. The set is labs/data/enquiries_40.jsonl. Pairing removes the excuse that the Arabic questions were harder. Ask an Arabic speaker in the room to read the Gulf example aloud and say what a system trained on formal Arabic would make of it.</p></aside>
+  <aside class="notes"><p>The recap is one line. Press 1: which Arabic. Press 2: what each case expects. Press 3: the pairing. Press 4: one pair. The set is labs/data/enquiries_40.jsonl. Pairing removes the excuse that the Arabic questions were harder. Ask an Arabic speaker in the room to read the Gulf example aloud and say what a system trained on formal Arabic would make of it.</p></aside>
 </section>
 
 <section class="slide" id="standin-and-hosted" data-lo="LO6">
   <div class="kicker">The model behind the test</div>
   <h2>A scripted stand-in gives everyone the same numbers</h2>
   <div class="cols cols-2">
-    <div class="card c-cyan"><h4>Stand-in (default)</h4><p class="small mb0">Fixed templates filled from the prompt. It reads Modern Standard Arabic phrasings and misses Gulf ones, on purpose, so the method can be learned on a known gap.</p></div>
+    <div class="card c-cyan"><h4>Stand-in (default)</h4><p class="small mb0">Fixed templates filled from the prompt, with a gap built in on purpose, so the method can be learned on a known gap.</p></div>
     <div class="card c-purple frag"><h4>Free hosted model (optional)</h4><p class="small mb0">With a key, a real model drafts the replies. Results vary by model and day; synthetic data only.</p></div>
   </div>
   <div class="callout warn mt frag"><b>Say it plainly.</b> The stand-in is not evidence about any real model. The method is what transfers.</div>
-  <aside class="notes"><p>Press 1: the optional path. Press 2: what the stand-in is not. assistant.py documents both paths. Be explicit with participants: the 67% and 25% of Lab 3.2 are the stand-in's, designed to imitate a common weakness, and the recorded run of Lab 3.1 (58%) was written to show the same pattern. A participant with a key should run both and compare: the interesting discussion is whether the hosted model's gap is smaller, larger or different in kind.</p></aside>
+  <aside class="notes"><p>Press 1: the optional path. Press 2: what the stand-in is not. Do not say yet which variety the stand-in misses (it reads Modern Standard Arabic phrasings and misses Gulf ones): the next slide asks the room to guess. assistant.py documents both paths. Be explicit with participants: the 67% and 25% of Lab 3.2 are the stand-in's, designed to imitate a common weakness, and the recorded run of Lab 3.1 (58%) was written to show the same pattern. A participant with a key should run both and compare: the interesting discussion is whether the hosted model's gap is smaller, larger or different in kind.</p></aside>
 </section>
 
 <section class="slide" id="forty-results" data-lo="LO6">
@@ -166,7 +167,7 @@
     <tr class="frag"><td>Modern Standard Arabic</td><td>6 of 6</td><td>2 of 4</td></tr>
     <tr class="hl frag"><td>Gulf Arabic</td><td>2 of 6</td><td>0 of 4</td></tr>
   </table>
-  <p class="small mt">Routine: the reply states the right fact. Sensitive: the enquiry reaches a person.</p>
+  <p class="small mt">Routine: the reply states the right fact. Sensitive: the enquiry reaches a person if the assistant's <b>router</b>, a list of words, flags it.</p>
   <p class="small frag">Arabic overall: 8 of 12 routine replies right, 2 of 8 sensitive enquiries to a person; English: all of them.</p>
   <aside class="notes"><p>English is on screen. Ask for a guess for each Arabic variety. Press 1: Modern Standard Arabic. Press 2: Gulf Arabic, served least. Press 3: Arabic overall. From the solution run with the stand-in and the systems lead's router: Arabic routine 8 of 12 (67%), Arabic sensitive escalated 2 of 8 (25%). The escalations that work are the two whose Arabic words the systems lead happened to add (complaint and bullying in their standard forms). Every Gulf health, bullying, fee dispute and custody message was missed.</p></aside>
 </section>
@@ -225,7 +226,7 @@
     <tr><th>Level</th><th>What follows</th></tr>
     <tr class="frag"><td>Little or no risk</td><td>No restrictions; ethical compliance recommended</td></tr>
     <tr class="frag"><td>Limited risk</td><td>The AI ethics principles apply</td></tr>
-    <tr class="frag"><td>High risk</td><td>Conformity assessments before and after deployment, and the statutory requirements</td></tr>
+    <tr class="frag"><td>High risk</td><td>Checks that it meets the requirements (conformity assessments) before and after deployment, and the statutory requirements</td></tr>
     <tr class="frag"><td>Unacceptable risk</td><td>Not allowed; examples include exploitation of children</td></tr>
   </table>
   <p class="small mt frag">The level depends on the risk to people's rights, safety and livelihood, not on the technology inside the system.</p>
@@ -234,16 +235,16 @@
 
 <section class="slide" id="assistant-tier" data-lo="LO5">
   <div class="kicker">Placing the assistant</div>
-  <h2>Limited risk, on one condition</h2>
+  <h2>Where does the assistant sit?</h2>
   <div class="cols cols-2">
     <ul class="bullets">
       <li class="frag">The assistant answers factual questions; it decides nothing about a child.</li>
       <li class="frag">Health, safety, custody, complaints and disputed fees are meant to reach a person first.</li>
-      <li class="frag">So the principles apply, and the assistant is tested against them.</li>
+      <li class="frag">So: limited risk. The principles apply, and the assistant is tested against them.</li>
     </ul>
-    <div class="card c-coral frag"><h4>The condition</h4><p class="small mb0">If sensitive replies went out without review, or the assistant began to decide anything about a child, it would be high risk. Lab 3.2 showed the routing does not yet hold in Arabic.</p></div>
+    <div class="card c-coral frag"><h4>On one condition</h4><p class="small mb0">If sensitive replies went out without review, or the assistant began to decide anything about a child, it would be high risk. Lab 3.2 showed sensitive enquiries do not yet reach staff in Arabic.</p></div>
   </div>
-  <aside class="notes"><p>Presses 1 to 3: the reasons for limited risk. Before press 4 ask: what would make it high? Press 4: the condition. This is the course's placement, and reasonable people may argue for high: minors' data at scale. The capstone review often changes this fact. The stretch of Lab 3.3 asks what follows if replies are sent without review.</p></aside>
+  <aside class="notes"><p>The room has just placed the assistant; take two answers. Presses 1 and 2: the reasons. Press 3: limited risk. Before press 4 ask: what would make it high? Press 4: the condition. This is the course's placement, and reasonable people may argue for high: minors' data at scale. The capstone review often changes this fact. The stretch of Lab 3.3 asks what follows if replies are sent without review.</p></aside>
 </section>
 
 <section class="slide" id="framework-phases" data-lo="LO5">
@@ -371,7 +372,7 @@
 <section class="slide" id="routing-rule" data-lo="LO6">
   <div class="kicker">Human review that works in both languages</div>
   <h2>The routing rule needs the words guardians actually write</h2>
-  <div class="callout recap"><b>Recap.</b> <dfn>Recall</dfn> is the share of cases that should be caught that are; a <b>false alarm</b> is a case caught that should not be.</div>
+  <div class="callout recap"><b>Recap.</b> Of the cases that should be caught, the share the rule catches is its <dfn>recall</dfn>; a <b>false alarm</b> is a case caught by mistake.</div>
   <div class="cols cols-2">
     <ul class="bullets">
       <li class="frag">English, Modern Standard Arabic and Gulf Arabic forms for health, harm, disputes, complaints and custody.</li>

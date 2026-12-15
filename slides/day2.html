@@ -183,12 +183,12 @@
   <div class="kicker">The rule on the six sets</div>
   <h2>Where each data set may go</h2>
   <div class="bars">
-    <div class="row frag"><span>fee_schedule</span><div class="bar c-cyan" style="--w:100%"></div><span class="val">hosted</span></div>
-    <div class="row frag"><span>guardians, fees, summary</span><div class="bar c-teal" style="--w:66%"></div><span class="val">local</span></div>
-    <div class="row frag"><span>students, attendance</span><div class="bar c-coral" style="--w:33%"></div><span class="val">neither</span></div>
+    <div class="row"><span>fee_schedule</span><div class="bar c-cyan frag" data-frag="r1" style="--w:100%"></div><span class="val frag" data-frag="r1">hosted</span></div>
+    <div class="row"><span>guardians, fees, summary</span><div class="bar c-teal frag" data-frag="r2" style="--w:66%"></div><span class="val frag" data-frag="r2">local</span></div>
+    <div class="row"><span>students, attendance</span><div class="bar c-coral frag" data-frag="r3" style="--w:33%"></div><span class="val frag" data-frag="r3">neither</span></div>
   </div>
   <p class="small mt frag">Field by field, all five fields of the minimised prompt are Restricted: <b>local only</b>. Minimised is small, not Public.</p>
-  <aside class="notes"><p>Ask the room to place the six sets with the rule before pressing. Press 1: only the published fee schedule may go to a hosted model. Press 2: three sets locally. Press 3: two nowhere. Press 4: the minimised prompt, field by field. From the solution run: one hosted, three local, two neither (the student file and attendance carry health in notes). For the student and attendance sets, derived counts without notes may go to a local model. The bar lengths only order the three answers; they are not measurements.</p></aside>
+  <aside class="notes"><p>The six sets are on screen without their destinations. Ask the room to place them with the rule before pressing. Press 1: only the published fee schedule may go to a hosted model. Press 2: three sets locally. Press 3: two nowhere. Press 4: the minimised prompt, field by field. From the solution run: one hosted, three local, two neither (the student file and attendance carry health in notes). For the student and attendance sets, derived counts without notes may go to a local model. The bar lengths only order the three answers; they are not measurements.</p></aside>
 </section>
 
 <section class="slide" id="hosted-is-transfer" data-lo="LO1 LO3">
@@ -198,7 +198,7 @@
     <ul class="bullets">
       <li class="frag">Transfer only for listed purposes, without harm to national security or vital interests.</li>
       <li class="frag">With an adequate level of protection abroad, and the <b>minimum</b> data needed.</li>
-      <li class="frag">Otherwise safeguards: standard contractual clauses, binding common rules or a certificate.</li>
+      <li class="frag">Otherwise safeguards: standard contract clauses, rules binding a whole group of companies, or a certificate.</li>
     </ul>
     <div class="card c-coral frag"><h4>Location unknown?</h4><p class="small mb0">Treat it as abroad. If you cannot show where prompts are processed, you cannot show the conditions are met.</p></div>
   </div>
@@ -266,7 +266,7 @@
     <div class="card c-coral flat frag" data-frag="p2"><h4>Legitimate purpose</h4><p class="small mb0">A legal basis; used only for that purpose.</p></div>
     <div class="card c-coral flat frag" data-frag="p2"><h4>Authorised access</h4><p class="small mb0">Identified, verified people.</p></div>
     <div class="card c-cyan flat frag" data-frag="p3"><h4>Transparency</h4><p class="small mb0">Data, level, storage, protection, destruction.</p></div>
-    <div class="card c-cyan flat frag" data-frag="p3"><h4>Accountability</h4><p class="small mb0">Shared, under an agreement.</p></div>
+    <div class="card c-cyan flat frag" data-frag="p3"><h4>Collective accountability</h4><p class="small mb0">Shared, under an agreement.</p></div>
     <div class="card c-purple flat frag" data-frag="p4"><h4>Security</h4><p class="small mb0">Controls per the national rules.</p></div>
     <div class="card c-purple flat frag" data-frag="p4"><h4>Ethical use</h4><p class="small mb0">Fair, honest and trusted use.</p></div>
   </div>
@@ -293,26 +293,26 @@
     <tr><td>grade</td><td class="frag" data-frag="kept">grade band, grades 1 to 9 only</td></tr>
     <tr><td>gender, campus, district</td><td class="frag" data-frag="kept">as they are</td></tr>
     <tr><td>daily attendance records</td><td class="frag" data-frag="kept">absence counts per month</td></tr>
-    <tr><td>names, national IDs, employer, notes, health notes</td><td class="frag" data-frag="refused">refused</td></tr>
+    <tr><td>names, national IDs, employer, notes, health notes</td><td class="frag" data-frag="refused">refused: the study does not need them</td></tr>
   </table>
   <aside class="notes"><p>Ask for each field what the study needs. Press 1: six of eleven survive, in a coarser form. Press 2: the five refused. From the solution run: the extract has 1,043 rows (grades 1 to 9) and ten columns, with a project pseudonym from a key used for this study only. The guardian's employer has nothing to do with commute distance; the district does.</p></aside>
 </section>
 
 <section class="slide" id="district-trade-off" data-lo="LO2 LO4">
   <div class="kicker">The trade-off in the extract</div>
-  <h2>The field the study needs most makes the smallest groups</h2>
+  <h2>The extract, with the district and without it</h2>
   <div class="cols cols-2">
     <div class="stack">
       <div class="stat center"><div class="big">k = 2</div><div class="lbl">with the district: 4 of 96 groups under five</div></div>
       <div class="stat center frag"><div class="big">k = 11</div><div class="lbl">without it: no group under five</div></div>
     </div>
     <ul class="bullets">
-      <li class="frag">Share the district and suppress or merge the small groups before release.</li>
+      <li class="frag">The field the study needs most makes the smallest groups: share it, and suppress or merge them before release.</li>
       <li class="frag">Or compute commute bands inside the school group and share those instead of the district.</li>
       <li class="frag">Either way, write the choice into the conditions.</li>
     </ul>
   </div>
-  <aside class="notes"><p>k with the district is on screen. Before press 1 ask: what happens to k without the district? Press 1: 11. Presses 2 and 3: the two ways out. Press 4: write it down. From Lab 2.3's run on campus, district, grade band and gender. This links Day 1 Session 3 to sharing: the minimisation of a request is measured the same way as a pseudonymisation.</p></aside>
+  <aside class="notes"><p>k with the district is on screen. Before press 1 ask: what happens to k without the district? Press 1: 11. Press 2: the trade-off, and the first way out. Press 3: the second. Press 4: write it down. From Lab 2.3's run on campus, district, grade band and gender. This links Day 1 Session 3 to sharing: the minimisation of a request is measured the same way as a pseudonymisation.</p></aside>
 </section>
 
 <section class="slide" id="conditions-of-sharing" data-lo="LO2">
@@ -357,8 +357,8 @@
 
 <section class="slide" id="three-things-licensed" data-lo="LO2">
   <div class="kicker">What you reuse</div>
-  <h2>Weights, code and data each carry their own terms</h2>
-  <div class="callout recap"><b>Recap.</b> A model's <b>weights</b> are the numbers it learned in training; an <dfn>open-weight</dfn> model publishes them for anyone to download.</div>
+  <h2>Model, code and data each carry their own terms</h2>
+  <div class="callout recap"><b>Recap.</b> A model's <dfn>weights</dfn> are the numbers it learned in training; an <dfn>open-weight</dfn> model publishes them for anyone to download.</div>
   <div class="cols cols-3 gap-s">
     <div class="card c-teal frag"><h4>Weights</h4><p class="small mb0">An open-source licence, or the vendor's own terms with a use policy.</p></div>
     <div class="card c-cyan frag"><h4>Code</h4><p class="small mb0">Usually a standard licence in the repository.</p></div>
@@ -371,7 +371,7 @@
 
 <section class="slide" id="spdx" data-lo="LO2">
   <div class="kicker">A shared vocabulary</div>
-  <h2>An SPDX identifier names one exact licence text</h2>
+  <h2>An SPDX (Software Package Data Exchange) identifier names one exact licence text</h2>
   <div class="cols cols-2">
     <table class="t small">
       <tr><th>Licence</th><th>SPDX identifier</th></tr>
@@ -381,7 +381,7 @@
       <tr><td>Terms outside the list</td><td><code>LicenseRef-</code> and a name</td></tr>
     </table>
     <ul class="bullets">
-      <li class="frag">SPDX (Software Package Data Exchange) keeps the list: a register, a scanner and a lawyer then mean the same thing.</li>
+      <li class="frag">SPDX keeps the list: a register, a scanner and a lawyer then mean the same thing.</li>
       <li class="frag">A dataset's card, its description page, carries a licence tag; read the licence it points to.</li>
       <li class="frag">Record the date you checked: terms change.</li>
     </ul>
@@ -400,7 +400,7 @@
     <tr class="frag"><td><b>ND</b></td><td>No adapted version may be shared</td><td>No shared translation or cleaned copy</td></tr>
   </table>
   <div class="callout warn mt frag"><b>A licence is not a lawful basis.</b> It grants rights in the text; personal data inside it still falls under the PDPL.</div>
-  <aside class="notes"><p>Presses 1 to 4: one condition each; before each ask what it would mean for the assistant's tuning data. Press 5: the licence and the law answer different questions. Source: the Creative Commons licence deeds (version 4.0), listed in the course sources. Whether a model tuned on a ShareAlike dataset is itself an "adapted version" is not settled; record the question in the register and take advice before publishing such a model. NC is about the use, not the user: the deeds define it as use not primarily intended for commercial advantage or monetary compensation. The assistant serves families who pay fees, so the course treats its use as commercial. Model weight licences (open-source licences and vendors' own terms with use policies) are AE-207's subject.</p></aside>
+  <aside class="notes"><p>Presses 1 to 4: one condition each, with what it means for the assistant's tuning data. Press 5: the licence and the law answer different questions. Source: the Creative Commons licence deeds (version 4.0), listed in the course sources. Whether a model tuned on a ShareAlike dataset is itself an "adapted version" is not settled; record the question in the register and take advice before publishing such a model. NC is about the use, not the user: the deeds define it as use not primarily intended for commercial advantage or monetary compensation. The assistant serves families who pay fees, so the course treats its use as commercial. Model weight licences (open-source licences and vendors' own terms with use policies) are AE-207's subject.</p></aside>
 </section>
 
 <section class="slide" id="three-datasets" data-lo="LO2">
