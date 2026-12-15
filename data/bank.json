@@ -6,7 +6,7 @@
     "code": "FN-106",
     "title": "Responsible Data and AI Practice in the Kingdom",
     "lang": "en",
-    "version": "2027.2.0"
+    "version": "2027.3.0"
   },
   "questions": [
     {
@@ -323,7 +323,7 @@
       "explanation": "The threshold defines fair before the run; moving it after a failure hides the gap instead of treating it.",
       "misconceptions": [
         "Thinks the problem is the size of the number, not when it was set",
-        "Confuses a fairness threshold with a statistical significance test",
+        "Confuses a fairness threshold with a fixed rule of statistics",
         "Believes fairness checks only apply in production",
         ""
       ],

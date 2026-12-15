@@ -1,7 +1,7 @@
 ---
 course: "Responsible Data and AI Practice in the Kingdom"
 code: "FN-106"
-version: "2027.2.0"
+version: "2027.3.0"
 deck: "day2"
 day: 2
 language: "en"
@@ -53,16 +53,17 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 - Assign a classification level with an evidence-based reason
 - Spot aggregates that still reveal individuals
 
+Course map: Day 2 of 3, session 1 of 4
+
 #### [day2#why-classify] A classification level is a decision about handling, made once
 
 *What classification is for*
 
 - Every data set gets a level when it is created or received.
 - The level decides access, storage, sharing, publication and, today, which model may see it.
-- Data not yet classified is treated as **Restricted** until it is.
 - The level is reviewed within a month of the first classification.
 
-- **Whose policy?** The NDMO Data Classification Policy is written for public entities. A private school group with four campuses (the case organisation) adopts it in its own data policy; the PDPL binds it by law.
+- **Whose policy?** The Data Classification Policy of the National Data Management Office (NDMO) is written for public entities. The school group adopts it in its own data policy; the PDPL binds it by law.
 
 #### [day2#four-levels] The level follows the impact of unauthorised disclosure
 
@@ -75,7 +76,7 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 | **Restricted** | Low: limited | Personal identifiers, a medical file, individual transactions |
 | **Public** | None | Published statistics, public announcements |
 
-Restricted has sub-levels by scale: **A** a whole sector, **B** several entities or a group of individuals, **C** one entity or one individual.
+Restricted has sub-levels by scale: **A** a whole sector, **B** several entities or a group of individuals, **C** one entity or one individual. Data not yet classified is treated as Restricted.
 
 #### [day2#impact-categories] Ask what disclosure would harm, then how badly and for how long
 
@@ -105,9 +106,9 @@ The level weighs the duration of the damage, the time to recover and its scale. 
 - **Principle 4 · highest level of protection.** If a data set integrates parts with different levels, the highest level applies.
 - **At the school group.** The fee schedule (Public) joined with each family's balance (Restricted) is Restricted. So is a prompt that carries one Restricted field.
 
-#### [day2#small-cells] An aggregate table can still describe one child
+#### [day2#small-cells] A summary table can still describe one child
 
-*Measured in Lab 2.1*
+*Small cells*
 
 **12 / 95** cells of the attendance summary hold fewer than five students
 
@@ -115,14 +116,14 @@ The level weighs the duration of the damage, the time to recover and its scale. 
 - A cell of one student **is** that student's attendance.
 - Until small cells are suppressed or merged, the table is Restricted.
 
-#### [day2#register-day2] Six sets, two levels, one reason each
+#### [day2#register-day2] Six sets, a level and a reason each
 
 *The register*
 
 | Set | Level | Reason |
 | --- | --- | --- |
 | fee_schedule | Public | Already published |
-| guardians | Restricted B | Names, national IDs, mobiles, IBANs |
+| guardians | Restricted B | Names, national IDs, mobiles, bank accounts |
 | students | Restricted B | Children's identities and health notes |
 | attendance | Restricted B | Absences, with notes that can reveal health |
 | fees | Restricted B | Detailed statements of individual transactions |
@@ -164,12 +165,14 @@ Classify the six data sets with the policy's impact categories and record the re
 - Apply the rule to data sets and to the fields of a prompt
 - Recognise a hosted endpoint abroad as a transfer outside the Kingdom
 
+Course map: Day 2 of 3, session 2 of 4
+
 #### [day2#three-destinations] Three destinations: a hosted service, a model you run, or no model
 
 *Where a prompt can go*
 
 - **Hosted.** A provider's model over an API. Fast to start; the data leaves you, under the provider's terms and location.
-- **Locally served.** An open-weight model on your own machines in the Kingdom. The data stays under your controls.
+- **Locally served.** A model you download and run on your own machines in the Kingdom. The data stays under your controls.
 - **Neither.** Some data has no business in a prompt at all. Minimisation decides before any model does.
 
 #### [day2#genai-guideline-rule] Generative AI tools get Public data only
@@ -178,7 +181,7 @@ Classify the six data sets with the policy's impact categories and record the re
 
 - The Generative AI Guidelines for Government: do not enter data classified **Restricted or higher** into generative AI tools.
 - Limit their use to data classified **Public**; check the tool's privacy, disclosure and sharing terms.
-- Data analysis with generative AI is limited to Public or open data sets.
+- Data analysis with generative AI is limited to Public data sets.
 
 - **The school group's reading.** The rule covers hosted services the school group does not control. A model the school group runs itself, under the source system's access rules, may see minimised Restricted fields.
 
@@ -198,9 +201,9 @@ def destination(level, has_sensitive):
 
 Pseudonymised data keeps its Restricted level, so pseudonymising does not change the answer.
 
-#### [day2#six-sets-destinations] Only the published fee schedule may go to a hosted model
+#### [day2#six-sets-destinations] Where each data set may go
 
-*Measured in Lab 2.2*
+*The rule on the six sets*
 
 | Item | Value |
 | --- | --- |
@@ -210,13 +213,13 @@ Pseudonymised data keeps its Restricted level, so pseudonymising does not change
 
 Field by field, all five fields of the minimised prompt are Restricted: **local only**. Minimised is small, not Public.
 
-#### [day2#hosted-is-transfer] A hosted endpoint outside the Kingdom makes every prompt a transfer
+#### [day2#hosted-is-transfer] A hosted model outside the Kingdom makes every prompt a transfer
 
 *The other half of the question*
 
 - Transfer only for listed purposes, without harm to national security or vital interests.
 - With an adequate level of protection abroad, and the **minimum** data needed.
-- Otherwise safeguards: standard contractual clauses, binding common rules or a certificate.
+- Otherwise safeguards: standard contract clauses, rules binding a whole group of companies, or a certificate.
 
 - **Location unknown?** Treat it as abroad. If you cannot show where prompts are processed, you cannot show the conditions are met.
 
@@ -266,6 +269,8 @@ Decide for each data set whether it may go to a hosted model, a locally served m
 - Cut a request down to the minimum data its purpose needs
 - Draft the conditions under which data may be shared
 
+Course map: Day 2 of 3, session 3 of 4
+
 #### [day2#partner-request] A research centre asks for three years of attendance, with names
 
 *The request*
@@ -286,9 +291,9 @@ Decide for each data set whether it may go to a hosted model, a locally served m
 - **Legitimate purpose.** A legal basis; used only for that purpose.
 - **Authorised access.** Identified, verified people.
 - **Transparency.** Data, level, storage, protection, destruction.
-- **Accountability.** Shared, under an agreement.
+- **Collective accountability.** Shared, under an agreement.
 - **Security.** Controls per the national rules.
-- **Ethical use.** Fairness, integrity, trust.
+- **Ethical use.** Fair, honest and trusted use.
 
 #### [day2#pdpl-disclosure-research] The PDPL allows research sharing when the data does not identify the child
 
@@ -299,9 +304,9 @@ Decide for each data set whether it may go to a hosted model, a locally served m
 
 > **The health notes fail both.** They are sensitive and they identify; a commute study does not need them.
 
-#### [day2#cut-the-request] Six of eleven requested fields survive, in a coarser form
+#### [day2#cut-the-request] Eleven requested fields, each decided
 
-*Measured in Lab 2.3*
+*The request, field by field*
 
 | Requested | Shared as |
 | --- | --- |
@@ -309,16 +314,16 @@ Decide for each data set whether it may go to a hosted model, a locally served m
 | grade | grade band, grades 1 to 9 only |
 | gender, campus, district | as they are |
 | daily attendance records | absence counts per month |
-| names, national IDs, employer, notes, health notes | refused |
+| names, national IDs, employer, notes, health notes | refused: the study does not need them |
 
-#### [day2#district-trade-off] The field the study needs most makes the smallest groups
+#### [day2#district-trade-off] The extract, with the district and without it
 
 *The trade-off in the extract*
 
 - **k = 2** with the district: 4 of 96 groups under five
 - **k = 11** without it: no group under five
 
-- Share the district and suppress or merge the small groups before release.
+- The field the study needs most makes the smallest groups: share it, and suppress or merge them before release.
 - Or compute commute bands inside the school group and share those instead of the district.
 - Either way, write the choice into the conditions.
 
@@ -372,17 +377,23 @@ Assess a partner entity's request for attendance data against the Data Sharing P
 - Record conditions, obligations and provenance in a licence register
 - Name the national instrument that decides a given question
 
-#### [day2#three-things-licensed] Weights, code and data each carry their own terms
+Course map: Day 2 of 3, session 4 of 4
+
+#### [day2#three-things-licensed] Model, code and data each carry their own terms
 
 *What you reuse*
 
+> **Recap.** A model's weights are the numbers it learned in training; an open-weight model publishes them for anyone to download.
+
 - **Weights.** An open-source licence, or the vendor's own terms with a use policy.
 - **Code.** Usually a standard licence in the repository.
-- **Data.** Often Creative Commons, and with a provenance of its own.
+- **Data.** Often Creative Commons, and a history: where it came from, its provenance.
+
+The school group would tune its assistant on data: train the model further on example replies.
 
 > **Open weights are not public domain.** Downloadable does not mean free of conditions.
 
-#### [day2#spdx] An SPDX identifier names one exact licence text
+#### [day2#spdx] An SPDX (Software Package Data Exchange) identifier names one exact licence text
 
 *A shared vocabulary*
 
@@ -393,8 +404,8 @@ Assess a partner entity's request for attendance data against the Data Sharing P
 | Creative Commons Attribution Non Commercial 4.0 | `CC-BY-NC-4.0` |
 | Terms outside the list | `LicenseRef-` and a name |
 
-- A register, a scanner and a lawyer then mean the same thing.
-- Dataset cards carry a licence tag; read the licence it points to.
+- SPDX keeps the list: a register, a scanner and a lawyer then mean the same thing.
+- A dataset's card, its description page, carries a licence tag; read the licence it points to.
 - Record the date you checked: terms change.
 
 #### [day2#cc-conditions] Four conditions decide what the school group may do with a dataset
@@ -412,7 +423,7 @@ Assess a partner entity's request for attendance data against the Data Sharing P
 
 #### [day2#three-datasets] Three dataset cards, three different answers
 
-*Read in Lab 2.4*
+*Licence and provenance together*
 
 | Dataset | Licence | Provenance | For the assistant |
 | --- | --- | --- | --- |
@@ -429,11 +440,11 @@ Assess a partner entity's request for attendance data against the Data Sharing P
 - **What is inside**: personal data in training text is still personal data.
 - **When you checked**, and where the record of it lives.
 
-#### [day2#open-data] Publishing open data means classifying it Public first, then licensing it
+#### [day2#open-data] Publishing your own data: classify it Public first, then license it
 
 *Licences in the other direction*
 
-- Open data is a subset of **Public** data: classify first, publish second.
+- Open data is **Public** data released for anyone to reuse: classify first, publish second.
 - Open by default, unless the data needs protection.
 - Machine-readable (CSV, JSON), free of charge, no registration.
 - Released under a licence that states the conditions of reuse.
@@ -485,7 +496,7 @@ Read three dataset cards, record each licence with its conditions and provenance
 - **Hosted is a choice.** Only Public data goes to a hosted model. Real records need a model you run.
 - **Yes, on conditions.** Sharing and reuse are decided field by field and term by term, and written down.
 
-#### [day2#next] Tomorrow: the ethics principles as tests, and the risk register
+#### [day2#next] Tomorrow: the ethics principles as tests, and the build's risks, rated
 
 *Before Day 3*
 

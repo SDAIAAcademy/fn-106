@@ -1,10 +1,10 @@
 {
   "v": 1,
-  "engine": "1.0.5",
+  "engine": "1.1.1",
   "build": {
-    "at": "2026-12-15T08:42:43Z",
-    "version": "2027.2.0",
-    "commit": "cc4675a"
+    "at": "2026-12-15T22:59:08Z",
+    "version": "2027.3.0",
+    "commit": "8903c9b"
   },
   "lang": "en",
   "dir": "ltr",
@@ -15,7 +15,7 @@
   "course": {
     "id": "fn-106",
     "code": "FN-106",
-    "version": "2027.2.0",
+    "version": "2027.3.0",
     "title": "Responsible Data and AI Practice in the Kingdom",
     "tagline": "Make one AI build lawful and responsible: map and minimise its personal data, classify and share it under the national policies, test it against the ethics principles and write its risk register and disclosure",
     "description": "Participants make one small build lawful and responsible: a parent-enquiry assistant for a fictional private school group that drafts replies from attendance and fee records with a language model. They map its personal data and minimise it under the Personal Data Protection Law (PDPL), classify each data set under the National Data Management Office (NDMO) policy, decide what may reach an external model, turn the SDAIA AI Ethics Principles into tests, assess risk with the National AI Risk Management Framework, and write the disclosure and records the build needs.",

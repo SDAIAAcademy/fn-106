@@ -63,9 +63,9 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
-      "slide": 15
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
+      "slide": 17
     },
     {
       "id": "check-basis-and-health-q1",
@@ -99,9 +99,9 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
-      "slide": 24
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
+      "slide": 26
     },
     {
       "id": "check-hashed-id-q1",
@@ -135,9 +135,9 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
-      "slide": 33
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
+      "slide": 35
     },
     {
       "id": "check-seventy-two-hours-q1",
@@ -171,9 +171,9 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
-      "slide": 42
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
+      "slide": 44
     },
     {
       "id": "review-day1-q1",
@@ -207,8 +207,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
       "slide": 3
     },
     {
@@ -243,8 +243,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
       "slide": 12
     },
     {
@@ -279,8 +279,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
       "slide": 21
     },
     {
@@ -315,8 +315,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
       "slide": 30
     },
     {
@@ -351,8 +351,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
       "slide": 40
     },
     {
@@ -387,8 +387,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
       "slide": 3
     },
     {
@@ -416,15 +416,15 @@
       "explanation": "The threshold defines fair before the run; moving it after a failure hides the gap instead of treating it.",
       "misconceptions": [
         "Thinks the problem is the size of the number, not when it was set",
-        "Confuses a fairness threshold with a statistical significance test",
+        "Confuses a fairness threshold with a fixed rule of statistics",
         "Believes fairness checks only apply in production",
         ""
       ],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
       "slide": 11
     },
     {
@@ -459,8 +459,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
       "slide": 19
     },
     {
@@ -495,8 +495,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
       "slide": 28
     },
     {
@@ -531,8 +531,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
       "slide": 37
     },
     {
@@ -567,8 +567,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "pdpl-transfer-step",
@@ -602,8 +602,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "pdpl-stores-to-add",
@@ -638,9 +638,9 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
-      "slide": 10
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
+      "slide": 12
     },
     {
       "id": "pdpl-contract-basis",
@@ -674,8 +674,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "pdpl-legit-interest-health",
@@ -709,8 +709,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "pdpl-72-hours",
@@ -744,8 +744,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "pdpl-rights-30-days",
@@ -779,8 +779,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "pdpl-retention-rule",
@@ -814,8 +814,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "min-five-fields",
@@ -849,8 +849,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "pdpl-consent-withdrawn",
@@ -884,9 +884,9 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
-      "slide": 18
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
+      "slide": 20
     },
     {
       "id": "min-late-question",
@@ -920,9 +920,9 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
-      "slide": 21
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
+      "slide": 23
     },
     {
       "id": "pseudo-still-personal",
@@ -956,8 +956,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "reid-linkage",
@@ -991,8 +991,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "reid-k-anonymity",
@@ -1026,8 +1026,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "plain-hash",
@@ -1061,8 +1061,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "reid-after-generalising",
@@ -1096,9 +1096,9 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
-      "slide": 31
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
+      "slide": 33
     },
     {
       "id": "pdpl-destruction-request",
@@ -1132,9 +1132,9 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
-      "slide": 36
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
+      "slide": 38
     },
     {
       "id": "pdpl-breach-awareness",
@@ -1168,9 +1168,9 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
-      "slide": 39
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
+      "slide": 41
     },
     {
       "id": "inst-genai-paste",
@@ -1204,8 +1204,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "inst-open-data",
@@ -1239,8 +1239,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "licence-nc",
@@ -1274,8 +1274,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "sharing-onward",
@@ -1309,8 +1309,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "class-combined",
@@ -1344,8 +1344,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "class-small-cells",
@@ -1379,8 +1379,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "class-cells-before-open-data",
@@ -1414,8 +1414,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
       "slide": 10
     },
     {
@@ -1450,8 +1450,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "dest-unknown-location",
@@ -1485,8 +1485,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "dest-three-sets-plan",
@@ -1520,8 +1520,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
       "slide": 18
     },
     {
@@ -1556,8 +1556,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
       "slide": 27
     },
     {
@@ -1593,8 +1593,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
       "slide": 35
     },
     {
@@ -1629,8 +1629,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "risk-catastrophic-band",
@@ -1664,8 +1664,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "risk-tier-change",
@@ -1699,8 +1699,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "risk-residual-accept",
@@ -1734,8 +1734,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "eth-threshold-first",
@@ -1769,8 +1769,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "eth-principle-without-check",
@@ -1804,8 +1804,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
       "slide": 6
     },
     {
@@ -1840,8 +1840,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "eth-evaluation-bias",
@@ -1875,8 +1875,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "eth-language-gap-rates",
@@ -1910,8 +1910,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
       "slide": 16
     },
     {
@@ -1946,8 +1946,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
       "slide": 27
     },
     {
@@ -1982,8 +1982,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
       "slide": 22
     },
     {
@@ -2018,8 +2018,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "eth-routing-keyword",
@@ -2053,8 +2053,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000
     },
     {
       "id": "eth-review-queue-log",
@@ -2088,8 +2088,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
       "slide": 35
     },
     {
@@ -2124,8 +2124,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797324163000,
-      "updatedAt": 1797324163000,
+      "createdAt": 1797375548000,
+      "updatedAt": 1797375548000,
       "slide": 31
     }
   ]

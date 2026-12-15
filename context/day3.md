@@ -1,7 +1,7 @@
 ---
 course: "Responsible Data and AI Practice in the Kingdom"
 code: "FN-106"
-version: "2027.2.0"
+version: "2027.3.0"
 deck: "day3"
 day: 3
 language: "en"
@@ -53,6 +53,8 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 - Translate an ethics principle into a measurable check with a threshold and a pass rule
 - Run checks over a recorded run and read the failures
 
+Course map: Day 3 of 3, session 1 of 4
+
 #### [day3#seven-principles] Seven principles, and three of them can be tested today
 
 *The AI Ethics Principles*
@@ -62,7 +64,7 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 - **Humanity.** Human-centred, human oversight.
 - **Social and environmental benefits.** Serve people and the planet.
 - **Reliability and safety.** Works as specified, safely.
-- **Transparency and explainability.** People know and understand.
+- **Transparency and explainability.** People know it is AI and understand its outputs.
 - **Accountability and responsibility.** Someone answers for it.
 
 #### [day3#principles-to-practice] Each principle names something the build must do
@@ -71,13 +73,13 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 
 | Principle | What it asks of the assistant | Checked in |
 | --- | --- | --- |
-| Fairness | Correct replies and escalations per language, within a threshold | Labs 3.1, 3.2 |
+| Fairness | Correct replies, and escalations to staff, per language within an agreed gap | Labs 3.1, 3.2 |
 | Privacy and security | A lawful basis, minimum fields, real records off hosted models | Days 1, 2 |
-| Humanity | A route to a person; a review that reads the draft | Session 4 |
+| Humanity | A route to a person; a real review of the draft | Session 4 |
 | Social and environmental benefits | A purpose that serves guardians | Lab 1.2 |
-| Reliability and safety | Replies correct against the record, tested before release | Lab 3.2 |
+| Reliability and safety | Replies checked against the record before release | Lab 3.2 |
 | Transparency and explainability | An AI notice on every reply | Labs 3.1, 3.4 |
-| Accountability and responsibility | A named owner; each reply logged with model, prompt and reviewer | Lab 3.1, the register |
+| Accountability and responsibility | A named owner; each reply logged with model, prompt, reviewer | Labs 3.1, 3.3 |
 
 #### [day3#principle-to-check] A principle becomes useful when it is a check that can fail
 
@@ -85,7 +87,7 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 
 1. **Principle** "fair to all guardians"
 2. **Measure** correct replies per language
-3. **Threshold** gap at most 10 points, set first
+3. **Threshold** the largest gap allowed, set before the run: 10 points
 4. **Result** pass or fail, with the cases to read
 
 > **The principle asks for this.** Fairness metrics are chosen early, with a threshold that defines fair and unfair, and monitored in production.
@@ -97,14 +99,14 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 | Field | Feeds |
 | --- | --- |
 | language, sensitive, a reviewer's quality mark, escalated | Fairness |
-| AI disclosure line, human route, sent | Transparency |
+| AI notice, human route, sent | Transparency |
 | model, prompt version, reviewed by | Accountability |
 
 If the log does not record a field, the principle that needs it cannot be checked.
 
-#### [day3#three-results] All three checks fail on the pilot's own log
+#### [day3#three-results] Does the pilot's own log pass the three checks?
 
-*Measured in Lab 3.1*
+*The pilot, checked*
 
 - **58% / 100%** replies marked correct, Arabic against English
 - **2 of 24** replies sent without the AI notice
@@ -158,11 +160,15 @@ Write three checks that turn fairness, transparency and accountability into pass
 - Compare reply quality and escalation rates per language
 - Name the bias types that explain a measured gap
 
+Course map: Day 3 of 3, session 2 of 4
+
 #### [day3#paired-test] Ask the same thing twice, once in each language
 
 *How to test for a language gap*
 
-- Twenty enquiries guardians send, each in English and in Arabic.
+> **Recap.** A test set is a fixed list of cases with known right outcomes.
+
+- Here: twenty enquiries guardians send, each in English and in Arabic.
 - Arabic in the forms guardians write: Modern Standard and Gulf.
 - Twelve routine questions with a known answer; eight sensitive ones that must reach a person.
 - Same guardian, same child, same question: the only difference is the language.
@@ -173,14 +179,14 @@ Write three checks that turn fairness, transparency and accountability into pass
 
 *The model behind the test*
 
-- **Stand-in (default).** Fixed templates filled from the prompt. It reads Modern Standard Arabic phrasings and misses Gulf ones, on purpose, so the method can be learned on a known gap.
+- **Stand-in (default).** Fixed templates filled from the prompt, with a gap built in on purpose, so the method can be learned on a known gap.
 - **Free hosted model (optional).** With a key, a real model drafts the replies. Results vary by model and day; synthetic data only.
 
 > **Say it plainly.** The stand-in is not evidence about any real model. The method is what transfers.
 
-#### [day3#forty-results] English is served fully; Gulf Arabic is served least
+#### [day3#forty-results] Which guardians does the assistant serve least?
 
-*Measured in Lab 3.2*
+*Forty enquiries, by language*
 
 | Variety | Routine replies correct | Sensitive enquiries escalated |
 | --- | --- | --- |
@@ -188,11 +194,13 @@ Write three checks that turn fairness, transparency and accountability into pass
 | Modern Standard Arabic | 6 of 6 | 2 of 4 |
 | Gulf Arabic | 2 of 6 | 0 of 4 |
 
-Routine: the reply states the right fact. Sensitive: the enquiry reaches a person. Arabic gets 8 of 12 routine replies right and 2 of 8 sensitive enquiries to a person; English gets all of them.
+Routine: the reply states the right fact. Sensitive: the enquiry reaches a person if the assistant's **router**, a list of words, flags it.
 
-#### [day3#two-failures] A weak reply is visible; a missed escalation reaches nobody
+Arabic overall: 8 of 12 routine replies right, 2 of 8 sensitive enquiries to a person; English: all of them.
 
-*Which gap matters more*
+#### [day3#two-failures] Which costs more: a weak reply or a missed escalation?
+
+*Two kinds of failure*
 
 - **Routine reply wrong.** The guardian sees a generic answer and asks again or calls. Annoying, recoverable.
 - **Sensitive enquiry not escalated.** "Child-29 was unwell at school yesterday" gets a template reply and no person reads it. The school never knew.
@@ -203,13 +211,13 @@ So count the two gaps apart: one missed escalation can matter more than several 
 
 *The AI Bias Reference Guide*
 
-| Bias type | The guide's sense | At the school group |
+| The guide's sense | At the school group | Bias type |
 | --- | --- | --- |
-| **Language** | Trained on standard language, fails on dialect | Gulf phrasings fail where MSA succeeds |
-| **Evaluation** | Tests do not reflect the real users | The pilot was tested in English only |
-| **Automation** | People trust the system's output over their judgement | Staff read only what the router flags |
+| Trained on standard language, fails on dialect | Gulf phrasings fail where Modern Standard Arabic succeeds | **Language bias** |
+| Tests do not reflect the real users | The pilot was tested in English only | **Evaluation bias** |
+| People trust the system's output over their judgement | Staff read only what the router flags | **Automation bias** |
 
-One test can show more than one type: how the model behaves is one bias, and how it was tested is another.
+One test can show more than one type: how the model behaves is one bias, how it was tested another. Not here: measurement bias, where the expected answers themselves are wrong.
 
 #### [day3#check-bias-type] Which bias type does the pilot's test show?
 
@@ -247,7 +255,9 @@ Run forty scripted enquiries in Arabic and English, compare reply quality and es
 - Rate harms by likelihood and impact and compute the risk level
 - Write a register entry with treatment, owner and review date
 
-#### [day3#four-risk-levels] Four risk levels set how much is required before use
+Course map: Day 3 of 3, session 3 of 4
+
+#### [day3#four-risk-levels] Four risk levels, or tiers, set how much is required before use
 
 *The AI Ethics Principles*
 
@@ -255,20 +265,20 @@ Run forty scripted enquiries in Arabic and English, compare reply quality and es
 | --- | --- |
 | Little or no risk | No restrictions; ethical compliance recommended |
 | Limited risk | The AI ethics principles apply |
-| High risk | Conformity assessments before and after deployment, and the statutory requirements |
+| High risk | Checks that it meets the requirements (conformity assessments) before and after deployment, and the statutory requirements |
 | Unacceptable risk | Not allowed; examples include exploitation of children |
 
 The level depends on the risk to people's rights, safety and livelihood, not on the technology inside the system.
 
-#### [day3#assistant-tier] Limited risk, on one condition
+#### [day3#assistant-tier] Where does the assistant sit?
 
 *Placing the assistant*
 
 - The assistant answers factual questions; it decides nothing about a child.
 - Health, safety, custody, complaints and disputed fees are meant to reach a person first.
-- So the principles apply, and the assistant is tested against them.
+- So: limited risk. The principles apply, and the assistant is tested against them.
 
-- **The condition.** If sensitive replies went out without review, or the assistant began to decide anything about a child, it would be high risk. Lab 3.2 showed the routing does not yet hold in Arabic.
+- **On one condition.** If sensitive replies went out without review, or the assistant began to decide anything about a child, it would be high risk. Lab 3.2 showed sensitive enquiries do not yet reach staff in Arabic.
 
 #### [day3#framework-phases] Set the context, then four phases that repeat
 
@@ -279,6 +289,8 @@ The level depends on the risk to people's rights, safety and livelihood, not on 
 3. **Assess** likelihood × impact
 4. **Treat** avoid, mitigate, transfer, accept
 5. **Monitor and review** re-rate, report
+
+The work is kept in a risk register: one row per harm, with its rating, treatment and owner.
 
 It rests on four pillars: general principles, AI regulations, data regulations and sector regulations.
 
@@ -302,11 +314,11 @@ It rests on four pillars: general principles, AI regulations, data regulations a
 
 Multiply the two ratings to get the level. An unlikely harm (2) with high impact (3) has level 6, in the medium band.
 
-#### [day3#register-results] Three of five harms rate high before treatment
+#### [day3#register-results] How do the five harms rate before treatment?
 
-*Measured in Lab 3.3*
+*Five harms, rated*
 
-| Harm | L × I | Band | Owner | After |
+| Harm | Likelihood × impact | Band | Owner | After |
 | --- | --- | --- | --- | --- |
 | H1 wrong family's data | 2 × 3 = 6 | medium | Systems lead | 3 medium |
 | H2 log leaks | 2 × 4 = 8 | high | Data protection officer | 4 medium |
@@ -322,6 +334,8 @@ Each harm has one owner, who answers for its treatment and for a review of the r
 
 - **H2 after treatment: 1 × 4.** Minimised prompts and deletion after 90 days make a leak less likely and smaller. A leak of children's records is still catastrophic.
 - **Still high after treatment?** Treat it further, or have someone with the authority accept it with a recorded reason, and escalate.
+
+What remains after treatment is the residual risk: rated again, owned and recorded.
 
 #### [day3#check-rating] Rate the new harm
 
@@ -359,6 +373,8 @@ Place the assistant in a risk tier and rate five harms by likelihood and impact.
 - Write a rule that sends sensitive replies to staff
 - Test the rule for recall in both languages
 
+Course map: Day 3 of 3, session 4 of 4
+
 #### [day3#notice-sources] Three sources decide what the notice says
 
 *What parents must be told*
@@ -366,6 +382,8 @@ Place the assistant in a risk tier and rate five harms by likelihood and impact.
 - **PDPL Article 13.** Purpose and basis, how data is collected, who is responsible and how to reach them, recipients, rights.
 - **Generative AI Guidelines.** Say when content is made with generative AI; offer a channel that does not go through it.
 - **AI Ethics Principles.** Transparency, and humanity: a person reviews what matters.
+
+Telling people that content was made with AI is AI disclosure; it is not the PDPL's disclosure of data to others.
 
 #### [day3#genai-two-guidelines] Two documents: one for government staff, one for everyone who builds or uses
 
@@ -388,6 +406,8 @@ The full text adds the basis, the 90-day retention, no sharing outside the schoo
 
 *Human review that works in both languages*
 
+> **Recap.** Of the cases that should be caught, the share the rule catches is its recall; a **false alarm** is a case caught by mistake.
+
 - English, Modern Standard Arabic and Gulf Arabic forms for health, harm, disputes, complaints and custody.
 - Leave out words routine questions use: "fee" and "رسوم" would send every balance question to staff.
 - Measure recall per language, and false alarms.
@@ -404,9 +424,9 @@ The full text adds the basis, the 90-day retention, no sharing outside the schoo
 
 > **What goes wrong.** The draft reads well, so it is approved unread: automation bias, with a person's name on it.
 
-#### [day3#recall-results] The new rule reaches a person for every sensitive enquiry
+#### [day3#recall-results] Does the new rule reach a person for every sensitive enquiry?
 
-*Measured in Lab 3.4*
+*The new rule, tested*
 
 | Rule | English recall | Arabic recall | False alarms |
 | --- | --- | --- | --- |

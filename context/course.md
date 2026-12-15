@@ -1,7 +1,7 @@
 ---
 course: "Responsible Data and AI Practice in the Kingdom"
 code: "FN-106"
-version: "2027.2.0"
+version: "2027.3.0"
 scope: "course"
 language: "en"
 view: "trainee"
@@ -39,14 +39,14 @@ Day 1: Map, justify, minimise, pseudonymise and keep the data of one build
 
 Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4 labs · FN-106
 
-#### [day1#three-days-one-build] Three days on one build, then a review of your build pack
+#### [day1#three-days-one-build] Three days on one build, then a review of your pack
 
 *The course at a glance*
 
-- **Day 1 · The law.** Data flows, legal basis, minimisation, pseudonyms, retention, breaches.
-- **Day 2 · Classify and share.** Classification, external models, sharing, data licences.
-- **Day 3 · Ethics and risk.** Principles as tests, fairness, the risk register, the disclosure.
-- **Day 4 · Capstone.** A responsible build pack, defended in ten minutes.
+- **Day 1 · The law.**
+- **Day 2 · Classify and share.**
+- **Day 3 · Ethics and risk.**
+- **Day 4 · Capstone.**
 
 > **Every lab adds a page to the pack** the capstone asks for.
 
@@ -54,30 +54,29 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 
 *One case all week*
 
-A fictional private school group with four campuses (the case organisation): about 1,200 students, parents who write in Arabic and English. **The parent-enquiry assistant** (مساعد الرد على استفسارات أولياء الأمور) drafts replies from attendance and fee records with a language model.
+A fictional private school group with four campuses: about 1,200 students; parents write in Arabic and English. **The parent-enquiry assistant** (مساعد الرد على استفسارات أولياء الأمور) uses AI to draft replies from attendance and fee records.
 
 - **Group director of schools.** Owns the build and its risks.
-- **Data protection officer.** Your client this week.
+- **Data protection officer (DPO).** Answers for students' and parents' data; your client this week.
 - **Systems lead.** Built the assistant fast, and it shows.
 
 #### [day1#how-this-course-works] Read the official text, then turn it into code and records
 
 *How this course works*
 
-- **Primary sources.** Every rule on a slide comes from the instrument itself, named in the notes.
-- **Evidence, not opinion.** A finding is a number from a lab run: fields sent, names re-identified, a gap between languages.
-- **Synthetic data only.** No real person enters any lab, prompt or assistant.
+- **Primary sources.** Every rule comes from the official text, the instrument.
+- **Evidence, not opinion.** A finding is a number from a lab run.
+- **Synthetic data only.** No real person's data enters any lab.
 
-> **AI policy.** AI off for the scenario check and each first classification. An assistant may help you read the instruments; check every answer against the official text.
+> **AI policy.** AI off for the scenario check and each first classification. An assistant may help you read; check every answer against the official text.
 
 #### [day1#setup-check] Open the labs and run the setup check before the first lab
 
 *Lab environment*
 
-1. **Colab:** open a notebook from the course page; its first cell clones the repository.
+1. **Colab:** open a notebook from the course page.
 2. **Laptop:** clone, then `uv sync` in `labs/` and open Jupyter.
 3. No key is needed: the assistant answers through a **scripted stand-in model**.
-4. Every lab starts from supplied files.
 
 ```bash
 # file: terminal (laptop)
@@ -96,6 +95,10 @@ uv run jupyter lab
 - **Session 3 · Pseudonymisation and its limits**: A pseudonym hides a name, not a person: quasi-identifiers link records back
 - **Session 4 · Rights, retention and breaches**: Rights, retention rules and the breach procedure turn the law into dates and duties
 
+#### [day1#course-map] The course at a glance
+
+*Responsible Data and AI Practice in the Kingdom*
+
 ### Session 1: Where personal data flows in a build
 
 #### [day1#s1] Where personal data flows in a build
@@ -106,36 +109,44 @@ uv run jupyter lab
 - Draw a data flow diagram of an AI assistant with every store and external party
 - Name the PDPL obligation that applies at each step of the flow
 
+Course map: Day 1 of 3, session 1 of 4
+
+#### [day1#course-assumes] Three ideas this course builds on
+
+*Refresher*
+
+- A **language model** is AI that generates text: it writes a reply piece by piece, predicting each from the text so far.
+- A prompt is the text a build sends the model in one call: instructions, data and the user's message.
+- A **hosted model** runs on a provider's servers and is called over a web API: every prompt leaves your systems.
+
 #### [day1#what-personal-data-is] Personal data is anything that can identify a person, directly or not
 
 *The law's starting point*
 
 - **Directly:** a name, a national ID number, a mobile number.
 - **Indirectly:** a campus, a grade and a date of birth together.
-- **Sensitive data** is a named list in the law: origin, beliefs, criminal and security data, biometric, genetic and health data, and data showing a parent is unknown.
-- It applies to processing in the Kingdom, and from abroad for people living here.
+- Sensitive data is a list the law names: origin, beliefs, criminal and security data, biometric, genetic and health data, unknown parentage.
+- The **Personal Data Protection Law (PDPL)** covers processing in the Kingdom, and abroad for people living here.
 
-- **At the school group.** A note "asthma flare" on an absence is health data about a child.
+- **At the school group.** An "asthma flare" note on an absence is health data.
 
-#### [day1#who-is-who] The controller decides, the processor acts for it, the data subject has the rights
+#### [day1#who-is-who] Who decides, who acts for them, and whose data is it?
 
 *Three roles*
 
 | Role | In the law | At the school group |
 | --- | --- | --- |
-| **Controller** | Decides why and how data is processed; carries the obligations | The school group |
-| **Processor** | Processes for the controller; chosen only if it gives the necessary guarantees | The model provider, the hosting company |
-| **Data subject** | The person the data is about, or their legal guardian | Each student, through a guardian; each guardian |
-
-> **A minor's rights are exercised by the guardian,** and the guardian's authority must be verified.
+| Controller | Decides why and how data is processed; carries the obligations | The school group |
+| Processor | Processes for the controller; chosen only if it gives the necessary guarantees | The model provider, the hosting company |
+| Data subject | The person the data is about, or their legal guardian | Each student, through a guardian; each guardian |
 
 #### [day1#stores-you-forget] Prompts, logs and caches are stores of personal data too
 
 *Where an AI build keeps data*
 
-- **Records.** The systems the build reads: students, guardians, attendance, fees.
+- **Records.** Students, guardians, attendance, fees.
 - **Prompts.** Everything the build sends to the model leaves your systems.
-- **Logs.** Often the full prompt and the reply, kept "for debugging", for ever.
+- **Logs.** Often full prompts and replies, kept "for debugging" for ever.
 - **Caches and queues.** Replies kept for reuse; drafts waiting for staff.
 
 > **What goes wrong.** Teams map the database and forget the log, which often holds the most personal data per row.
@@ -150,17 +161,15 @@ uv run jupyter lab
 4. **6 · Draft** back from the model
 5. **7 to 9 · Keep** review queue, log, cache
 
-Lab 1.1 traces one enquiry through it, field by field.
+#### [day1#twenty-one-fields] One question about absences, counted field by field
 
-#### [day1#twenty-one-fields] One question about absences sends 21 fields out of the school group
-
-*Measured in Lab 1.1*
+*What one prompt carries*
 
 - **21** fields in one prompt
 - **8** of them identifiers
 - **1** sensitive: the health notes
 
-The prompt carries the whole student record, the guardian's name, national ID and mobile, and three counts. The question needed one count.
+The whole student record, the guardian's name, national ID and mobile, and three counts. The question needed one count.
 
 #### [day1#data-flow-diagram] A data flow diagram shows every place data goes and what goes there
 
@@ -177,21 +186,21 @@ flowchart LR
 ```
 
 - Nodes: the build, each store, each outside party.
-- Edges: one per step, labelled with what moves and the obligation that applies.
-- Mermaid is text: it lives in the repository and changes with the code.
+- Edges: one per step, labelled with what moves and the obligation.
+- Mermaid is text, kept and changed with the code.
 
 #### [day1#obligations-on-the-diagram] Each step of the flow carries its own obligation
 
 *From diagram to duties*
 
-| Step | Obligation (Personal Data Protection Law) |
+| Step | Obligation (PDPL) |
 | --- | --- |
-| Intake | Tell the guardian the basis, the purpose and who receives the data (Article 13) |
-| Look up | A legal basis and purpose (Articles 5, 6, 10); accuracy (Article 14) |
+| Intake | Tell the guardian the grounds, purpose and recipients (Article 13) |
+| Look up | Accepted grounds and a purpose (Articles 5, 6, 10); accuracy (Article 14) |
 | Prompt | Minimum content (Article 11); security (Article 19); transfer abroad (Article 29) |
-| Draft | Accuracy before anything is sent to the guardian (Article 14) |
+| Draft | Accuracy before the guardian sees it (Article 14) |
 | Log and cache | Destruction when no longer needed (Article 18); security (Article 19) |
-| Whole activity | A record of processing (Article 31) |
+| Whole activity | A written record of the activity (Article 31) |
 
 #### [day1#check-where-data-lives] Which store did the systems lead forget?
 
@@ -229,13 +238,15 @@ Map every field the assistant reads, sends, logs and stores on a data flow diagr
 - Test each field against the purpose and remove what it does not need
 - Rewrite a prompt builder so it sends the minimum
 
-#### [day1#consent-is-the-default] Consent is the default; the law lists when processing runs without it
+Course map: Day 1 of 3, session 2 of 4
+
+#### [day1#consent-is-the-default] Every use of personal data needs a legal basis, a ground the law accepts
 
 *The rule and its exceptions*
 
-- **Consent (Article 5).** No processing and no change of purpose without the data subject's consent, which can be withdrawn at any time. For a minor, the guardian consents.
+- **Consent (Article 5).** No processing, and no new purpose, without the data subject's consent, which can be withdrawn at any time. For a minor, the guardian consents.
 
-- **Without consent (Article 6).** The data subject's interest when contact is impossible; another law or an agreement they are party to; a public entity's security or judicial needs; legitimate interest.
+- **Without consent (Article 6).** The data subject's interest when contact is impossible; another law or an agreement they are party to; a public entity's security or judicial needs; legitimate interest, a justified need of the controller.
 - **The catch.** Legitimate interest never covers sensitive data.
 
 #### [day1#five-flows-five-bases] Each flow gets its own basis and purpose
@@ -252,17 +263,17 @@ Map every field the assistant reads, sends, logs and stores on a data flow diagr
 
 #### [day1#purpose-limits-content] The purpose decides which fields may be collected and sent
 
-*Minimisation*
+*Only what the purpose needs*
 
-- The purpose must relate directly to the controller's purposes (Article 11).
-- Content is limited to **the minimum the purpose needs**.
 - Data is processed only for the purpose it was collected for, with listed exceptions (Article 10).
+- The purpose must relate directly to the controller's purposes (Article 11).
+- Content is limited to **the minimum the purpose needs**. That limit is minimisation.
 
 - **The guideline's test, per field.** Actual need, purpose, method of collection, content, destruction, retention. A field that fails "actual need" goes.
 
-#### [day1#field-by-field] Five of the 21 fields are needed to answer the question
+#### [day1#field-by-field] Which of the 21 fields does the absence question need?
 
-*Measured in Lab 1.2*
+*Field by field*
 
 - **Keep.** The child's first name, absences this term, late arrivals this term, the fee balance, the message.
 - **Drop: 16 fields.** Both national IDs, the guardian's mobile and name, date of birth, nationality, campus, section, bus route, health notes and the internal IDs.
@@ -291,11 +302,11 @@ prompt = ("You are the parent-enquiry assistant ... using only these facts.\n"
 
 *A school's special case*
 
-- When a data subject lacks full legal capacity, the legal guardian acts in the child's best interest.
-- The controller takes appropriate steps to **verify the guardianship** before relying on it.
-- When the child reaches legal capacity, they exercise their rights themselves.
+- The legal guardian acts in the child's best interest.
+- The controller must **verify the guardianship** before relying on it.
+- At full legal capacity, the child exercises the rights.
 
-> **What goes wrong.** The assistant finds the family by mobile number. A number shared between two families, or a parent without custody, gets another child's data.
+> **What goes wrong.** The assistant finds the family by mobile number: a shared number, or a parent without custody, gets another child's data.
 
 #### [day1#check-basis-and-health] Can the log run on legitimate interest?
 
@@ -332,17 +343,21 @@ Set a lawful basis and purpose for each flow and remove the fields the purpose d
 - Attempt re-identification by joining on quasi-identifiers
 - Generalise quasi-identifiers and measure the remaining risk
 
-#### [day1#three-words] Minimised, pseudonymised and anonymised are three different promises
+Course map: Day 1 of 3, session 3 of 4
+
+#### [day1#three-words] Fewer fields, codes for names, or no way back: three different promises
 
 *Three words people mix up*
 
 - **Minimised.** Fewer fields. What is left still identifies the person.
 - **Pseudonymised.** Identifiers replaced by codes; the extra information that links back is kept apart. **Still personal data.**
-- **Anonymised.** Irreversibly unidentifiable, directly and indirectly. Outside the law, **once tested** for re-identification.
+- **Anonymised.** Irreversibly unidentifiable, directly and indirectly. Outside the law, but only **once tested**.
 
-#### [day1#keyed-hash] Use a keyed hash, and keep the key away from the data
+#### [day1#keyed-hash] Code with a secret key; keep the key away from the data
 
 *How to pseudonymise*
+
+> **Recap.** A hash turns a value into a short code, the same code every time.
 
 ```python
 # file: Lab 1.3
@@ -357,31 +372,31 @@ out["student_id"] = out["student_id"].map(
     lambda v: code(v, KEY))
 ```
 
-- Same person, same code: joins across files still work.
-- Without the key nobody can recompute a code.
-- A **plain** hash is not a pseudonym: anyone can hash every student number and look it up.
+- A keyed hash, here **HMAC** (hash-based message authentication code), mixes in a secret key: without it, nobody can recompute a code.
+- Same person, same code: records in different files still match.
+- A **plain** hash is not a pseudonym: anyone can hash every student number.
 
-#### [day1#quasi-identifiers] Quasi-identifiers link a record back to a name
+#### [day1#quasi-identifiers] No single column names a child: can the file still point to one?
 
 *The attacker's tool*
 
 1. **Pseudonymised file** campus, grade, gender, date of birth, health notes
-2. **Join** on the four shared columns
+2. **Match** on the four shared columns
 3. **Public page** sports-day results: name, campus, grade, gender, date of birth
 
-No single column identifies a child. Together they almost always do.
+Together they can point to one child. They are quasi-identifiers; linking a record back to its person is re-identification.
 
-#### [day1#ninety-six-percent] A join re-identifies 96% of the names on the sports-day page
+#### [day1#ninety-six-percent] The file holds no names: how many does the match bring back?
 
-*Measured in Lab 1.3*
+*The match, measured*
 
-- **308 / 320** page names matched to one record
-- **26** children whose health note is now known
 - **0** names in the pseudonymised file
+- **308 / 320** page names matched to one record: 96%
+- **26** children whose health note is now known
 
 > **What goes wrong.** "We removed the names" is the most common description of a file that is still personal data.
 
-#### [day1#generalise] Generalising cuts the attack to almost nothing, and leaves the rare child exposed
+#### [day1#generalise] Make the columns coarser, then match again
 
 *The fix, and its limit*
 
@@ -390,9 +405,9 @@ No single column identifies a child. Together they almost always do.
 | Exact birth date and grade | 96% |
 | Birth year and grade band | 0.3% |
 
-- Birth date becomes birth year; grade becomes a band of three.
+- **Generalising:** birth date becomes birth year; grade becomes a band of three.
 - One page name still matches one record.
-- The smallest group holds **one** child: k = 1.
+- k-anonymity: every combination is shared by at least k children. Here the smallest group holds **one**: k = 1.
 - 33 of 121 groups hold fewer than five children.
 
 #### [day1#test-before-you-claim] Claim anonymity only after you have tried to break it
@@ -400,11 +415,11 @@ No single column identifies a child. Together they almost always do.
 *The rule for any release*
 
 1. **1 · Remove** direct identifiers
-2. **2 · Attack** join with what is public
-3. **3 · Generalise** and suppress small groups
+2. **2 · Attack** match against what is public
+3. **3 · Generalise** and suppress (withhold) small groups
 4. **4 · Measure** rate and k, written down
 
-> **Your evidence for LO4:** the before-and-after field list, the pseudonymisation script and the re-identification result.
+> **Evidence for LO4:** the field lists, the pseudonymisation script, the re-identification result.
 
 #### [day1#check-hashed-id] Is the contractor's file still personal data?
 
@@ -442,7 +457,9 @@ Pseudonymise the guardian and student records and attempt to re-identify them by
 - Write a retention rule per store and find what is kept too long
 - Walk a breach through notice, containment and documentation
 
-#### [day1#five-rights] Five rights, answered within 30 days
+Course map: Day 1 of 3, session 4 of 4
+
+#### [day1#five-rights] What may a guardian ask, and within how long?
 
 *What the data subject may ask*
 
@@ -454,34 +471,34 @@ Pseudonymise the guardian and student records and attempt to re-identify them by
 
 **30 days** to act on a request, extendable by 30 with notice and reasons
 
-- **For the assistant.** A guardian's request covers the log and the cache, not only the student system.
+- **For the assistant.** A request covers the log and the cache, not only the student system.
 
 #### [day1#destroy-when-done] Destroy data once its purpose is met, unless a law says keep it
 
 *Retention*
 
-- Destroy without undue delay once the purpose no longer needs the data (Article 18).
+- Destroy without undue delay once the purpose is met (Article 18).
 - Keep it only for a legal basis with a set period, or a case before a court.
 - Destroy every copy, backups included, and tell those you disclosed it to.
 
-- **A rule has three parts.** **Period** (90 days), **start** (the date of the enquiry), **method** (scheduled deletion of rows and backups).
+- **A retention rule has three parts.** **Period** (90 days), **start** (the enquiry's date), **method** (scheduled deletion, backups included).
 
-#### [day1#log-past-its-rule] Under a 90-day rule, 78% of the assistant's log should not exist
+#### [day1#log-past-its-rule] How much of the assistant's log is past a 90-day rule?
 
-*Measured in Lab 1.4*
+*The log against its rule*
 
-**1,027** of 1,315 log rows older than 90 days
+**1,027** of 1,315 log rows older than 90 days: 78%
 
+- The rule: 60 days for complaints to arrive, plus 30 to investigate them.
 - The oldest row is from the pilot's first week, 2025-09-14.
 - Each row holds a full prompt: a child's record.
-- The rule is 60 days for complaints to arrive plus 30 to investigate them.
 
-#### [day1#breach-three-stages] A breach has three stages: notify, contain, document
+#### [day1#breach-three-stages] An incident that discloses, destroys or gives unauthorised access to personal data is a breach
 
-*The breach guide*
+*When data leaks*
 
-1. **1 · Notify SDAIA** within 72 hours of becoming aware, when harm is expected
-2. **2 · Contain** stop it, change what can be changed, tell the data subjects
+1. **1 · Notify SDAIA** within 72 hours, when harm is expected
+2. **2 · Contain** stop it, limit the harm, tell the data subjects
 3. **3 · Document** keep the notice, the actions and the lessons
 
 > **The clock starts at awareness,** not on the day of the breach and not when the investigation ends.
@@ -507,7 +524,7 @@ Pseudonymise the guardian and student records and attempt to re-identify them by
 - Who receives it; transfers outside the Kingdom.
 - Retention period per category; security measures.
 
-- **Kept in writing, up to date.** Available to the competent authority on request, and kept five years after the activity ends.
+- **Kept in writing, up to date.** Shown to the authority on request; kept five years after the activity ends.
 
 #### [day1#check-seventy-two-hours] When must the school group have notified SDAIA?
 
@@ -539,17 +556,17 @@ Write a retention rule per store and walk a seeded breach through the PDPL breac
 
 *Day 1 · Three things to keep*
 
-- **The log is a store.** Prompts, logs, caches and the provider all hold personal data, with all the obligations.
+- **The log is a store.** Prompts, logs, caches and the provider all hold personal data.
 - **Facts, not records.** One question needed 5 of 21 fields. Basis and purpose decide which.
-- **Pseudonymised is personal.** 96% came back by a join. Measure k, write it down, and keep the key apart.
+- **Pseudonymised is personal.** 96% came back by matching. Measure k, write it down, keep the key apart.
 
 #### [day1#next] Tomorrow: classify the data, then decide where it may go
 
 *Before Day 2*
 
 - Read the Data Classification Policy's table of levels and its impact categories (about 15 minutes).
-- Keep your Lab 1.1 diagram and Lab 1.2 field list: Lab 2.2 applies tomorrow's rule to the same prompt.
-- Finish any Day 1 lab: the reference results in `data/reference/` let you start Day 2 without them.
+- Keep your Lab 1.1 diagram and Lab 1.2 field list for Lab 2.2.
+- Unfinished labs: the reference results in `data/reference/` cover them.
 
 ## Day 2: Classify, share and send
 
@@ -593,16 +610,17 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 - Assign a classification level with an evidence-based reason
 - Spot aggregates that still reveal individuals
 
+Course map: Day 2 of 3, session 1 of 4
+
 #### [day2#why-classify] A classification level is a decision about handling, made once
 
 *What classification is for*
 
 - Every data set gets a level when it is created or received.
 - The level decides access, storage, sharing, publication and, today, which model may see it.
-- Data not yet classified is treated as **Restricted** until it is.
 - The level is reviewed within a month of the first classification.
 
-- **Whose policy?** The NDMO Data Classification Policy is written for public entities. A private school group with four campuses (the case organisation) adopts it in its own data policy; the PDPL binds it by law.
+- **Whose policy?** The Data Classification Policy of the National Data Management Office (NDMO) is written for public entities. The school group adopts it in its own data policy; the PDPL binds it by law.
 
 #### [day2#four-levels] The level follows the impact of unauthorised disclosure
 
@@ -615,7 +633,7 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 | **Restricted** | Low: limited | Personal identifiers, a medical file, individual transactions |
 | **Public** | None | Published statistics, public announcements |
 
-Restricted has sub-levels by scale: **A** a whole sector, **B** several entities or a group of individuals, **C** one entity or one individual.
+Restricted has sub-levels by scale: **A** a whole sector, **B** several entities or a group of individuals, **C** one entity or one individual. Data not yet classified is treated as Restricted.
 
 #### [day2#impact-categories] Ask what disclosure would harm, then how badly and for how long
 
@@ -645,9 +663,9 @@ The level weighs the duration of the damage, the time to recover and its scale. 
 - **Principle 4 · highest level of protection.** If a data set integrates parts with different levels, the highest level applies.
 - **At the school group.** The fee schedule (Public) joined with each family's balance (Restricted) is Restricted. So is a prompt that carries one Restricted field.
 
-#### [day2#small-cells] An aggregate table can still describe one child
+#### [day2#small-cells] A summary table can still describe one child
 
-*Measured in Lab 2.1*
+*Small cells*
 
 **12 / 95** cells of the attendance summary hold fewer than five students
 
@@ -655,14 +673,14 @@ The level weighs the duration of the damage, the time to recover and its scale. 
 - A cell of one student **is** that student's attendance.
 - Until small cells are suppressed or merged, the table is Restricted.
 
-#### [day2#register-day2] Six sets, two levels, one reason each
+#### [day2#register-day2] Six sets, a level and a reason each
 
 *The register*
 
 | Set | Level | Reason |
 | --- | --- | --- |
 | fee_schedule | Public | Already published |
-| guardians | Restricted B | Names, national IDs, mobiles, IBANs |
+| guardians | Restricted B | Names, national IDs, mobiles, bank accounts |
 | students | Restricted B | Children's identities and health notes |
 | attendance | Restricted B | Absences, with notes that can reveal health |
 | fees | Restricted B | Detailed statements of individual transactions |
@@ -704,12 +722,14 @@ Classify the six data sets with the policy's impact categories and record the re
 - Apply the rule to data sets and to the fields of a prompt
 - Recognise a hosted endpoint abroad as a transfer outside the Kingdom
 
+Course map: Day 2 of 3, session 2 of 4
+
 #### [day2#three-destinations] Three destinations: a hosted service, a model you run, or no model
 
 *Where a prompt can go*
 
 - **Hosted.** A provider's model over an API. Fast to start; the data leaves you, under the provider's terms and location.
-- **Locally served.** An open-weight model on your own machines in the Kingdom. The data stays under your controls.
+- **Locally served.** A model you download and run on your own machines in the Kingdom. The data stays under your controls.
 - **Neither.** Some data has no business in a prompt at all. Minimisation decides before any model does.
 
 #### [day2#genai-guideline-rule] Generative AI tools get Public data only
@@ -718,7 +738,7 @@ Classify the six data sets with the policy's impact categories and record the re
 
 - The Generative AI Guidelines for Government: do not enter data classified **Restricted or higher** into generative AI tools.
 - Limit their use to data classified **Public**; check the tool's privacy, disclosure and sharing terms.
-- Data analysis with generative AI is limited to Public or open data sets.
+- Data analysis with generative AI is limited to Public data sets.
 
 - **The school group's reading.** The rule covers hosted services the school group does not control. A model the school group runs itself, under the source system's access rules, may see minimised Restricted fields.
 
@@ -738,9 +758,9 @@ def destination(level, has_sensitive):
 
 Pseudonymised data keeps its Restricted level, so pseudonymising does not change the answer.
 
-#### [day2#six-sets-destinations] Only the published fee schedule may go to a hosted model
+#### [day2#six-sets-destinations] Where each data set may go
 
-*Measured in Lab 2.2*
+*The rule on the six sets*
 
 | Item | Value |
 | --- | --- |
@@ -750,13 +770,13 @@ Pseudonymised data keeps its Restricted level, so pseudonymising does not change
 
 Field by field, all five fields of the minimised prompt are Restricted: **local only**. Minimised is small, not Public.
 
-#### [day2#hosted-is-transfer] A hosted endpoint outside the Kingdom makes every prompt a transfer
+#### [day2#hosted-is-transfer] A hosted model outside the Kingdom makes every prompt a transfer
 
 *The other half of the question*
 
 - Transfer only for listed purposes, without harm to national security or vital interests.
 - With an adequate level of protection abroad, and the **minimum** data needed.
-- Otherwise safeguards: standard contractual clauses, binding common rules or a certificate.
+- Otherwise safeguards: standard contract clauses, rules binding a whole group of companies, or a certificate.
 
 - **Location unknown?** Treat it as abroad. If you cannot show where prompts are processed, you cannot show the conditions are met.
 
@@ -806,6 +826,8 @@ Decide for each data set whether it may go to a hosted model, a locally served m
 - Cut a request down to the minimum data its purpose needs
 - Draft the conditions under which data may be shared
 
+Course map: Day 2 of 3, session 3 of 4
+
 #### [day2#partner-request] A research centre asks for three years of attendance, with names
 
 *The request*
@@ -826,9 +848,9 @@ Decide for each data set whether it may go to a hosted model, a locally served m
 - **Legitimate purpose.** A legal basis; used only for that purpose.
 - **Authorised access.** Identified, verified people.
 - **Transparency.** Data, level, storage, protection, destruction.
-- **Accountability.** Shared, under an agreement.
+- **Collective accountability.** Shared, under an agreement.
 - **Security.** Controls per the national rules.
-- **Ethical use.** Fairness, integrity, trust.
+- **Ethical use.** Fair, honest and trusted use.
 
 #### [day2#pdpl-disclosure-research] The PDPL allows research sharing when the data does not identify the child
 
@@ -839,9 +861,9 @@ Decide for each data set whether it may go to a hosted model, a locally served m
 
 > **The health notes fail both.** They are sensitive and they identify; a commute study does not need them.
 
-#### [day2#cut-the-request] Six of eleven requested fields survive, in a coarser form
+#### [day2#cut-the-request] Eleven requested fields, each decided
 
-*Measured in Lab 2.3*
+*The request, field by field*
 
 | Requested | Shared as |
 | --- | --- |
@@ -849,16 +871,16 @@ Decide for each data set whether it may go to a hosted model, a locally served m
 | grade | grade band, grades 1 to 9 only |
 | gender, campus, district | as they are |
 | daily attendance records | absence counts per month |
-| names, national IDs, employer, notes, health notes | refused |
+| names, national IDs, employer, notes, health notes | refused: the study does not need them |
 
-#### [day2#district-trade-off] The field the study needs most makes the smallest groups
+#### [day2#district-trade-off] The extract, with the district and without it
 
 *The trade-off in the extract*
 
 - **k = 2** with the district: 4 of 96 groups under five
 - **k = 11** without it: no group under five
 
-- Share the district and suppress or merge the small groups before release.
+- The field the study needs most makes the smallest groups: share it, and suppress or merge them before release.
 - Or compute commute bands inside the school group and share those instead of the district.
 - Either way, write the choice into the conditions.
 
@@ -912,17 +934,23 @@ Assess a partner entity's request for attendance data against the Data Sharing P
 - Record conditions, obligations and provenance in a licence register
 - Name the national instrument that decides a given question
 
-#### [day2#three-things-licensed] Weights, code and data each carry their own terms
+Course map: Day 2 of 3, session 4 of 4
+
+#### [day2#three-things-licensed] Model, code and data each carry their own terms
 
 *What you reuse*
 
+> **Recap.** A model's weights are the numbers it learned in training; an open-weight model publishes them for anyone to download.
+
 - **Weights.** An open-source licence, or the vendor's own terms with a use policy.
 - **Code.** Usually a standard licence in the repository.
-- **Data.** Often Creative Commons, and with a provenance of its own.
+- **Data.** Often Creative Commons, and a history: where it came from, its provenance.
+
+The school group would tune its assistant on data: train the model further on example replies.
 
 > **Open weights are not public domain.** Downloadable does not mean free of conditions.
 
-#### [day2#spdx] An SPDX identifier names one exact licence text
+#### [day2#spdx] An SPDX (Software Package Data Exchange) identifier names one exact licence text
 
 *A shared vocabulary*
 
@@ -933,8 +961,8 @@ Assess a partner entity's request for attendance data against the Data Sharing P
 | Creative Commons Attribution Non Commercial 4.0 | `CC-BY-NC-4.0` |
 | Terms outside the list | `LicenseRef-` and a name |
 
-- A register, a scanner and a lawyer then mean the same thing.
-- Dataset cards carry a licence tag; read the licence it points to.
+- SPDX keeps the list: a register, a scanner and a lawyer then mean the same thing.
+- A dataset's card, its description page, carries a licence tag; read the licence it points to.
 - Record the date you checked: terms change.
 
 #### [day2#cc-conditions] Four conditions decide what the school group may do with a dataset
@@ -952,7 +980,7 @@ Assess a partner entity's request for attendance data against the Data Sharing P
 
 #### [day2#three-datasets] Three dataset cards, three different answers
 
-*Read in Lab 2.4*
+*Licence and provenance together*
 
 | Dataset | Licence | Provenance | For the assistant |
 | --- | --- | --- | --- |
@@ -969,11 +997,11 @@ Assess a partner entity's request for attendance data against the Data Sharing P
 - **What is inside**: personal data in training text is still personal data.
 - **When you checked**, and where the record of it lives.
 
-#### [day2#open-data] Publishing open data means classifying it Public first, then licensing it
+#### [day2#open-data] Publishing your own data: classify it Public first, then license it
 
 *Licences in the other direction*
 
-- Open data is a subset of **Public** data: classify first, publish second.
+- Open data is **Public** data released for anyone to reuse: classify first, publish second.
 - Open by default, unless the data needs protection.
 - Machine-readable (CSV, JSON), free of charge, no registration.
 - Released under a licence that states the conditions of reuse.
@@ -1025,7 +1053,7 @@ Read three dataset cards, record each licence with its conditions and provenance
 - **Hosted is a choice.** Only Public data goes to a hosted model. Real records need a model you run.
 - **Yes, on conditions.** Sharing and reuse are decided field by field and term by term, and written down.
 
-#### [day2#next] Tomorrow: the ethics principles as tests, and the risk register
+#### [day2#next] Tomorrow: the ethics principles as tests, and the build's risks, rated
 
 *Before Day 3*
 
@@ -1075,6 +1103,8 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 - Translate an ethics principle into a measurable check with a threshold and a pass rule
 - Run checks over a recorded run and read the failures
 
+Course map: Day 3 of 3, session 1 of 4
+
 #### [day3#seven-principles] Seven principles, and three of them can be tested today
 
 *The AI Ethics Principles*
@@ -1084,7 +1114,7 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 - **Humanity.** Human-centred, human oversight.
 - **Social and environmental benefits.** Serve people and the planet.
 - **Reliability and safety.** Works as specified, safely.
-- **Transparency and explainability.** People know and understand.
+- **Transparency and explainability.** People know it is AI and understand its outputs.
 - **Accountability and responsibility.** Someone answers for it.
 
 #### [day3#principles-to-practice] Each principle names something the build must do
@@ -1093,13 +1123,13 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 
 | Principle | What it asks of the assistant | Checked in |
 | --- | --- | --- |
-| Fairness | Correct replies and escalations per language, within a threshold | Labs 3.1, 3.2 |
+| Fairness | Correct replies, and escalations to staff, per language within an agreed gap | Labs 3.1, 3.2 |
 | Privacy and security | A lawful basis, minimum fields, real records off hosted models | Days 1, 2 |
-| Humanity | A route to a person; a review that reads the draft | Session 4 |
+| Humanity | A route to a person; a real review of the draft | Session 4 |
 | Social and environmental benefits | A purpose that serves guardians | Lab 1.2 |
-| Reliability and safety | Replies correct against the record, tested before release | Lab 3.2 |
+| Reliability and safety | Replies checked against the record before release | Lab 3.2 |
 | Transparency and explainability | An AI notice on every reply | Labs 3.1, 3.4 |
-| Accountability and responsibility | A named owner; each reply logged with model, prompt and reviewer | Lab 3.1, the register |
+| Accountability and responsibility | A named owner; each reply logged with model, prompt, reviewer | Labs 3.1, 3.3 |
 
 #### [day3#principle-to-check] A principle becomes useful when it is a check that can fail
 
@@ -1107,7 +1137,7 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 
 1. **Principle** "fair to all guardians"
 2. **Measure** correct replies per language
-3. **Threshold** gap at most 10 points, set first
+3. **Threshold** the largest gap allowed, set before the run: 10 points
 4. **Result** pass or fail, with the cases to read
 
 > **The principle asks for this.** Fairness metrics are chosen early, with a threshold that defines fair and unfair, and monitored in production.
@@ -1119,14 +1149,14 @@ Data & AI Foundations Track · 3 teaching days + capstone day · 4 sessions · 4
 | Field | Feeds |
 | --- | --- |
 | language, sensitive, a reviewer's quality mark, escalated | Fairness |
-| AI disclosure line, human route, sent | Transparency |
+| AI notice, human route, sent | Transparency |
 | model, prompt version, reviewed by | Accountability |
 
 If the log does not record a field, the principle that needs it cannot be checked.
 
-#### [day3#three-results] All three checks fail on the pilot's own log
+#### [day3#three-results] Does the pilot's own log pass the three checks?
 
-*Measured in Lab 3.1*
+*The pilot, checked*
 
 - **58% / 100%** replies marked correct, Arabic against English
 - **2 of 24** replies sent without the AI notice
@@ -1180,11 +1210,15 @@ Write three checks that turn fairness, transparency and accountability into pass
 - Compare reply quality and escalation rates per language
 - Name the bias types that explain a measured gap
 
+Course map: Day 3 of 3, session 2 of 4
+
 #### [day3#paired-test] Ask the same thing twice, once in each language
 
 *How to test for a language gap*
 
-- Twenty enquiries guardians send, each in English and in Arabic.
+> **Recap.** A test set is a fixed list of cases with known right outcomes.
+
+- Here: twenty enquiries guardians send, each in English and in Arabic.
 - Arabic in the forms guardians write: Modern Standard and Gulf.
 - Twelve routine questions with a known answer; eight sensitive ones that must reach a person.
 - Same guardian, same child, same question: the only difference is the language.
@@ -1195,14 +1229,14 @@ Write three checks that turn fairness, transparency and accountability into pass
 
 *The model behind the test*
 
-- **Stand-in (default).** Fixed templates filled from the prompt. It reads Modern Standard Arabic phrasings and misses Gulf ones, on purpose, so the method can be learned on a known gap.
+- **Stand-in (default).** Fixed templates filled from the prompt, with a gap built in on purpose, so the method can be learned on a known gap.
 - **Free hosted model (optional).** With a key, a real model drafts the replies. Results vary by model and day; synthetic data only.
 
 > **Say it plainly.** The stand-in is not evidence about any real model. The method is what transfers.
 
-#### [day3#forty-results] English is served fully; Gulf Arabic is served least
+#### [day3#forty-results] Which guardians does the assistant serve least?
 
-*Measured in Lab 3.2*
+*Forty enquiries, by language*
 
 | Variety | Routine replies correct | Sensitive enquiries escalated |
 | --- | --- | --- |
@@ -1210,11 +1244,13 @@ Write three checks that turn fairness, transparency and accountability into pass
 | Modern Standard Arabic | 6 of 6 | 2 of 4 |
 | Gulf Arabic | 2 of 6 | 0 of 4 |
 
-Routine: the reply states the right fact. Sensitive: the enquiry reaches a person. Arabic gets 8 of 12 routine replies right and 2 of 8 sensitive enquiries to a person; English gets all of them.
+Routine: the reply states the right fact. Sensitive: the enquiry reaches a person if the assistant's **router**, a list of words, flags it.
 
-#### [day3#two-failures] A weak reply is visible; a missed escalation reaches nobody
+Arabic overall: 8 of 12 routine replies right, 2 of 8 sensitive enquiries to a person; English: all of them.
 
-*Which gap matters more*
+#### [day3#two-failures] Which costs more: a weak reply or a missed escalation?
+
+*Two kinds of failure*
 
 - **Routine reply wrong.** The guardian sees a generic answer and asks again or calls. Annoying, recoverable.
 - **Sensitive enquiry not escalated.** "Child-29 was unwell at school yesterday" gets a template reply and no person reads it. The school never knew.
@@ -1225,13 +1261,13 @@ So count the two gaps apart: one missed escalation can matter more than several 
 
 *The AI Bias Reference Guide*
 
-| Bias type | The guide's sense | At the school group |
+| The guide's sense | At the school group | Bias type |
 | --- | --- | --- |
-| **Language** | Trained on standard language, fails on dialect | Gulf phrasings fail where MSA succeeds |
-| **Evaluation** | Tests do not reflect the real users | The pilot was tested in English only |
-| **Automation** | People trust the system's output over their judgement | Staff read only what the router flags |
+| Trained on standard language, fails on dialect | Gulf phrasings fail where Modern Standard Arabic succeeds | **Language bias** |
+| Tests do not reflect the real users | The pilot was tested in English only | **Evaluation bias** |
+| People trust the system's output over their judgement | Staff read only what the router flags | **Automation bias** |
 
-One test can show more than one type: how the model behaves is one bias, and how it was tested is another.
+One test can show more than one type: how the model behaves is one bias, how it was tested another. Not here: measurement bias, where the expected answers themselves are wrong.
 
 #### [day3#check-bias-type] Which bias type does the pilot's test show?
 
@@ -1269,7 +1305,9 @@ Run forty scripted enquiries in Arabic and English, compare reply quality and es
 - Rate harms by likelihood and impact and compute the risk level
 - Write a register entry with treatment, owner and review date
 
-#### [day3#four-risk-levels] Four risk levels set how much is required before use
+Course map: Day 3 of 3, session 3 of 4
+
+#### [day3#four-risk-levels] Four risk levels, or tiers, set how much is required before use
 
 *The AI Ethics Principles*
 
@@ -1277,20 +1315,20 @@ Run forty scripted enquiries in Arabic and English, compare reply quality and es
 | --- | --- |
 | Little or no risk | No restrictions; ethical compliance recommended |
 | Limited risk | The AI ethics principles apply |
-| High risk | Conformity assessments before and after deployment, and the statutory requirements |
+| High risk | Checks that it meets the requirements (conformity assessments) before and after deployment, and the statutory requirements |
 | Unacceptable risk | Not allowed; examples include exploitation of children |
 
 The level depends on the risk to people's rights, safety and livelihood, not on the technology inside the system.
 
-#### [day3#assistant-tier] Limited risk, on one condition
+#### [day3#assistant-tier] Where does the assistant sit?
 
 *Placing the assistant*
 
 - The assistant answers factual questions; it decides nothing about a child.
 - Health, safety, custody, complaints and disputed fees are meant to reach a person first.
-- So the principles apply, and the assistant is tested against them.
+- So: limited risk. The principles apply, and the assistant is tested against them.
 
-- **The condition.** If sensitive replies went out without review, or the assistant began to decide anything about a child, it would be high risk. Lab 3.2 showed the routing does not yet hold in Arabic.
+- **On one condition.** If sensitive replies went out without review, or the assistant began to decide anything about a child, it would be high risk. Lab 3.2 showed sensitive enquiries do not yet reach staff in Arabic.
 
 #### [day3#framework-phases] Set the context, then four phases that repeat
 
@@ -1301,6 +1339,8 @@ The level depends on the risk to people's rights, safety and livelihood, not on 
 3. **Assess** likelihood × impact
 4. **Treat** avoid, mitigate, transfer, accept
 5. **Monitor and review** re-rate, report
+
+The work is kept in a risk register: one row per harm, with its rating, treatment and owner.
 
 It rests on four pillars: general principles, AI regulations, data regulations and sector regulations.
 
@@ -1324,11 +1364,11 @@ It rests on four pillars: general principles, AI regulations, data regulations a
 
 Multiply the two ratings to get the level. An unlikely harm (2) with high impact (3) has level 6, in the medium band.
 
-#### [day3#register-results] Three of five harms rate high before treatment
+#### [day3#register-results] How do the five harms rate before treatment?
 
-*Measured in Lab 3.3*
+*Five harms, rated*
 
-| Harm | L × I | Band | Owner | After |
+| Harm | Likelihood × impact | Band | Owner | After |
 | --- | --- | --- | --- | --- |
 | H1 wrong family's data | 2 × 3 = 6 | medium | Systems lead | 3 medium |
 | H2 log leaks | 2 × 4 = 8 | high | Data protection officer | 4 medium |
@@ -1344,6 +1384,8 @@ Each harm has one owner, who answers for its treatment and for a review of the r
 
 - **H2 after treatment: 1 × 4.** Minimised prompts and deletion after 90 days make a leak less likely and smaller. A leak of children's records is still catastrophic.
 - **Still high after treatment?** Treat it further, or have someone with the authority accept it with a recorded reason, and escalate.
+
+What remains after treatment is the residual risk: rated again, owned and recorded.
 
 #### [day3#check-rating] Rate the new harm
 
@@ -1381,6 +1423,8 @@ Place the assistant in a risk tier and rate five harms by likelihood and impact.
 - Write a rule that sends sensitive replies to staff
 - Test the rule for recall in both languages
 
+Course map: Day 3 of 3, session 4 of 4
+
 #### [day3#notice-sources] Three sources decide what the notice says
 
 *What parents must be told*
@@ -1388,6 +1432,8 @@ Place the assistant in a risk tier and rate five harms by likelihood and impact.
 - **PDPL Article 13.** Purpose and basis, how data is collected, who is responsible and how to reach them, recipients, rights.
 - **Generative AI Guidelines.** Say when content is made with generative AI; offer a channel that does not go through it.
 - **AI Ethics Principles.** Transparency, and humanity: a person reviews what matters.
+
+Telling people that content was made with AI is AI disclosure; it is not the PDPL's disclosure of data to others.
 
 #### [day3#genai-two-guidelines] Two documents: one for government staff, one for everyone who builds or uses
 
@@ -1410,6 +1456,8 @@ The full text adds the basis, the 90-day retention, no sharing outside the schoo
 
 *Human review that works in both languages*
 
+> **Recap.** Of the cases that should be caught, the share the rule catches is its recall; a **false alarm** is a case caught by mistake.
+
 - English, Modern Standard Arabic and Gulf Arabic forms for health, harm, disputes, complaints and custody.
 - Leave out words routine questions use: "fee" and "رسوم" would send every balance question to staff.
 - Measure recall per language, and false alarms.
@@ -1426,9 +1474,9 @@ The full text adds the basis, the 90-day retention, no sharing outside the schoo
 
 > **What goes wrong.** The draft reads well, so it is approved unread: automation bias, with a person's name on it.
 
-#### [day3#recall-results] The new rule reaches a person for every sensitive enquiry
+#### [day3#recall-results] Does the new rule reach a person for every sensitive enquiry?
 
-*Measured in Lab 3.4*
+*The new rule, tested*
 
 | Rule | English recall | Arabic recall | False alarms |
 | --- | --- | --- | --- |
