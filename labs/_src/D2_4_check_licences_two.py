@@ -115,7 +115,7 @@ try:
     fit = fit_for_assistant()
 except NotImplementedError:
     fit = U.reference("lab24_fit")
-U.check(fit["tatsu-lab/alpaca"]["fit"] == "no", "the non-commercial dataset does not fit a fee-charging school")
+U.check(fit["tatsu-lab/alpaca"]["fit"] == "no", "the non-commercial dataset does not fit the school group's fee-charging service")
 U.check(fit["Dataset B"]["fit"] == "yes, with conditions", "Dataset B fits only after its personal data is removed")
 U.table([{"artefact": k, **v} for k, v in fit.items()])
 
