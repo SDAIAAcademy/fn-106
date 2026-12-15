@@ -60,7 +60,7 @@ uv run jupyter lab</code></pre>
 <section class="slide" id="agenda" data-auto="agenda"></section>
 
 <section class="slide" id="course-map" data-auto="map">
-  <aside class="notes"><p>The whole course on one slide. Walk it day by day: Day 1 is the law on one build, Day 2 decides where its data may go, Day 3 tests it and rates its risks, Day 4 is the review of each participant's pack. Point to where today ends, then come back to this map at the start of each day to show where the room is.</p></aside>
+  <aside class="notes"><p>The whole course on one slide. Walk it day by day: Day 1 is the law on one build, Day 2 decides where its data may go, Day 3 tests it and rates its risks, Day 4 is the review of each participant's pack. Point to where today ends. Each session's section slide shows the same map with the current place lit, so the room always sees where it is.</p></aside>
 </section>
 
 <!-- ======================= SESSION 1 ======================= -->
@@ -70,7 +70,7 @@ uv run jupyter lab</code></pre>
   <div class="kicker">Refresher</div>
   <h2>Three ideas this course builds on</h2>
   <ul class="bullets">
-    <li class="frag">A <dfn>language model</dfn> is generative AI for text: it writes a reply piece by piece, predicting each from the text so far.</li>
+    <li class="frag">A <b>language model</b> is generative AI for text: it writes a reply piece by piece, predicting each from the text so far.</li>
     <li class="frag">A <dfn>prompt</dfn> is the text a build sends the model in one call: instructions, data and the user's message.</li>
     <li class="frag">A <b>hosted model</b> runs on a provider's servers and is called over a web API: every prompt leaves your systems.</li>
   </ul>
@@ -225,7 +225,7 @@ uv run jupyter lab</code></pre>
     <tr><td>F2 · draft with a model</td><td class="frag" data-frag="contract">contract</td><td class="frag" data-frag="contract">The provider acts as processor for F1</td></tr>
     <tr><td>F3 · keep a log</td><td class="frag" data-frag="interest">legitimate interest</td><td class="frag" data-frag="interest">Quality and complaints, <b>without sensitive data</b></td></tr>
     <tr><td>F4 · cache replies</td><td class="frag" data-frag="interest">legitimate interest</td><td class="frag" data-frag="interest">Avoid repeated model calls</td></tr>
-    <tr class="hl"><td>F5 · add summer-camp offers</td><td class="frag" data-frag="consent">consent</td><td class="frag" data-frag="consent">Advertising needs prior consent and a way to stop</td></tr>
+    <tr><td>F5 · add summer-camp offers</td><td class="frag" data-frag="consent">consent</td><td class="frag" data-frag="consent">Advertising needs prior consent and a way to stop</td></tr>
   </table>
   <aside class="notes"><p>The five flows are on screen; their bases are not. Before each press ask which basis fits. Press 1: F1 and F2 rest on the contract. Press 2: F3 and F4 on legitimate interest. Press 3: F5 needs consent. This is the reference of Lab 1.2, task 1. F5 rests on PDPL Articles 25 and 26 (advertising and marketing need consent; sensitive data never for marketing). The interesting row is F3: legitimate interest is possible only once the log no longer holds health notes, so the basis forces the minimisation. Reveal this slide after the lab if the room is quick; otherwise use it to set the lab up.</p></aside>
 </section>
@@ -424,7 +424,7 @@ out["student_id"] = out["student_id"].map(
 
 <section class="slide" id="five-rights" data-lo="LO1">
   <div class="kicker">What the data subject may ask</div>
-  <h2>Five rights, answered within 30 days</h2>
+  <h2>What may a guardian ask, and within how long?</h2>
   <div class="cols cols-2">
     <ol class="bullets frag">
       <li>To be told the legal basis and purpose.</li>
@@ -471,7 +471,7 @@ out["student_id"] = out["student_id"].map(
 
 <section class="slide" id="breach-three-stages" data-lo="LO1">
   <div class="kicker">When data leaks</div>
-  <h2>Access to personal data without authority is a <dfn>breach</dfn>: three stages follow</h2>
+  <h2>Personal data disclosed, destroyed or reached without authority is a <dfn>breach</dfn>: three stages follow</h2>
   <div class="flow">
     <div class="step c-coral frag"><b>1 · Notify SDAIA</b>within 72 hours of becoming aware, when harm is expected</div>
     <div class="arrow frag" data-frag="contain">→</div>
@@ -480,7 +480,7 @@ out["student_id"] = out["student_id"].map(
     <div class="step c-purple frag" data-frag="document"><b>3 · Document</b>keep the notice, the actions and the lessons</div>
   </div>
   <div class="callout warn mt frag"><b>The clock starts at awareness,</b> not on the day of the breach and not when the investigation ends.</div>
-  <aside class="notes"><p>The heading names the event: personal data disclosed, accessed or obtained without authority. Press 1: notify. Press 2: contain. Press 3: document. Before press 4 ask: 72 hours from when? Press 4: from awareness. Source: Personal Data Breach Incidents Procedural Guide (October 2024), and Implementing Regulation (72 hours). Notification goes through the national data governance platform, which requires registration: do that before an incident. The guide also says a report under the National Cybersecurity Authority's rules does not replace this one.</p></aside>
+  <aside class="notes"><p>The heading names the event as the Implementing Regulation defines a personal data breach: disclosure, destruction or unauthorised access, deliberate or accidental. Press 1: notify. Press 2: contain. Press 3: document. Before press 4 ask: 72 hours from when? Press 4: from awareness. Source: Personal Data Breach Incidents Procedural Guide (October 2024), and Implementing Regulation (72 hours). Notification goes through the national data governance platform, which requires registration: do that before an incident. The guide also says a report under the National Cybersecurity Authority's rules does not replace this one.</p></aside>
 </section>
 
 <section class="slide" id="five-contents" data-lo="LO1">

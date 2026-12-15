@@ -50,7 +50,7 @@
     <tr><td>Social and environmental benefits</td><td class="frag" data-frag="asks">A purpose that serves guardians</td><td class="frag" data-frag="asks">Lab 1.2</td></tr>
     <tr><td>Reliability and safety</td><td class="frag" data-frag="asks">Replies checked against the record before release</td><td class="frag" data-frag="asks">Lab 3.2</td></tr>
     <tr><td>Transparency and explainability</td><td class="frag" data-frag="asks">An AI notice on every reply</td><td class="frag" data-frag="asks">Labs 3.1, 3.4</td></tr>
-    <tr class="hl"><td>Accountability and responsibility</td><td class="frag" data-frag="asks">A named owner; each reply logged with model, prompt, reviewer</td><td class="frag" data-frag="asks">Lab 3.1, the register</td></tr>
+    <tr class="hl"><td>Accountability and responsibility</td><td class="frag" data-frag="asks">A named owner; each reply logged with model, prompt, reviewer</td><td class="frag" data-frag="asks">Labs 3.1, 3.3</td></tr>
   </table>
   <aside class="notes"><p>Ask the room what each principle would ask of the assistant before the press; an escalation is a reply passed to a member of staff. Press 1: the answers and where each is checked. Source: AI Ethics Principles (SDAIA, version 1.0, 2023), principles 1 to 7, read for what each asks in design, build and operation. This table is the map AE-207 and DS-207 rely on: they apply the principles to their own systems without teaching them again, so make sure every participant can say, for each principle, one thing the build must do. Ask: which row has no check in your own organisation's systems today?</p></aside>
 </section>
@@ -172,8 +172,8 @@
 </section>
 
 <section class="slide" id="two-failures" data-lo="LO6">
-  <div class="kicker">Which gap matters more</div>
-  <h2>A weak reply is visible; a missed escalation reaches nobody</h2>
+  <div class="kicker">Two kinds of failure</div>
+  <h2>Which costs more: a weak reply or a missed escalation?</h2>
   <div class="cols cols-2">
     <div class="card c-cyan"><h4>Routine reply wrong</h4><p class="small mb0">The guardian sees a generic answer and asks again or calls. Annoying, recoverable.</p></div>
     <div class="card c-coral frag"><h4>Sensitive enquiry not escalated</h4><p class="small mb0">"Child-29 was unwell at school yesterday" gets a template reply and no person reads it. The school never knew.</p></div>
@@ -224,7 +224,7 @@
   <table class="t">
     <tr><th>Level</th><th>What follows</th></tr>
     <tr class="frag"><td>Little or no risk</td><td>No restrictions; ethical compliance recommended</td></tr>
-    <tr class="hl frag"><td>Limited risk</td><td>The AI ethics principles apply</td></tr>
+    <tr class="frag"><td>Limited risk</td><td>The AI ethics principles apply</td></tr>
     <tr class="frag"><td>High risk</td><td>Conformity assessments before and after deployment, and the statutory requirements</td></tr>
     <tr class="frag"><td>Unacceptable risk</td><td>Not allowed; examples include exploitation of children</td></tr>
   </table>
@@ -294,10 +294,10 @@
   <table class="t small">
     <tr><th>Harm</th><th>Likelihood × impact</th><th>Band</th><th>Owner</th><th>After</th></tr>
     <tr><td>H1 wrong family's data</td><td class="frag" data-frag="rate">2 × 3 = 6</td><td class="frag" data-frag="rate">medium</td><td class="frag" data-frag="own">Systems lead</td><td class="frag" data-frag="own">3 medium</td></tr>
-    <tr class="hl"><td>H2 log leaks</td><td class="frag" data-frag="rate">2 × 4 = 8</td><td class="frag" data-frag="rate">high</td><td class="frag" data-frag="own">Data protection officer</td><td class="frag" data-frag="own">4 medium</td></tr>
-    <tr class="hl"><td>H3 Gulf Arabic served less</td><td class="frag" data-frag="rate">4 × 2 = 8</td><td class="frag" data-frag="rate">high</td><td class="frag" data-frag="own">Head of parent relations</td><td class="frag" data-frag="own">4 medium</td></tr>
+    <tr><td>H2 log leaks</td><td class="frag" data-frag="rate">2 × 4 = 8</td><td class="frag" data-frag="rate">high</td><td class="frag" data-frag="own">Data protection officer</td><td class="frag" data-frag="own">4 medium</td></tr>
+    <tr><td>H3 Gulf Arabic served less</td><td class="frag" data-frag="rate">4 × 2 = 8</td><td class="frag" data-frag="rate">high</td><td class="frag" data-frag="own">Head of parent relations</td><td class="frag" data-frag="own">4 medium</td></tr>
     <tr><td>H4 wrong number stated</td><td class="frag" data-frag="rate">3 × 2 = 6</td><td class="frag" data-frag="rate">medium</td><td class="frag" data-frag="own">Fees manager</td><td class="frag" data-frag="own">2 low</td></tr>
-    <tr class="hl"><td>H5 drafts approved unread</td><td class="frag" data-frag="rate">3 × 3 = 9</td><td class="frag" data-frag="rate">high</td><td class="frag" data-frag="own">Group director</td><td class="frag" data-frag="own">6 medium</td></tr>
+    <tr><td>H5 drafts approved unread</td><td class="frag" data-frag="rate">3 × 3 = 9</td><td class="frag" data-frag="rate">high</td><td class="frag" data-frag="own">Group director</td><td class="frag" data-frag="own">6 medium</td></tr>
   </table>
   <p class="small mt frag" data-frag="own">Each harm has one owner, who answers for its treatment and for a review of the rating by a set date.</p>
   <aside class="notes"><p>The five harms are on screen. Ask the tables to rate H3 before the press. Press 1: the reference ratings; three of five are high. Press 2: the owners and the rating after treatment. The reference register. Every treatment is "mitigate"; review dates are 30 days for high and 90 for medium (the school group's choice). Participants' ratings will differ by a point; ask two tables with different H3 ratings to defend them. The defence matters more than the number.</p></aside>
