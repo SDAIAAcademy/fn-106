@@ -185,4 +185,4 @@ A responsible build pack for the assistant or the participant's own build (regis
 
 SDAIA Academy · Data & AI Foundations Track · Responsible Data and AI Practice in the Kingdom
 
-Course version 2027.2.0 · engine 1.0.3 · built 2026-12-15 · commit cc4675a
+Course version 2027.2.0 · engine 1.0.4 · built 2026-12-15 · commit cc4675a
